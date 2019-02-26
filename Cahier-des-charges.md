@@ -1,0 +1,52 @@
+# Cahier des charges
+
+## déscription du projet
+
+La case-à-chocs possède un cube extrudé composé de leds. Ce cube possède à l'heure actuelle une seule animation qui tourne en boucle. Le cube à été livré avec la possiblité de créer des animations avec le logicel MadMapper. Le but du projet est de fournir une abstraction pour remplacer le logiciel MapMapper et d'offrir la possibilité à des utilisateurs de communiquer facilement avec le cube. 
+Le projet se porte donc sur une API qui permet de communiquer avec le cube par le web.
+
+## Fonctionalités
+L'API doit partir de primitives de base et fournir des fonctions plus complexes.
+
+Le cube est composé de plusieurs parties:
+- Une led appelée pixel
+- Une barre, composée de 27 leds appelée ledstrip
+
+### Fonction d'accès au cube de l'API
+1. Allumer une led individuellement:
+    L'api doit offrir la possibilité d'allumer une seule led. Cette fonction est la primitive de base de l'api.
+2. Allumer une ledstrip:
+    Deuxième Primitive de l'API, permet d'offrir un accès à toutes les ledstrip du cube.
+3. Allumer une arête de cube.
+    Fournit un accès aux 12 arêtes du cube
+4. Allumer tout le cube
+5. ... 
+
+L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le positionnement.
+### Fonction d'animation
+
+1. Gérer l'intensité lumineuse des leds
+2. Gérer le temps d'illumination
+3. Fournir des animations préconfigurées
+    - par ledStrip
+    - par arête
+    - ...
+
+### Multi session
+L'API doit fournir la possiblité de gérer plusieurs utilisateurs connectés en même temps sur l'API. Elle doit aussi permettre de redonner le contrôle à un master à tout moment.
+
+## Application de démonstration
+Il faut fournir une application qui met en valeur les fonctionalités de l'API
+
+# Tâches
+
+Tâches principales
+- Analyse de l'adressage du cube
+- Analyse des scriptes python 
+- Finalisation du simulateur
+- Créer un adressage logique pour le cube
+- Créer une API 
+- Créer un moyen d'authentification
+- Gérer une queue pour les appels à l'API
+- Gérer les concurrences de l'API
+- Créer une application de démonstration
