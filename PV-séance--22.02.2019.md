@@ -54,7 +54,7 @@ Une idée pour la construction de l'API est de fournir des accès aux primitives
 Il est aussi proposé de fournir un flux video et depuis ce flux video, construire une animation pour le cube.
 
 Plusieurs cas d'utilisation de L'API pour se représenter d'autres fonctionnalités ont été évoqués.
-1. Video du cube link
+1. [Video du cube](https://vimeo.com/193196818)
 2. Un serpent qui bouge dans le cube
 3. Analogie avec une console lumière où chaque bouton peut controller une led
 
