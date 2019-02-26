@@ -60,6 +60,8 @@ Plusieurs cas d'utilisation de L'API pour se représenter d'autres fonctionnalit
 
 Une autre idée suggérée est de pouvoir fournir un langague de séquence pour créer directement des animations à envoyer à l'API. Monsieur Antoine Induni propose le protocole MQTT.
 
+Monsieur Yoan Blanc souligne le fait qu'il pourrait y avoir des problèmes de latence avec l'envoie des requêtes http au serveur.
+
 Ensuite, une présentation du simulateur créé par madame Magali Fröhlich est faite. Le simulateur est fonctionnel sur une seule partie du cube et fonctionne avec le protocole Artnet/DMX512. Il est proposé d'organiser un rendez-vous pour vérifier la concordance entre le simulateur et le cube. Une demonstration du simulateur est réalisé grâce au script python de monsieur Lukas Bitter.
 
 Il est porposé à l'étudiant de finir le simulateur en collaboration avec madame Magali Fröhlich.
