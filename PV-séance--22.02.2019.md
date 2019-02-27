@@ -19,22 +19,22 @@ Personnes présentes:
     - Mme. Kim Aurore Biloni (NIFFF)
     - M. Charles-Lewis Jaggi (Cube)
 
-La séance commence par la présentation et les discussions pour le projet NIFF2019. Le PV concerant cette partie est disponible [ici](https://github.com/HE-Arc/NIFFF2019/wiki/PV_19_02_22). 
+La séance commence par la présentation et les discussions pour le projet NIFF2019. Le PV concernant cette partie est disponible [ici](https://github.com/HE-Arc/NIFFF2019/wiki/PV_19_02_22). 
 
 Ce PV concerne donc le Projet Extrusion web-interface.
 
 La séance commence par une brève présentation du projet.
-La case à choc possède un cube extrudé, permettant d'allumer des leds placées sur le cube. En ce moment, seule une animation est dipsonible. Le but du projet est de fournir un moyen de communiquer avec le cube pour offir plus de possibités pour animer ce cube. 
+La case à choc possède un cube extrudé, permettant d'allumer des leds placées sur le cube. En ce moment, seule une animation est disponible. Le but du projet est de fournir un moyen de communiquer avec le cube pour offrir plus de possibilités pour animer ce cube. 
 
-Le choix de l'étudiant est de partir sur une API web permettant de fournir une abstrastracion de plus haut niveau afin de fournir, à de futurs développeurs, le moyen de communiquer avec le cube via le web. Il est aussi prosposé de créer une application de demo pour montrer le fonctionnement de l'API.
+Le choix de l'étudiant est de partir sur une API web permettant de fournir une abstraction de plus haut niveau afin de fournir, à de futurs développeurs, le moyen de communiquer avec le cube via le web. Il est aussi proposé de créer une application de demo pour montrer le fonctionnement de l'API.
 
-Le cube a été fourni avec la possibilité de créer des animations avec le logiciel Madmapper, le but du projet est de remplacer ce logiciel pour offir d'autre possibilités.
+Le cube a été fourni avec la possibilité de créer des animations avec le logiciel Madmapper, le but du projet est de remplacer ce logiciel pour offrir d'autre possibilités.
 
-Les spécifcités techniques du cube sont évoquées pour offir une base de discussion.
+Les spécificités techniques du cube sont évoquées pour offrir une base de discussion.
 1. le cube est séparé en deux parties
-2. chaque ledstrip est compsosé de 27 leds
+2. chaque ledstrip est composé de 27 leds
 3. Il possède ~24 mille adresses
-4. Les controller de led sont atteingnables avec les protocoles Artnet/DMX512
+4. Les controller de led sont atteignables avec les protocoles Artnet/DMX512
 
 Les controllers du cube ne renvoient rien, donc on ne peut pas connaitre l'état du cube. Les données sont envoyées à 30 frames par seconde.
 
@@ -49,7 +49,7 @@ Il est proposé plusieurs idées de contrôle du cube.
 6. fade in
 7. fade out
 
-Une idée pour la construction de l'API est de fournir des accès aux primitives (led) et de contruire par l'appel de ses primitives, les fonctions plus avancées. L'appel des primitives doit être simple, il faut donc fournir une abstraction avec des coordonnées qui représentent le cube.
+Une idée pour la construction de l'API est de fournir des accès aux primitives (led) et de construire par l'appel de ses primitives, les fonctions plus avancées. L'appel des primitives doit être simple, il faut donc fournir une abstraction avec des coordonnées qui représentent le cube.
 
 Il est aussi proposé de fournir un flux video et depuis ce flux video, construire une animation pour le cube.
 
@@ -58,15 +58,15 @@ Plusieurs cas d'utilisation de L'API pour se représenter d'autres fonctionnalit
 2. Un serpent qui bouge dans le cube
 3. Analogie avec une console lumière où chaque bouton peut controller une led
 
-Une autre idée suggérée est de pouvoir fournir un langague de séquence pour créer directement des animations à envoyer à l'API. Monsieur Antoine Induni propose le protocole MQTT.
+Une autre idée suggérée est de pouvoir fournir un langage de séquence pour créer directement des animations à envoyer à l'API. Monsieur Antoine Induni propose le protocole MQTT.
 
 Monsieur Yoan Blanc souligne le fait qu'il pourrait y avoir des problèmes de latence avec l'envoie des requêtes http au serveur.
 
-Ensuite, une présentation du simulateur créé par madame Magali Fröhlich est faite. Le simulateur est fonctionnel sur une seule partie du cube et fonctionne avec le protocole Artnet/DMX512. Il est proposé d'organiser un rendez-vous pour vérifier la concordance entre le simulateur et le cube. Une demonstration du simulateur est réalisé grâce au script python de monsieur Lukas Bitter.
+Ensuite, une présentation du simulateur créé par madame Magali Fröhlich est faite. Le simulateur est fonctionnel sur une seule partie du cube et fonctionne avec le protocole Artnet/DMX512. Il est proposé d'organiser un rendez-vous pour vérifier la concordance entre le simulateur et le cube. Une démonstration du simulateur est réalisé grâce au script python de monsieur Lukas Bitter.
 
-Il est porposé à l'étudiant de finir le simulateur en collaboration avec madame Magali Fröhlich.
+Il est proposé à l'étudiant de finir le simulateur en collaboration avec madame Magali Fröhlich.
 
-Le mandant demande aussi de pouvoir gérer la concurrence. S'il est possible de permettre à des utilisteurs d'envoyer des requêtes au cube, il faut pouvoir gérer la multi session. Il est aussi demandé de fournir une fonctionnalité pour récuprer la priorité sur le cube (exemple d'un bouton physique).
+Le mandant demande aussi de pouvoir gérer la concurrence. S'il est possible de permettre à des utilisateurs d'envoyer des requêtes au cube, il faut pouvoir gérer la multi session. Il est aussi demandé de fournir une fonctionnalité pour récupérer la priorité sur le cube (exemple d'un bouton physique).
 
 Plusieurs technologies ont été évoquées pour le projet.
 1. websocket 
@@ -77,4 +77,4 @@ Il est demandé à l'étudiant de fournir des propositions de technologies pour 
 
 Il est établi que pour le projet on s'en tient pour l'instant à Une API qui fournir un abstraction du cube, 
 
-En conclusion, il est décidé que pour l'instant, une API sera utilisée pour founir un accès au cube. l'API doit pouvoir gérer la concurrence et une application de demonstration devra être implémentée.
+En conclusion, il est décidé que pour l'instant, une API sera utilisée pour fournir un accès au cube. l'API doit pouvoir gérer la concurrence et une application de démonstration devra être implémentée.
