@@ -1,3 +1,15 @@
+# Semaine 2, 25.02.2019 - 03.03.2019
+- Rédaction cahier des charges
+- Début élaboration planning
+- Test Simulateur
+- Correction procès-verbal
+- Correction cahier des charges
+--------
+
+
+## Observations:
+
+
 # Semaine 1, 18.02.2019 - 24.02.2019
 - Lecture du projet 
 - Discussion avec madame Magali Fröhlich assistante de recherche
