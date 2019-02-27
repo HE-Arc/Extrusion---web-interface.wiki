@@ -21,7 +21,7 @@ Personnes présentes:
 
 La séance commence par la présentation et les discussions pour le projet NIFF2019. Le PV concerant cette partie est disponible [ici](https://github.com/HE-Arc/NIFFF2019/wiki/PV_19_02_22). 
 
-Ce PV concern donc le Projet Extrusion web-interface.
+Ce PV concerne donc le Projet Extrusion web-interface.
 
 La séance commence par une brève présentation du projet.
 La case à choc possède un cube extrudé, permettant d'allumer des leds placées sur le cube. En ce moment, seule une animation est dipsonible. Le but du projet est de fournir un moyen de communiquer avec le cube pour offir plus de possibités pour animer ce cube. 
