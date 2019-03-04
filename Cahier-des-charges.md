@@ -20,7 +20,9 @@ Le cube est composé de plusieurs parties:
 3. Allumer une arête de cube.
     Fournit un accès aux 12 arêtes du cube
 4. Allumer tout le cube
-5. ... 
+5. Proposer un  système de séquence à envoyer à l'API
+   Permet d'envoyer directement un animation à l'API
+6. ... 
 
 L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le positionnement.
 ### Fonction d'animation
@@ -43,6 +45,8 @@ Il faut fournir une application qui met en valeur les fonctionalités de l'API
 Tâches principales
 - Analyse de l'adressage du cube
 - Analyse des scriptes python 
+- Définir des représentations du cube
+- Analyser plusieurs systèmes de coordonnées pour le cube
 - Finalisation du simulateur
 - Créer un adressage logique pour le cube
 - Créer une API 
