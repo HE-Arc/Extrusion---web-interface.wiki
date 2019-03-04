@@ -6,7 +6,7 @@
 - selon y: 6*9=54
 - ailes: 10*2=24
 ------
-total: 134
+total: 134 ledstrips
 
 ## cube 
 cube= 134*2= 268 ledstrips
