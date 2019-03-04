@@ -1,3 +1,13 @@
+# Semaine 3, 04.02.2019 - 10.03.2019
+- Correction cahier des charges: 
+Ajouts des tâches: 
+Définir des représentations du cube, Analyser plusieurs systèmes de coordonnées pour le cube,
+   
+--------
+
+
+## Observations:
+
 # Semaine 2, 25.02.2019 - 03.03.2019
 - Rédaction cahier des charges
 - Début élaboration planning
