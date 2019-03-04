@@ -11,6 +11,9 @@ total: 134 ledstrips
 ## cube 
 cube= 134*2= 268 ledstrips
  
+## Premier système de coordonnées
+[[img/cube.PNG]]
+
  ```json
  {"axis_x": 0 , "axis_y": 7 , "universe": 34 ,"channel": 487 },
 		{"axis_x": 0 , "axis_y": 9 , "universe": 35 ,"channel": 58 },
