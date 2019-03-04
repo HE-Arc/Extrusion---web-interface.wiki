@@ -1,13 +1,14 @@
 # documentation cube
 
- ## ledstrip
- ### demi cube
- selon x: 8*7=56
- selon y: 6*9=54
- ailes: 10*2=24
- total: 134
- 
- cube= 134*2= 268
+## ledstrip
+### demi cube
+selon x: 8*7=56
+selon y: 6*9=54
+ailes: 10*2=24
+total: 134
+
+## cube 
+cube= 134*2= 268 ledstrips
  
  ```json
  {"axis_x": 0 , "axis_y": 7 , "universe": 34 ,"channel": 487 },
