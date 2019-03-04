@@ -2,4 +2,4 @@
 ## Première ébauche
 [[img/planning.PNG]]
 ## Planning révisé
-[[img/Planning2.PNG]]
+[[img/planning2.PNG]]
