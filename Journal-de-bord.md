@@ -1,7 +1,13 @@
 # Semaine 3, 04.02.2019 - 10.03.2019
 - Correction cahier des charges: 
 Ajouts des tâches: 
-Définir des représentations du cube, Analyser plusieurs systèmes de coordonnées pour le cube,
+Définir des représentations du cube, Analyser plusieurs systèmes de coordonnées pour le cube.
+Ces tâches permettrons de fournir un système de coordonnées le plus optimal pour le cube et un affichage du cube clair
+- Début de la documentation du cube: A permis de mieux comprendre le système proposé par monsieur Bitter. C'est le système qui est implémenté dans le simulateur.
+- Analyse Script python
+- Analyse Simulateur
+- Modification script python
+- Avance sur le simulateur
    
 --------
 
