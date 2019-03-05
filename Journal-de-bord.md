@@ -7,6 +7,7 @@ Ces tâches permettrons de fournir un système de coordonnées le plus optimal p
 - Analyse Script python
 - Analyse Simulateur
 - Modification script python
+ modification du script exampleCube.py pour le faire fonctionner avec la deuxième partie du simulateur. En effet, le cube fonctionne en local sur l'adresse 127.0.0.1, la deuxième partie du cube (ToitVitre) fonctionne sur le port 6455 (la première partie fonctionne (CaseCheminee) est sur le port 6454)
 - Avance sur le simulateur
    
 --------
