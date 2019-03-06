@@ -16,6 +16,7 @@ Les ledstrips sont implémenté "à la main dans unity". Les leds pour chaque le
 Le simulateur est fortement couplé avec le système de coordonnées présent dans le fichier json, il repose uniquement dessus pour mapper les leds.  
 
 - Avance sur le simulateur
+
 Mappage des ledstrips coté CaseCheminee. Le mappagea été fait en respectant le système de coordonnées proposé par monsieur Bitter. Il y une erreur dans le mappage des leds ce qui fait crasher le simulateur. Plusieurs leds possèdent la même adresse. L'erreur est documenté [[https://github.com/LukasCH09/cubeSimulator/issues/1]]
 
 - Création d'un script python pour trier les coordonnées pas universe et channel. Cela permet de plus facilement voir si il existe une logique dans le mappage des leds
