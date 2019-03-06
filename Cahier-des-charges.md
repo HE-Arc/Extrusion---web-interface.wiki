@@ -22,7 +22,7 @@ Le cube est composé de plusieurs parties:
 4. Allumer tout le cube
 5. Proposer un  système de séquence à envoyer à l'API
    Permet d'envoyer directement un animation à l'API
-6. ... 
+
 
 L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le positionnement.
 ### Fonction d'animation
@@ -32,7 +32,6 @@ L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le po
 3. Fournir des animations préconfigurées
     - par ledStrip
     - par arête
-    - ...
 
 ### Multi session
 L'API doit fournir la possiblité de gérer plusieurs utilisateurs connectés en même temps sur l'API. Elle doit aussi permettre de redonner le contrôle à un master à tout moment.
