@@ -19,7 +19,7 @@ Le simulateur est fortement couplé avec le système de coordonnées présent da
 
 Mappage des ledstrips coté CaseCheminee. Le mappage été fait en respectant le système de coordonnées proposé par monsieur Bitter. Il y une erreur dans le mappage des leds ce qui fait crasher le simulateur. Plusieurs leds possèdent la même adresse. L'erreur est documenté [[https://github.com/LukasCH09/cubeSimulator/issues/1]]
 
--Test implémentation simulateur.
+- Test implémentation simulateur.
 A chaque implémentation d'une nouvelle rangé de ledstrip un test est effectué avec le script exampleCube.py pour s'assurer du bon mappage des leds. A permis de trouver l'erreur de chevauchement des leds dans la deuxième partie du cube.
 Il faut implémenter un autre script pour tester plus que les rangés de ledstrips une fois le simulateur corrigé.
 
