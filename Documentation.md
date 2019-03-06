@@ -13,7 +13,7 @@ Bibliothèque python:
 - OLA API: https://www.openlighting.org/ola/developer-documentation/python-api/
 
 Art-net
--art net: https://art-net.org.uk/
+- art net: https://art-net.org.uk/
 
 Logiciel:
 - ArtNetominator: https://www.lightjams.com/artnetominator/
