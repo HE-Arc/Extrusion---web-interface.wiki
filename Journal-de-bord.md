@@ -19,7 +19,7 @@ Le simulateur est fortement couplé avec le système de coordonnées présent da
 Mappage des ledstrips coté CaseCheminee. Le mappagea été fait en respectant le système de coordonnées proposé par monsieur Bitter. Il y une erreur dans le mappage des leds ce qui fait crasher le simulateur. Plusieurs leds possèdent la même adresse. L'erreur est documenté [[https://github.com/LukasCH09/cubeSimulator/issues/1]]
 
 - Création d'un script python pour trier les coordonnées pas universe et channel. Cela permet de plus facilement voir si il existe une logique dans le mappage des leds
-- Analyse des résultats du script de tri. Il y a parfois une suite logique dans la mappage des ledstrips vertical. Elles peuvent ce suivre de bas en haut sur 3 rangé. Pour les ledstrips horizontal elles sont parfois regroupées dans des zones mais il peut y avoir des troues. Elles ne suivent pas vraiement de logique dans les zones. En conclusion il n'y a pas de suite logique dans le mappage des leds.
+- Analyse des résultats du script de tri. Il y a parfois une suite logique dans la mappage des ledstrips vertical. Elles peuvent ce suivre de bas en haut sur 3 rangé. Pour les ledstrips horizontal elles sont parfois regroupées dans des zones mais il peut y avoir des troues. Elles ne suivent pas vraiment de logique dans les zones. En conclusion il n'y a pas de suite logique dans le mappage des leds.
    
 --------
 
