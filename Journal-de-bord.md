@@ -21,7 +21,7 @@ Mappage des ledstrips coté CaseCheminee. Le mappage été fait en respectant le
 
 - Test implémentation simulateur.
 A chaque implémentation d'une nouvelle rangé de ledstrip un test est effectué avec le script exampleCube.py pour s'assurer du bon mappage des leds. A permis de trouver l'erreur de chevauchement des leds dans la deuxième partie du cube.
-Il faut implémenter un autre script pour tester plus que les rangés de ledstrips une fois le simulateur corrigé.
+Il faut implémenter un autre script pour tester plus que les rangés de ledstrips, une fois le simulateur corrigé.
 
 - Création d'un script python pour trier les coordonnées pas universe et channel. Cela permet de plus facilement de voir si il existe une logique dans le mappage des leds
 - Analyse des résultats du script de tri. Il y a parfois une suite logique dans la mappage des ledstrips vertical. Elles peuvent ce suivre de bas en haut sur 3 rangé. Pour les ledstrips horizontal elles sont parfois regroupées dans des zones mais il peut y avoir des troues. Elles ne suivent pas vraiment de logique dans les zones. En conclusion il n'y a pas de suite logique dans le mappage des leds.
