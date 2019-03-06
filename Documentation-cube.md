@@ -2,9 +2,9 @@
 
 ## ledstrip
 ### demi cube
-- selon x: 8*7=56
-- selon y: 6*9=54
-- ailes: 10*2=24
+- selon x: 8*7=56 ledstrips
+- selon y: 6*9=54 ledstrips
+- ailes: 10*2=24 ledstrips
 ------
 total: 134 ledstrips
 
