@@ -4,12 +4,22 @@ Ajouts des tâches:
 Définir des représentations du cube, Analyser plusieurs systèmes de coordonnées pour le cube.
 Ces tâches permettrons de fournir un système de coordonnées le plus optimal pour le cube et un affichage du cube clair
 - Début de la documentation du cube: A permis de mieux comprendre le système proposé par monsieur Bitter. Ce système est implémenté dans le simulateur. 
-- Analyse Script python
+- Début de la documentation du cube
+A permis de bien comprendre le système de coordonnées proposé par monsieur Bitter et de ce familiariser avec le cube.
+ 
+- Analyse Script python. 
+Le script exampleCube.py ne fonctionnait pas avec la deuxième partie du simulateur. En effet, il ne prenait pas en compte le fait que la deuxième partie du cube écoute sur le port 6555 pour simuler que le cube réel n'est pas mapper sur la même adresse ip. 
+- Modification du script modification du script exampleCube.py pour le faire fonctionner avec la deuxième partie du simulateur. En effet, le cube fonctionne en local sur l'adresse 127.0.0.1, la deuxième partie du cube (ToitVitre) fonctionne sur le port 6455 (la première partie fonctionne (CaseCheminee) est sur le port 6454) exampleCube.py
+
 - Analyse Simulateur
-- Modification script python
- modification du script exampleCube.py pour le faire fonctionner avec la deuxième partie du simulateur. En effet, le cube fonctionne en local sur l'adresse 127.0.0.1, la deuxième partie du cube (ToitVitre) fonctionne sur le port 6455 (la première partie fonctionne (CaseCheminee) est sur le port 6454)
+Les ledstrips sont implémenté "à la main dans unity". Les leds pour chaque ledstrip sont implémentées avec un script qui s’exécute au lancement du simulateur. La créations des leds et leur mappage suit le fichier json des coordonnées de monsieur Bitter.
+Le simulateur est fortement couplé avec le système de coordonnées présent dans le fichier json, il repose uniquement dessus pour mapper les leds.  
+
 - Avance sur le simulateur
 Mappage des ledstrips coté CaseCheminee. Le mappagea été fait en respectant le système de coordonnées proposé par monsieur Bitter. Il y une erreur dans le mappage des leds ce qui fait crasher le simulateur. Plusieurs leds possèdent la même adresse. L'erreur est documenté [[https://github.com/LukasCH09/cubeSimulator/issues/1]]
+
+- Création d'un script python pour trier les coordonnées pas universe et channel. Cela permet de plus facilement voir si il existe une logique dans le mappage des leds
+- Analyse des résultats du script de tri. Il y a parfois une suite logique dans la mappage des ledstrips vertical. Elles peuvent ce suivre de bas en haut sur 3 rangé. Pour les ledstrips horizontal elles sont parfois regroupées dans des zones mais il peut y avoir des troues. Elles ne suivent pas vraiement de logique dans les zones. En conclusion il n'y a pas de suite logique dans le mappage des leds.
    
 --------
 
