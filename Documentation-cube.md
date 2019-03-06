@@ -10,6 +10,7 @@ total: 134 ledstrips
 
 ## cube 
 cube= 134*2= 268 ledstrips.
+
 Dans le cube reel, il y a 2 univers qui ont une panne physique. (4b / 8b).
  
 ## Premier système de coordonnées
