@@ -15,3 +15,6 @@ Bibliothèque python:
 Logiciel:
 - ArtNetominator: https://www.lightjams.com/artnetominator/
 - MadMapper: https://madmapper.com/
+
+Stack:
+- https://cubecaseachocs.slack.com
