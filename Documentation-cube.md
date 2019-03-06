@@ -225,7 +225,7 @@ cube= 134*2= 268 ledstrips
 		{"axis_x": 25 , "axis_y": 16 , "universe": 13 ,"channel": 58 },
 		{"axis_x": 25 , "axis_y": 18 , "universe": 12 ,"channel": 1 },
 		{"axis_x": 25 , "axis_y": 20 , "universe": 22 ,"channel": 1 },
-		{"axis_x": 25 , "axis_y": 22 , "universe": 22 ,"channel": 58 },
+		{"axis_x": 25 , "axis_y": 22 , "universe": 23 ,"channel": 58 },
 		{"axis_x": 25 , "axis_y": 24 , "universe": 23 ,"channel": 139 },
 		{"axis_x": 26 , "axis_y": 7 , "universe": 18 ,"channel": 406 },
 		{"axis_x": 26 , "axis_y": 9 , "universe": 18 ,"channel": 325 },
