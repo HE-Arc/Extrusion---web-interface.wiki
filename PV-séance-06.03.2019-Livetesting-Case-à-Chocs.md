@@ -33,7 +33,7 @@ Lorsqu'on effectue le même test sur la partie ToitVitre les ledstrips s'allumen
 
 Pour la latence est les erreurs réseau des scripts Madame Magali Frölich a effectué des écoutes du réseau avec WireShark pour comparer le traffic entre les scripts et MadMapper. On a pu observer que MadMapper emploie les séquences du protocole ArtNet.
 
-Il est proposé à monsieurs Jaggi de mettre en place un protocole des tests avec MadMapper. Comme par exemple allumer chaque ledSrips et regarder à quelle adresse elle correspond. 
+Il est proposé à monsieurs Jaggi de mettre en place un protocole des tests avec MadMapper. Comme par exemple allumer chaque ledSrips et regarder à quelle adresse elle correspond et de modifier le simulateur en fonction. 
 
 Il est discuté de fournir un liscence MadMapper à Monsieur Jaggi pour pourvoir effectuer les tests et comprendre l'envoie des informations au cube sur le réseau.
 
