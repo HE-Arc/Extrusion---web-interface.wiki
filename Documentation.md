@@ -21,3 +21,6 @@ Logiciel:
 
 Slack:
 - https://cubecaseachocs.slack.com
+
+Repésentation du cube::
+- https://github.com/d3/d3-geo-projection/blob/master/README.md
