@@ -4,13 +4,13 @@ Ce document résume la séance de livetesting du cube présent à la Case à Cho
 
 Personnes présentes:
 
-HE-ARC
-Mme. Magali Stéphanie Frölich
-M. Lukas Bitter
-Interlocuteurs pour les étudiants et responsable de la séance pour la Case à Chocs
-M. Antoine Induni
-Étudiants
-M. Charles-Lewis Jaggi (Cube)
+ - HE-ARC
+    - Mme. Magali Stéphanie Frölich
+    - M. Lukas Bitter
+ - Interlocuteurs pour les étudiants et responsable de la séance pour la Case à Chocs
+    - M. Antoine Induni
+ - Étudiants
+    - M. Charles-Lewis Jaggi (Cube)
 
 Résumé de la Séance: La séance avait pour but de vérifier l'adressage des leds du simulateur en comparaison avec lecube physique et de validé l'envoie des ordres au cube par le protocole ArtNet/DMX sur le réseau.
 
