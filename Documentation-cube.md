@@ -16,6 +16,9 @@ Dans le cube reel, il y a 2 univers qui ont une panne physique. (4b / 8b).
 ## Premier système de coordonnées
 [[img/cube.PNG]]
 
+## Réseau local cube
+[[img/network.PNG]]
+
 ## mappage des leds
 
  ```json
