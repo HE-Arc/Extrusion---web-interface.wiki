@@ -19,5 +19,5 @@ Logiciel:
 - ArtNetominator: https://www.lightjams.com/artnetominator/
 - MadMapper: https://madmapper.com/
 
-Stack:
+Slack:
 - https://cubecaseachocs.slack.com
