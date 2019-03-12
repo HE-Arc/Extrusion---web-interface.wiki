@@ -37,5 +37,6 @@ Il est proposé à monsieurs Jaggi de mettre en place un protocole des tests ave
 
 Il est discuté de fournir un liscence MadMapper à Monsieur Jaggi pour pourvoir effectuer les tests et comprendre l'envoie des informations au cube sur le réseau.
 
+Enfin il est remarqué que les leds sur les ledstrips sont dans l'ordre inverse dans le simulateur.
 
 @lewisjaggi: ce lien n'est accessible que par vous
