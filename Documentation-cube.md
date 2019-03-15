@@ -576,3 +576,4 @@ Voici quelque exemple de dépliage à plat avec un assemblage des petites partie
 
 Une deuxième approche peut être de mettre les partie plus en forme de "T"
 Voici quelque exemple de dépliage à plat avec un assemblage des petites parties en forme de "T"
+[[img/depliage/T.PNG]]
