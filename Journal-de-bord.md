@@ -2,6 +2,8 @@
 - Rédaction pv du livetesting [lien](https://github.com/HE-Arc/Extrusion---web-interface/wiki/PV-s%C3%A9ance-06.03.2019-Livetesting-Case-%C3%A0-Chocs)
 A permis de mettre en avant les nombreux bug sur le cube et lors de l'envoie de packet. Il faut mettre en place un protocole de test pour arrivé à un mappage correcte et pouvoir envoyer des ordres au cube par le réseau sans erreur ou latence.
 - Analyse des scripts python pour comprendre comment les paquets sont envoyés
+- Analyse des captures WireShark prisent lors du livetesting
+- Début dépliage du cube
 
 
 # Semaine 3, 04.02.2019 - 10.03.2019
