@@ -12,6 +12,9 @@ Le cube est composé de plusieurs parties:
 - Une led appelée pixel
 - Une barre, composée de 27 leds appelée ledstrip
 
+## Protocole de test
+Le fonctionnement du cube n'est pas clair et établit. Il faut donc établir un protocole de test pour comprendre comment on peut envoyer des informations au cube et surtout comprendre son mappage.
+
 ### Fonction d'accès au cube de l'API
 1. Allumer une led individuellement:
     L'api doit offrir la possibilité d'allumer une seule led. Cette fonction est la primitive de base de l'api.
