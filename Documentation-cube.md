@@ -567,17 +567,22 @@ Dans le cube reel, il y a 2 univers qui ont une panne physique. (4b / 8b).
 ```
 
 ## dépliage
-Pour la première partie du dépliage on va prendre pour base les bouts de cube suivant
+Pour la première partie du dépliage on va prendre pour base les bouts de cube suivant. Il vaut voir ensuite pour un autre découpage.
 [[img/depliage/base.PNG]]
 
 Dans un premier temps on peut mettre à plat tout les faces du cube et assembler les parties du haut et du bas.
 Voici quelque exemple de dépliage à plat avec un assemblage des petites parties
 [[img/depliage/plat1.PNG]]
+- Avantages: Représentation simple et clair.
+- Désavantages: ne montre pas bien les spécificités du cube (haut et bas coupé)
 
 Une deuxième approche peut être de mettre les partie plus en forme de "T"
 Voici quelque exemple de dépliage à plat avec un assemblage des petites parties en forme de "T"
 [[img/depliage/T.PNG]]
-
+- Avantages
+  - 
+- Désavantages
+  - 
 Ensuite on peut voir le cube comme un seul rectangle collé 
 [[img/depliage/rectangle.PNG]]
 [[img/depliage/2d_3d.PNG]]
