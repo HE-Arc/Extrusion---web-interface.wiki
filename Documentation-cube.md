@@ -604,10 +604,17 @@ Il est aussi possible de donner de la perspective en 2D
   - Difficile de représenter à plat
   - Le quadrillage peut être difficilement visible
 
-Une autre vision est la représentation en forme de cercle. Comme si le cube avait été écraser au sol
+Une autre vision est la représentation en forme de cercle
 [[img/depliage/rond.PNG]]
 - Avantages
   - Séparation de partie hautes et basses
   - Cube plus proche de la réalité
 - Désavantages
   - Le système de coordonnées peut être coupé si on veut être proche des faces
+
+On peut aussi voir le cube comme si on l'écrasait sur le sol
+[[img/depliage/ecrasement.PNG]]
+- Avantages
+  - On peut s'imaginer le pliage du cube
+- Désavantages
+  - Il peut y avoir une confusion entre le haut et le bas
