@@ -573,17 +573,31 @@ Pour la première partie du dépliage on va prendre pour base les bouts de cube 
 Dans un premier temps on peut mettre à plat tout les faces du cube et assembler les parties du haut et du bas.
 Voici quelque exemple de dépliage à plat avec un assemblage des petites parties
 [[img/depliage/plat1.PNG]]
-- Avantages: Représentation simple et clair.
-- Désavantages: ne montre pas bien les spécificités du cube (haut et bas coupé)
+- Avantages:
+  - Représentation simple .
+  - 
+- Désavantages: 
+  - Ne montre pas bien les spécificités du cube (haut et bas coupé)
 
 Une deuxième approche peut être de mettre les partie plus en forme de "T"
 Voici quelque exemple de dépliage à plat avec un assemblage des petites parties en forme de "T"
 [[img/depliage/T.PNG]]
 - Avantages
-  - 
+  - Dépliage standard et connu
 - Désavantages
-  - 
+  - Ne montre pas bien les spécificités du cube (haut et bas coupé)
+  - Trop long par rapport à la largeur
 Ensuite on peut voir le cube comme un seul rectangle collé 
 [[img/depliage/rectangle.PNG]]
+- Avantages
+  - Un seul surface
+  - Simple à trouvé un systèmes de coordonnées
+- Désavantages
+  - Ne conserve plus du tout l'aspect de faces et de cube
+
 [[img/depliage/2d_3d.PNG]]
+- Avantages
+  - 
+- Désavantages
+  - Ne conserve plus du tout l'aspect de faces et de cube
 [[img/depliage/rond.PNG]]
