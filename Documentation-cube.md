@@ -579,3 +579,6 @@ Voici quelque exemple de dépliage à plat avec un assemblage des petites partie
 [[img/depliage/T.PNG]]
 
 Ensuite on peut voir le cube comme un seul rectangle collé 
+[[img/depliage/rectangle.PNG]]
+[[img/depliage/2d_3d.PNG]]
+[[img/depliage/rond.PNG]]
