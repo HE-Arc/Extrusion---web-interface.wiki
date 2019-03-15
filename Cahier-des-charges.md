@@ -49,6 +49,7 @@ Tâches principales
 - Analyse des scriptes python 
 - Définir des représentations du cube
 - Analyser plusieurs systèmes de coordonnées pour le cube
+- Etablir un protocole de test
 - Finalisation du simulateur
 - Créer un adressage logique pour le cube
 - Créer une API 
