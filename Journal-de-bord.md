@@ -1,9 +1,9 @@
 # Semaine 4, 11.02.2019 - 17.03.2019
 - Rédaction pv du livetesting [lien](https://github.com/HE-Arc/Extrusion---web-interface/wiki/PV-s%C3%A9ance-06.03.2019-Livetesting-Case-%C3%A0-Chocs)
 A permis de mettre en avant les nombreux bug sur le cube et lors de l'envoie de packet. Il faut mettre en place un protocole de test pour arrivé à un mappage correcte et pouvoir envoyer des ordres au cube par le réseau sans erreur ou latence.
-- Analyse des scripts python pour comprendre comment les paquets sont envoyés
-- Analyse des captures WireShark prisent lors du livetesting
-- Début dépliage du cube
+- Analyse des scripts python pour comprendre comment les paquets sont envoyés. A permis de comprendre et de prendre en main les technologie DMX512 et ArtNet et de comprendre comment sont formés et envoyé les ordres au cube sur le réseau. Il faut regarder en détail ce que fait StupideArtNet, pas sur qu'il respecte entièrement les normes ArtNet surtout au niveau du séquençage des paquets.
+- Analyse des captures WireShark prisent lors du livetesting. En comparant les deux capture réseau (Script(StupidArtNet)MadMapper), on a pu observer des différences entre les deux envoies et ce qu'il se passe physiquement. ça a permis de mieux comprendre le Protocole ArtNet et ses spécificités et de commencer à réfléchir au protocole de test.
+- Début dépliage du cube. Mettre en en place plusieurs façon de déplier le cube pour se le représenter en 2D. Il est difficile de savoir comment représenter ce cube à plat car il est extrudé. Cette première partie de dépliage garde les face du cube dans un même block. Il n'est pas facile avec les blocks de trouver un bonne représentation. Il faut penser à utiliser un autre système que de garder le face en block. Avec les dépliage actuelle on peut voir déjà quelques systèmes de coordonnées intéressant. 
 
 
 # Semaine 3, 04.02.2019 - 10.03.2019
