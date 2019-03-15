@@ -569,3 +569,5 @@ Dans le cube reel, il y a 2 univers qui ont une panne physique. (4b / 8b).
 ## dépliage
 Pour la première partie du dépliage on va prendre pour base les bouts de cube suivant
 [[img/depliage/base.PNG]]
+
+Dans un premier temps on peut mettre à plat tout les faces du cube et assembler les parties du haut et du bas.
