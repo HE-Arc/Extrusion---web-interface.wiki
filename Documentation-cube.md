@@ -565,3 +565,7 @@ Dans le cube reel, il y a 2 univers qui ont une panne physique. (4b / 8b).
 {'axis_x': 21, 'axis_y': 14, 'universe': 313, 'channel': 301}
 
 ```
+
+## dépliage
+Pour la première partie du dépliage on va prendre pour base les bouts de cube suivant
+[[img/depliage/base.PNG]]
