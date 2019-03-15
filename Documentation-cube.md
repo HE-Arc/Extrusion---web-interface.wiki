@@ -587,7 +587,8 @@ Voici quelque exemple de dépliage à plat avec un assemblage des petites partie
 - Désavantages
   - Ne montre pas bien les spécificités du cube (haut et bas coupé)
   - Trop long par rapport à la largeur
-Ensuite on peut voir le cube comme un seul rectangle collé 
+
+Ensuite on peut voir le cube comme un seul rectangle avec tout les faces collées
 [[img/depliage/rectangle.PNG]]
 - Avantages
   - Un seul surface
@@ -595,9 +596,18 @@ Ensuite on peut voir le cube comme un seul rectangle collé
 - Désavantages
   - Ne conserve plus du tout l'aspect de faces et de cube
 
+Il est aussi possible de donner de la perspective en 2D
 [[img/depliage/2d_3d.PNG]]
 - Avantages
-  - 
+  - Bonne vision 2D_3D du cube
 - Désavantages
-  - Ne conserve plus du tout l'aspect de faces et de cube
+  - Difficile de représenter à plat
+  - Le quadrillage peut être difficilement visible
+
+Une autre vision est la représentation en forme de cercle. Comme si le cube avait été écraser au sol
 [[img/depliage/rond.PNG]]
+- Avantages
+  - Séparation de partie hautes et basses
+  - Cube plus proche de la réalité
+- Désavantages
+  - Le système de coordonnées peut être coupé si on veut être proche des faces
