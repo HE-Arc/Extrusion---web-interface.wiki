@@ -24,10 +24,10 @@ Le subnet et universe sont représentés sur 8 bits. Il y a 4 bits pour le subne
 Le subnet et l'universe sont dans le même octet.
 Il y a donc maximum 16 universes par subnet et 16 subnets.
 Dans l'adressage du cube il n'y a pas de subnet. L'octet est entièrement appelé universe.
-exemple:
-[[img/subuni.PNG]]
+exemple univers 35:
 
- 
+[[img/subuni.PNG]]
+Universe 35 => Subnet 2, Universe 3
 
 ## dépliage
 Pour la première partie du dépliage on va prendre pour base les bouts de cube suivant. Il vaut voir ensuite pour un autre découpage.
