@@ -39,3 +39,17 @@ Il est proposé de fournir une licence MadMapper à Monsieur Jaggi pour pouvoir 
 
 Enfin, il est remarqué que les leds sur les ledstrips sont dans l'ordre inverse dans le simulateur.
 
+
+## Liste de Remarques et idées de solutions
+- Certaines ledStrips ne s'allument pas
+  - Certaines leds ne sont pas fonctionnelles, branchement en série sur une ledstrip (si un morte, toute la ledstrip est morte)
+- Les leds s'éteignent au bout de environ 3 secondes à la fin du script
+ - Si le controller ne reçois rien au bout de 4 secondes il se met en état pause
+- On ne peut pas relancer de script sans relancer MadMapper
+  - Le controller se met dans un état de pause et doit recevoir un instruction pour se remettre à ecouter
+- Avec madMapper les leds restent allumées
+  - Reagarder la partie synchrone, asynchrone du protocole Artnet
+- L'IP de ToitVitre et CaseCheminée sont inversées
+- Lorsqu'on allumer les rangés veritcales de ledstrips sur ToitVitre, ça allume des leds random
+- Le sens des leds dans une ledstrip est l'inverse du simulateur
+ 
