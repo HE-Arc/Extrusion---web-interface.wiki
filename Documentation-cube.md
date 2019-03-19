@@ -25,7 +25,7 @@ Le subnet et l'universe sont dans le même octet.
 Il y a donc maximum 16 universes par subnet et 16 subnets.
 Dans l'adressage du cube il n'y a pas de subnet. L'octet est entièrement appelé universe.
 exemple:
-![subuni](img/subuni.PNG)
+[[img/subuni.PNG]]
 
  
 
