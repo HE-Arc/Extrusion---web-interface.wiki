@@ -51,5 +51,7 @@ Enfin, il est remarqué que les leds sur les ledstrips sont dans l'ordre inverse
   - Reagarder la partie synchrone, asynchrone du protocole Artnet
 - L'IP de ToitVitre et CaseCheminée sont inversées
 - Lorsqu'on allumer les rangés veritcales de ledstrips sur ToitVitre, ça allume des leds random
+  - Il y a des erreurs dans l'adressage du fichier json par rapport à MadMapper (mais pas sur les ledStrip veritcales)
 - Le sens des leds dans une ledstrip est l'inverse du simulateur
+- Certaines ledstrips de la partie basse s'allume en haut.
  
