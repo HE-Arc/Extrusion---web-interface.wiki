@@ -46,7 +46,7 @@ Enfin, il est remarqué que les leds sur les ledstrips sont dans l'ordre inverse
 - Les leds s'éteignent au bout de environ 3 secondes à la fin du script
  - Si le controller ne reçois rien au bout de 4 secondes il se met en état pause
 - On ne peut pas relancer de script sans relancer MadMapper
-  - Le controller se met dans un état de pause et doit recevoir un instruction pour se remettre à ecouter
+  - Le controller se met dans un état de pause et doit recevoir un instruction pour se remettre à ecouter (ArtSync)
 - Avec madMapper les leds restent allumées
   - Reagarder la partie synchrone, asynchrone du protocole Artnet
 - L'IP de ToitVitre et CaseCheminée sont inversées
@@ -54,4 +54,9 @@ Enfin, il est remarqué que les leds sur les ledstrips sont dans l'ordre inverse
   - Il y a des erreurs dans l'adressage du fichier json par rapport à MadMapper (mais pas sur les ledStrip veritcales)
 - Le sens des leds dans une ledstrip est l'inverse du simulateur
 - Certaines ledstrips de la partie basse s'allume en haut.
+
+### Conclusion
+- Il faut analyser le réseau et le protocole ArtNet pour comprendre comment fonctionne MadMapper pour pouvoir créer un script de test.
+- Il faut mettre en place un protocole de test qui vérifie tout les ledStrips du cube pour connaitre leurs adresses.
+
  
