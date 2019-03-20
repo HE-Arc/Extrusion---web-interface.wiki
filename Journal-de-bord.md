@@ -1,3 +1,10 @@
+# Semaine 5, 18.02.2019 - 14.03.2019
+- Corriger pv livetesting. Création d'une liste de bug et de leurs éventuelles idée de correction. Plus de clarté sur l'état de fonctionnement du cube et des scripts.
+ 
+- Prise en main de MadMapper et regarder le mapping. Dans le mapping de MadMapper il y a une logique pour l'adressage des leds. Après un comparaison avec le fichier json fournit pour les scripts python on remarque qu'il y a des adresse qui ne corresponde pas. En corrigants les erreurs ça peut peut-être corriger l'erreur de chevauchement dans le simulateur.
+
+- Trouver un système de coordonnées 
+
 # Semaine 4, 11.02.2019 - 17.03.2019
 - Rédaction pv du livetesting [lien](https://github.com/HE-Arc/Extrusion---web-interface/wiki/PV-s%C3%A9ance-06.03.2019-Livetesting-Case-%C3%A0-Chocs)
 A permis de mettre en avant les nombreux bug sur le cube et lors de l'envoie de packet. Il faut mettre en place un protocole de test pour arrivé à un mappage correcte et pouvoir envoyer des ordres au cube par le réseau sans erreur ou latence.
