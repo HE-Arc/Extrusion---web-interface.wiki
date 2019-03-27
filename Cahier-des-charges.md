@@ -1,11 +1,11 @@
 # Cahier des charges
 
-## déscription du projet
+## description du projet
 
 La case-à-chocs possède un cube extrudé composé de leds. Ce cube possède à l'heure actuelle une seule animation qui tourne en boucle. Le cube à été livré avec la possiblité de créer des animations avec le logicel MadMapper. Le but du projet est de fournir une abstraction pour remplacer le logiciel MapMapper et d'offrir la possibilité à des utilisateurs de communiquer facilement avec le cube. 
 Le projet se porte donc sur une API qui permet de communiquer avec le cube par le web.
 
-## Fonctionalités
+## Fonctionnalités
 L'API doit partir de primitives de base et fournir des fonctions plus complexes.
 
 Le cube est composé de plusieurs parties:
@@ -39,9 +39,9 @@ L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le po
     - par arête
 
 ### Multi session
-L'API doit fournir la possiblité de gérer plusieurs utilisateurs connectés en même temps sur l'API. Elle doit aussi permettre de redonner le contrôle à un master à tout moment.
+L'API doit fournir la possibilité de gérer plusieurs utilisateurs connectés en même temps sur l'API. Elle doit aussi permettre de redonner le contrôle à un master à tout moment.
 
-## Application de démonstration
+## Proposition d'application de démonstration
 Il faut fournir une application web qui met en valeur les fonctionnalités de l'API. Un dépliage du cube et présenter, on peut sélectionner plusieurs parties du cube, un jeu d'animation est proposé pour chaque partie sélectionnable. on peut soit lancer l'animation sélectionner soit créer un séquence à envoyer.
 ### Parties du cube
 - les 4 "faces"
