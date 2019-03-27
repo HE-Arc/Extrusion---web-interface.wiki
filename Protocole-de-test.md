@@ -1,6 +1,6 @@
 Cette page décrit le protocole de test pour comprendre le fonctionnement du cube.
 
-# Protocole de tes
+# Protocole de test
 ## Réseau
 Cette partie permet de tester l'envoie des ordres au cube sur le réseau.
 -  Analyser les captures réseau et essayer de reproduire le fonctionnement
