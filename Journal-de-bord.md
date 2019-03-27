@@ -1,4 +1,10 @@
-# Semaine 5, 18.02.2019 - 14.03.2019
+# Semaine 6, 15.02.2019 - 31.03.2019
+- Rédaction tableau des tâches. A permis de prioriser les tâches du projet et d'avoir une vue d'ensemble des tâches pour le projet et de ne plus avancer dans tout les sens.
+- Mise au propre sur github du systèmes de coordonnées et du dépliage pour demander des commentaires sur le slack.
+- Début de l'analyse pour l'application de démonstration. Les recherches se concentre sur une application web et les diverses fonctionnalités que pourrait implémenter l'application.
+- Début de la rédaction des spécifications détaillées
+
+# Semaine 5, 18.02.2019 - 24.03.2019
 - Corriger pv livetesting. Création d'une liste de bug et de leurs éventuelles idée de correction. Plus de clarté sur l'état de fonctionnement du cube et des scripts.
  
 - Prise en main de MadMapper et regarder le mapping. Dans le mapping de MadMapper il y a une logique pour l'adressage des leds. Après un comparaison avec le fichier json fournit pour les scripts python on remarque qu'il y a des adresse qui ne corresponde pas. En corrigants les erreurs ça peut peut-être corriger l'erreur de chevauchement dans le simulateur.
