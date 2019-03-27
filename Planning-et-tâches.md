@@ -7,7 +7,7 @@
 **Définition**: 
  - En local:  avec le matériel prêté par la case à choc
 
-
+## document excel [liste format excel](https://github.com/HE-Arc/Extrusion---web-interface/wiki/planning.xlsx)
 |N° |Titre|description                                                                                                                                                              |pondération(1-5)                                                                                                                                                                                                                           |temps minimum (heure)|temps maximum (heure)|Dépendances|
 |---|---------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|---------------------|-----------|
 |1  |Ecrire protocole de test pour le réseau <br/> - Tester l'envoie de commande <br/> - Tester la synchronisation <br/> - Tester les limites de la librairie StupidArtnet <br/> - Tester la fréquence|Les premiers tests ont montrés que la partie réseau est complexe et pas bien comprise. Il faut donc mettre en place un protocole de test pour comprendre en profondeur le fonctionnement des protocoles et du cube.|5                                                                                                                                                                                                                                          |10                   |15                   |           |
@@ -34,4 +34,3 @@
 |   |     |                                                                                                                                                                         |                                                                                                                                                                                                                                           |100                  |118                  |           |
 
 
-## document excel [liste format excel](https://github.com/HE-Arc/Extrusion---web-interface/wiki/planning.xlsx)
