@@ -14,6 +14,8 @@ Le cube est composé de plusieurs parties:
 
 ## Protocole de test
 Le fonctionnement du cube n'est pas clair et établit. Il faut donc établir un protocole de test pour comprendre comment on peut envoyer des informations au cube et surtout comprendre son mappage.
+- protocole de test réseau
+- protocole de test leds
 
 ### Fonction d'accès au cube de l'API
 1. Allumer une led individuellement:
