@@ -2,7 +2,7 @@
 - Rédaction tableau des tâches. A permis de prioriser les tâches du projet et d'avoir une vue d'ensemble des tâches pour le projet et de ne plus avancer dans tout les sens.
 - Mise au propre sur github du systèmes de coordonnées et du dépliage pour demander des commentaires sur le slack.
 - Début de l'analyse pour l'application de démonstration. Les recherches se concentre sur une application web et les diverses fonctionnalités que pourrait implémenter l'application.
-- Début de la rédaction des spécifications détaillées
+
 
 # Semaine 5, 18.02.2019 - 24.03.2019
 - Corriger pv livetesting. Création d'une liste de bug et de leurs éventuelles idée de correction. Plus de clarté sur l'état de fonctionnement du cube et des scripts.
