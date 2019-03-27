@@ -42,7 +42,23 @@ L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le po
 L'API doit fournir la possiblité de gérer plusieurs utilisateurs connectés en même temps sur l'API. Elle doit aussi permettre de redonner le contrôle à un master à tout moment.
 
 ## Application de démonstration
-Il faut fournir une application qui met en valeur les fonctionalités de l'API
+Il faut fournir une application web qui met en valeur les fonctionnalités de l'API. Un dépliage du cube et présenter, on peut sélectionner plusieurs parties du cube, un jeu d'animation est proposé pour chaque partie sélectionnable. on peut soit lancer l'animation sélectionner soit créer un séquence à envoyer.
+### Parties du cube
+- les 4 "faces"
+- les rangées de carrées horizontales et verticales
+- les rangées de ledstrips horizontal et verticales
+- les ledstrips
+
+### Fonctionnalité:
+- créer un animation
+- se connecter
+- envoyer l'animation au cube,
+- créer une séquence d'animation
+- envoyer un animation en directe (sans séquence)
+
+### Fonctionnalités avancées
+- Passer sur le cube avec doigt ou souris et allumer les leds.
+
 
 # Tâches
 
