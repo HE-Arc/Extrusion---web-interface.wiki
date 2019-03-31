@@ -37,9 +37,33 @@
 
 
 Description tâches
-1.
-2.
-3.
-4.
-5.
+1. Comprendre comment marche le cube (réseau et leds) et trouver un système de coordonnées et un dépliage qui sera la référence pour le projet
+    - Comprendre le câblage
+    - Trouver un système de coordonnées
+    - Trouver un dépliage
+
+2. Analyse des solutions pour créer un application de démonstration qui emploie l'API
+
+3. Décrire le projet et toute ses spécifications afin de savoir les objectifs à atteindre
+
+4. Etude des différentes technologies utile pour le projet
+ 
+5. Les premiers tests ont montrés que la partie réseau est complexe et pas bien comprise. Il faut donc mettre en place un protocole de test pour comprendre en profondeur le fonctionnement des protocoles et du cube.
+
 6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
