@@ -47,6 +47,7 @@ Description tâches
 4. Etude des différentes technologies utile pour le projet
  
 5. Les premiers tests ont montrés que la partie réseau est complexe et pas bien comprise. Il faut donc mettre en place un protocole de test pour comprendre en profondeur le fonctionnement des protocoles et du cube.
+    - Prise en main du matériel de test en local 
     - Tester de commande
     - Tester la synchronisation
     - Tester les limites de la librairie StupidArtnet
