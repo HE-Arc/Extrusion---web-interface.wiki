@@ -7,8 +7,6 @@
 **Définition**: 
  - En local:  avec le matériel prêté par la case à choc
 
-## document excel [liste format excel](https://github.com/HE-Arc/Extrusion---web-interface/wiki/planning.xlsx)
-
 |N° |Titre                                                 |pondération(1-5)|temps minimum (heure)|temps maximum (heure)|Dépendances|
 |---|------------------------------------------------------|----------------|---------------------|---------------------|-----------|
 |1  |Définir l'architecture du cube                        |3               |3                    |4                    |           |
