@@ -1,17 +1,23 @@
-# Semaine 6, 15.02.2019 - 31.03.2019
+# Semaine 7, 01.02.2019 - 07.03.2019
+- Liste des tâches dans un ordre cohérent. Pour plus de clarté la liste des tâches à été mise dans l'ordre hypothétique de leurs réalisations.
+- Mise au propre de la page dépliage et système de coordonnées. Mise au propre pour request of comments
+- 
+
+
+# Semaine 6, 25.03.2019 - 31.03.2019
 - Rédaction tableau des tâches. A permis de prioriser les tâches du projet et d'avoir une vue d'ensemble des tâches pour le projet et de ne plus avancer dans tout les sens.
 - Mise au propre sur github du systèmes de coordonnées et du dépliage pour demander des commentaires sur le slack.
 - Début de l'analyse pour l'application de démonstration. Les recherches se concentre sur une application web et les diverses fonctionnalités que pourrait implémenter l'application.
 
 
-# Semaine 5, 18.02.2019 - 24.03.2019
+# Semaine 5, 18.03.2019 - 24.03.2019
 - Corriger pv livetesting. Création d'une liste de bug et de leurs éventuelles idée de correction. Plus de clarté sur l'état de fonctionnement du cube et des scripts.
  
 - Prise en main de MadMapper et regarder le mapping. Dans le mapping de MadMapper il y a une logique pour l'adressage des leds. Après un comparaison avec le fichier json fournit pour les scripts python on remarque qu'il y a des adresse qui ne corresponde pas. En corrigants les erreurs ça peut peut-être corriger l'erreur de chevauchement dans le simulateur.
 
 - Trouver un système de coordonnées 
 
-# Semaine 4, 11.02.2019 - 17.03.2019
+# Semaine 4, 11.03.2019 - 17.03.2019
 - Rédaction pv du livetesting [lien](https://github.com/HE-Arc/Extrusion---web-interface/wiki/PV-s%C3%A9ance-06.03.2019-Livetesting-Case-%C3%A0-Chocs)
 A permis de mettre en avant les nombreux bug sur le cube et lors de l'envoie de packet. Il faut mettre en place un protocole de test pour arrivé à un mappage correcte et pouvoir envoyer des ordres au cube par le réseau sans erreur ou latence.
 - Analyse des scripts python pour comprendre comment les paquets sont envoyés. A permis de comprendre et de prendre en main les technologie DMX512 et ArtNet et de comprendre comment sont formés et envoyé les ordres au cube sur le réseau. Il faut regarder en détail ce que fait StupideArtNet, pas sur qu'il respecte entièrement les normes ArtNet surtout au niveau du séquençage des paquets. Il faudrait aussi essayer OLA ArtNet pour voir les différences.
@@ -19,7 +25,7 @@ A permis de mettre en avant les nombreux bug sur le cube et lors de l'envoie de 
 - Début dépliage du cube. Mettre en en place plusieurs façon de déplier le cube pour se le représenter en 2D. Il est difficile de savoir comment représenter ce cube à plat car il est extrudé. Cette première partie de dépliage garde les face du cube dans un même block. Il n'est pas facile avec les blocks de trouver un bonne représentation. Il faut penser à utiliser un autre système que de garder le face en block. Avec les dépliage actuelle on peut voir déjà quelques systèmes de coordonnées intéressant. 
 
 
-# Semaine 3, 04.02.2019 - 10.03.2019
+# Semaine 3, 04.03.2019 - 10.03.2019
 - Correction cahier des charges: 
 Ajouts des tâches: 
 Définir des représentations du cube, Analyser plusieurs systèmes de coordonnées pour le cube.
