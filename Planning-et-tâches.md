@@ -49,9 +49,21 @@ Description tâches
 4. Etude des différentes technologies utile pour le projet
  
 5. Les premiers tests ont montrés que la partie réseau est complexe et pas bien comprise. Il faut donc mettre en place un protocole de test pour comprendre en profondeur le fonctionnement des protocoles et du cube.
+    - Tester de commande
+    - Tester la synchronisation
+    - Tester les limites de la librairie StupidArtnet
+    - Tester la fréquence
 
-6.
-7.
+
+6. Cette partie sert à comprendre comment atteindre les leds. Il faut comprendre le câblage voir si tout fonctionne et ensuite essayer de trouver pour chaque led son adresse
+    - Tester le câblage du cube
+    - Tester l'adressage des leds
+    - Vérifier le fonctionnement des leds
+
+7. Les tests peuvent se faire en deux étape. Première étapes en local et dans un deuxième temps sur le cube lui même.
+    - Tester en local 
+    - Tester sur le cube
+
 8.
 9.
 10.
