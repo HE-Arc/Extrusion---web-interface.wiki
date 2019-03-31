@@ -64,18 +64,28 @@ Description tâches
     - Tester en local 
     - Tester sur le cube
 
-8.
-9.
-10.
-11.
-12.
+8. Il faut exécuter le protocole de test pour comprendre l'adressage des leds
+    - Tester sur le cube
+
+9. Après avoir fait les tests il faut en tirer des conclusion et voir jusqu'ou on peut fixer les limites de l'API. Il faut essayer de faire correspondre le système d'adressage choisi avec les résultats et voir si il est toujours approprié
+    - Faire correspondre le système de coordonnées choisi avec l'adressage physique
+
+10. Il faut établir un conception de base de l'API, comment on atteints un leds, les requêtes que l'on peut envoyer, les réponses que peut fournir l'api, retourner l'état du cube.
+    - Base de l'API- Définir niveau de profondeur
+
+
+11. 
+
+12. L'api doit fournir un système de buffer pour gérer plusieurs utilisateurs en même temps
 13.
 14.
-15.
+15. Une fois les adresses des leds connues il faut modifié le simulateur pour correspondre à la réalité
+
 16.
 17.
 18.
 19.
-20.
+20. Durant toute l'implémentation il faut  mettre en place des processus de tests
+    - Tester toute les fonctionnalités
 21.
 22.
