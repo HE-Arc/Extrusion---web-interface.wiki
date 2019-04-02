@@ -14,6 +14,8 @@ L'API REST sert de liaison entre un utilisateur et le cube. Elle permet une abst
 
 - Prévoir une animation si rien n'est envoyé à l'API (reprendre celle de MadMapper.
 
+- Prévoir un fonction de réinitialisation (Tout remettre à 0)
+
 
 ## Création de Tests
 
