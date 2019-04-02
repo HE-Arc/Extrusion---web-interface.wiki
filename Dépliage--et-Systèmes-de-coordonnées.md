@@ -12,8 +12,11 @@ https://cubecaseachocs.slack.com/archives/CGKGKJ9QA/p1551965116007700
 
  
 ## Proposition de dépliage
-## Référence pour le dépliage
+## Référence pour le dépliage 
+### Schématique
 [[img/depliage/base.PNG]]
+### Réel
+[[img/Reel.PNG]]
 
 ## Dépliage
 L'idée de se dépliage et de voir le cube comme si les parois était tomber sur les cotés.
