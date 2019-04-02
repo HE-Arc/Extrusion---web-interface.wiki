@@ -31,6 +31,7 @@
 |20 |Ecrire Protocole de tests de l'API                    |5               |                     |                     |           |
 |21 |Implémentation du système de séquence                 |1               |                     |                     |13         |
 |22 |Implémentation de l'application de démonstration      |2               |                     |                     |14         |
+|23 |Configuration serveur et déploiement     |3              |                     |                     |         |
 
 
 
