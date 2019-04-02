@@ -31,10 +31,10 @@ Ces test permettent de posséder des bases solides pour commencer la conception 
 
 ## Application de démonstration
 L'application de démonstration permet de mettre en valeur le fonctionnement de l'api.
-C'est un application web 
-- Permet d'allumer des leds en direct
-- Permet d'envoyer un séquence d'animation
-- Permet de se connecter (multi-utilisateur)
-- Permet au superUser de reprendre la main
+C'est une application web qui permet de:
+- Allumer des leds en direct
+- Envoyer un séquence d'animation
+- Se connecter (multi-utilisateur)
+- SuperUser de reprendre la main
     - Réinitialiser le cube
     - lancer l'animation de base.
