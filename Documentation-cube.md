@@ -19,6 +19,12 @@ Dans le cube reel, il y a 2 univers qui ont une panne physique. (4b / 8b).
 ## Réseau local cube
 [[img/network.PNG]]
 
+## Schéma de l'installation
+[[img/schema2.jpeg]]
+
+## Image des Racks (câblage)
+[[img/rack.jpg]]
+
 ## Subnet, Universe (SubUni)
 Le subnet et universe sont représentés sur 8 bits. Il y a 4 bits pour le subnet et 4 bits pour l'universe.
 Le subnet et l'universe sont dans le même octet.
