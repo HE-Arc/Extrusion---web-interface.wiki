@@ -34,7 +34,7 @@
 
 
 
-Description tâches
+## Description tâches
 1. Comprendre comment marche le cube (réseau et leds) et trouver un système de coordonnées et un dépliage qui sera la référence pour le projet
     - Comprendre le câblage
     - Trouver un système de coordonnées
