@@ -1,7 +1,11 @@
 # Semaine 7, 01.02.2019 - 07.03.2019
 - Liste des tâches dans un ordre cohérent. Pour plus de clarté la liste des tâches à été mise dans l'ordre hypothétique de leurs réalisations.
-- Mise au propre de la page dépliage et système de coordonnées. Mise au propre pour request of comments
-- 
+- Mise au propre de la page dépliage et système de coordonnées. Mise au propre pour request of comments. Ajout d'une photo réelle du cube pour mieux comprendre le dépliage.
+- Mise au propre de la documentation Réseau. Le schéma du réseau a été changer pour faire apparaître les différents échange avec leurs protocoles, cela permet une meilleurs compréhension des échanges réseau.
+- Mise au propre de de la documentation de cube. Ajout d'un schéma de l'infrastructure pour une meilleure vue d'ensemble de l'installation. Ajout d'une photo du rack Artnet/DMX de la case à chocs pour se donner une idée de l'installation.
+- Rédaction des spécifications détaillées. A fait un résumé des divers fonctionnalités que le projet doit fournir et d'avoir un vision d'ensemble des fonctionnalités.
+- Premier tests avec le matériel de la case. 
+
 
 
 # Semaine 6, 25.03.2019 - 31.03.2019
