@@ -18,5 +18,14 @@ L'API REST sert de liaison entre un utilisateur et le cube. Elle permet une abst
 
 
 ## Création de Tests
+L'infrastructure et les protocoles de communication entre le réseau et le cube ne sont pas comprises à 100%. Il faut donc établir 2 phases de tests pour être sûr de comprendre le fonctionnement et le comportement du cube.
+- La première phase de test se concentre sur la partie réseau. Il faut établir un protocole de test rigoureux pour arriver à comprendre le fonctionnement du cube en fonction des paquets envoyer. Les test s'effectue en 2 temps.
+    - En local avec du matériel similaire mais pas complètement identique. Permet de comprendre le fonctionnement des leds et sa réaction au informations envoyée sur le réseau.
+    - Sur le cube lui même pour valider les tests local et être sur du comportement du cube.
+- La deuxième phase emploie les résultats de la première phase de test pour comprendre comment les leds fonctionnent. Il faut comprendre 2 paramètres importants.
+    - Le câblage
+    - l'adressage
+
+Ces test permettent de posséder des bases solides pour commencer la conception de l'api.
 
 ## Application de démonstration
