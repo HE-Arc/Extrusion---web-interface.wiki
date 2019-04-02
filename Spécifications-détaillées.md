@@ -8,6 +8,7 @@ L'API REST sert de liaison entre un utilisateur et le cube. Elle permet une abst
     - rangée horizontale, verticale de ledstrips
     - Ledstrip
     - led
+
 - On doit pouvoir gérer une file d'envoie. Si plusieurs utilisateurs sont connectés au cube en même temps, il faut gérer un ordre de priorité pour envoyer les instructions au cube.
 
 - Un administrateur doit pouvoir reprendre le contrôle à tout moment. Un superUser peut si il le veut prendre le contrôle total du cube et mettre en attente ou vider la file d'envoie.
@@ -29,3 +30,11 @@ L'infrastructure et les protocoles de communication entre le réseau et le cube 
 Ces test permettent de posséder des bases solides pour commencer la conception de l'api.
 
 ## Application de démonstration
+L'application de démonstration permet de mettre en valeur le fonctionnement de l'api.
+C'est un application web 
+- Permet d'allumer des leds en direct
+- Permet d'envoyer un séquence d'animation
+- Permet de se connecter (multi-utilisateur)
+- Permet au superUser de reprendre la main
+    - Réinitialiser le cube
+    - lancer l'animation de base.
