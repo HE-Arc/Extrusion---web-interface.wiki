@@ -5,7 +5,7 @@ Issue sur le dépliage du cube:
 
 https://github.com/HE-Arc/Extrusion---web-interface/issues/2
 
-Conversation Slack ou le dépliage est mentionné: 
+Conversation Slack où le dépliage est mentionné: 
 
 https://cubecaseachocs.slack.com/archives/CGKGKJ9QA/p1551965116007700
 
