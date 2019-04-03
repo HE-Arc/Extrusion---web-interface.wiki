@@ -1,6 +1,7 @@
 # Dépliage et systèmes de coordonnées
 ## Introduction
 Cette page présente le dépliage 2d et le système de coordonnées qui ont été retenus. Le dépliage est tel qu'il pourrait être représenter dans l'application de démonstration. Le système de coordonnées est une façon d'atteindre chaque partie du cube avec un système cohérent.
+
 Issue sur le dépliage du cube: 
 
 https://github.com/HE-Arc/Extrusion---web-interface/issues/2
