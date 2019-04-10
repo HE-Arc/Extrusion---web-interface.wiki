@@ -45,7 +45,16 @@ Il est important de comprendre le comportement du cube face à l'envoie de paque
 
 
 ### Test phase avec ArtSync (partie Dynamique):
-1. Répéter test 1 à 3 de la partie sans ArtSync dynamique
-    - Regarder si les nodes sont ArtSyn compatible
-2 .  Répéter test 4 de la partie avec ArtSync en envoyant les ArtSync avec un intervalle de temps de 2 secondes
-    - Regarder si la l'envoie en continue est possible avec un ArtSync
+1. Répéter test 1 à 3 de la partie sans ArtSync dynamique en envoyant un ArtSync au même intervalle
+    - Regarder s'il est possible d'envoyer des animations avec ArtSync
+2 .  Répéter test 4 de la partie avec ArtSync en envoyant les ArtSync au même intervalle que l'animation
+    - Regarder s'il est possible de mettre an pause une animation tout en synchronisant les deux parties du cube
+
+
+## Fichier log et enregistrement des résultats
+Chaque test enregistrer des informations dans un fichier log.
+- Heure de lancement du test
+- Quel test a été lancé
+- Donnée et heure d'envoie des paquets ArtNet/DMX 
+ 
+Lors des tests un tableur excel doit être rempli avec la réussite ou non des tests et les remarques éventuelles 
