@@ -19,7 +19,7 @@
 |8  |Tests des leds                                        |4               |3                    |4                    |6          |
 |9  |Etudier le résultats des tests                        |4               |5                    |6                    |7,8        |
 |10 |Conception de l'API                                   |5               |20                   |30                   |9          |
-|11 |Conception de la sécurité (système d'authentification)|5               |20                   |                     |10         |
+|11 |Système d'authentification|5               |20                   |                     |10         |
 |12 |Conception du mode multi-utilisateur                  |4               |10                   |15                   |11         |
 |13 |Conception système de séquence                        |2               |10                   |15                   |10         |
 |14 |Conception de l'application de démonstration          |3               |10                   |12                   |13         |
