@@ -58,3 +58,7 @@ Chaque test enregistrer des informations dans un fichier log.
 - Donnée et heure d'envoie des paquets ArtNet/DMX 
  
 Lors des tests un tableur excel doit être rempli avec la réussite ou non des tests et les remarques éventuelles 
+
+
+## test local
+Si possible lancer les tests en local et faire des premières constatations
