@@ -1,3 +1,8 @@
+# Semaine 7, 08.04.2019 - 14.04.2019
+- Test sur le matériel de la case. Apres plusieurs essais, il est toujours impossible d'envoyer correctement des données aux leds. Au bout d'un moment le node n'était plus détecté sans raison particulière, les tests n'ont donc pas pu être conitnués.
+- Rédaction protocole de test pour la partie réseau. C'est un marche à suivre pour tester le cube à la case chocs. Si elle est faite en entier elle peut prendre beaucoup de temps.
+- Début implémentation des test. Création de la classe pour envoyer des ArtSync, les paquets ArtSync envoyées ont été comparé avec ceux de madmapper et sont identiques, donc la classe fonctionne,
+
 # Semaine 7, 01.04.2019 - 07.04.2019
 - Liste des tâches dans un ordre cohérent. Pour plus de clarté la liste des tâches à été mise dans l'ordre hypothétique de leurs réalisations.
 - Mise au propre de la page dépliage et système de coordonnées. Mise au propre pour request of comments. Ajout d'une photo réelle du cube pour mieux comprendre le dépliage.
