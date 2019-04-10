@@ -74,19 +74,19 @@
     - Base de l'API- Définir niveau de profondeur
 
 
-11. 
+11. Mettre en place un système d'authentification pour permettre seulement aux personnes autorisées d'avoir accès au cube.
 
 12. L'api doit fournir un système de buffer pour gérer plusieurs utilisateurs en même temps
-13.
-14.
+13. Mettre en place un système de séquences pour permettre d'envoyer des des ordres à la suite au cube
+14. Créer des maquettes et des diagrammes de conceptions pour l'application web de démonstration
 15. Une fois les adresses des leds connues il faut modifié le simulateur pour correspondre à la réalité
 
-16.
-17.
-18.
-19.
+16. Mettre en mémoire ou en DB les informations d'adressage du cube
+17. Implémenter les fonctions de bases pour atteindre le cube depuis l'API
+18. Implémenter les fonctions de file pour permettre à plusieurs utilisateurs de se connecter et d'envoyer des ordres au cube
+19. Implémenter un système d'authentification pour les utilisateurs qui on le droit d'accéder au cube
 20. Durant toute l'implémentation il faut  mettre en place des processus de tests
     - Tester toute les fonctionnalités
-21.
-22.
-23.
+21. Implémenter le système qui permet d'envoyer plusieurs ordre à la suite au cube
+22. Implémenter l'application de démonstration (coder l'application)
+23. Configurer le serveur pour recevoir l'api
