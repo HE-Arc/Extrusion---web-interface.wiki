@@ -1,6 +1,6 @@
 # Semaine 9, 22.04.2019 - 18.04.2019
 - Implémentation des tests pour la partie réseau en suivant le protocole de test réseau. Beaucoup de difficultés pour envoyer en continu des paquets avec un artSync, Création de la classe SychronizerArtSync pour résoudre le problème.
-- Implémentation d'un système de log pour les tests. Il manque encore des informations, il faut compléter les logs poru avoir une meilleur représentations de ce qu'il se passe.
+- Implémentation d'un système de log pour les tests. Il manque encore des informations, il faut compléter les logs poru avoir une meilleure représentation de ce qu'il se passe.
 
 # Semaine 8, 08.04.2019 - 14.04.2019
 - Test sur le matériel de la case. Apres plusieurs essais, il est toujours impossible d'envoyer correctement des données aux leds. Au bout d'un moment le node n'était plus détecté sans raison particulière, les tests n'ont donc pas pu être conitnués.
