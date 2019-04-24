@@ -1,4 +1,8 @@
-# Semaine 7, 08.04.2019 - 14.04.2019
+# Semaine 9, 22.04.2019 - 18.04.2019
+- Implémentation des tests pour la partie réseau en suivant le protocole de test réseau
+- Implémentation d'un système de log pour les tests
+
+# Semaine 8, 08.04.2019 - 14.04.2019
 - Test sur le matériel de la case. Apres plusieurs essais, il est toujours impossible d'envoyer correctement des données aux leds. Au bout d'un moment le node n'était plus détecté sans raison particulière, les tests n'ont donc pas pu être conitnués.
 - Rédaction protocole de test pour la partie réseau. C'est un marche à suivre pour tester le cube à la case chocs. Si elle est faite en entier elle peut prendre beaucoup de temps.
 - Début implémentation des test. Création de la classe pour envoyer des ArtSync, les paquets ArtSync envoyées ont été comparé avec ceux de madmapper et sont identiques, donc la classe fonctionne,
