@@ -1,3 +1,10 @@
+# Semaine 11, 20.04.2019 - 27.04.2019
+## Lundi
+- Ecriture des animations et des tests dynamiques. Pour synchroniser le envoies de paquet avec artsync, 2 classes ont été créés (ArtNetGroup et ArtSyncGroup). Ces deux classes permettent de faire toute les opérations d'envoie et de synchronisation sur tout les objet StupipArtNet et StupidArtSync instancier pour l'envoie.
+- Vérification des tests avec ArtNetominator. A permis de corriger des bug sur la synchronisation des animations des tests 
+
+
+-----------------------------------------------------------------------------
 # Semaine 9, 22.04.2019 - 18.04.2019
 - Implémentation des tests pour la partie réseau en suivant le protocole de test réseau. Beaucoup de difficultés pour envoyer en continu des paquets avec un artSync, Création de la classe SychronizerArtSync pour résoudre le problème.
 - Implémentation d'un système de log pour les tests. Il manque encore des informations, il faut compléter les logs pour avoir une meilleure représentation de ce qu'il se passe.
