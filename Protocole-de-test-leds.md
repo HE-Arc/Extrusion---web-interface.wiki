@@ -11,6 +11,11 @@ Points importants:
 - Une led ne peut pas pas être sur plusieurs univers
 - Il est possible qu'il y ait du chevauchement d'adresse pour les leds
 
+## Matériel
+- Cube et node ArtNet/DMX fourni par la case-à-chocs
+- Réseau local fourni par la case-à-chocs
+- Ordinateur pour envoyer les commandes
+- Camera Pour visualiser le cube
 
 ## Phase 1
 La phase 1 consiste à connaitre les univers qui sont fonctionnels et savoir à quelle partie du cube il appartient.
@@ -24,4 +29,6 @@ La phase 2 consiste à connaitre les adresses de chaque ledstrip sur les univers
 Flasher les universe de 27 en 27 adresses et regarder les ledstrips qui s'allument.
 - Noter la correspondance ledstrip adresse de fin e de début.
 
+
+## Fichier de log
 
