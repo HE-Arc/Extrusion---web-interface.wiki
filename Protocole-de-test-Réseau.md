@@ -113,3 +113,30 @@ Si possible lancer les tests en local et faire des premières constatations
 
 python lib\BlackoutUniverse.py 192.168.0.50 0
 
+
+## Remarques
+
+|N° Test|Remarque|
+|----|----|
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
+|1||
