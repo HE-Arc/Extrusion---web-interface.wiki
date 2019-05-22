@@ -66,47 +66,47 @@ Si possible lancer les tests en local et faire des premières constatations
 ## Commandes
 ### statique non conitnue:
 
-python tests\static\test1.py noartsync 192.168.0.50 0
-python tests\static\test1.py artsync 192.168.0.50 0 0
+1.  python tests\static\test1.py noartsync 192.168.0.50 0
+2.  python tests\static\test1.py artsync 192.168.0.50 0 0
 
-python tests\static\test2.py noartsync 192.168.0.50 0 1
-python tests\static\test2.py artsync 192.168.0.50 0 1 0
+3. python tests\static\test2.py noartsync 192.168.0.50 0 1
+4. python tests\static\test2.py artsync 192.168.0.50 0 1 0
 
-python tests\static\test3.py noartsync 192.168.0.50 192.168.0.51 0 0
-python tests\static\test3.py artsync 192.168.0.50 192.168.0.51 0 0 0
+5. python tests\static\test3.py noartsync 192.168.0.50 192.168.0.51 0 0
+6. python tests\static\test3.py artsync 192.168.0.50 192.168.0.51 0 0 0
 
 ### statique continue:
 
-python tests/static/test1_continuous.py noartsync 192.168.0.50 0 5 
-python tests/static/test1_continuous.py artsync 192.168.0.50 0 5 1
+7. python tests/static/test1_continuous.py noartsync 192.168.0.50 0 5 
+8. python tests/static/test1_continuous.py artsync 192.168.0.50 0 5 1
 
-python tests/static/test2_continuous.py noartsync 192.168.0.50 0 1 5
-python tests/static/test2_continuous.py artsync 192.168.0.50 0 1 5 2
+9. python tests/static/test2_continuous.py noartsync 192.168.0.50 0 1 5
+10. python tests/static/test2_continuous.py artsync 192.168.0.50 0 1 5 2
 
-python tests/static/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 5 1
-python tests/static/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 5 1
+11. python tests/static/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 5 1
+12. python tests/static/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 5 1
 
 ### dynamique non continue:
 
-python tests/dynamic/test1.py noartsync 192.168.0.50 0 0.1
-python tests/dynamic/test1.py artsync 192.168.0.50 0 0.1
+13. python tests/dynamic/test1.py noartsync 192.168.0.50 0 0.1
+14. python tests/dynamic/test1.py artsync 192.168.0.50 0 0.1
 
-python tests/dynamic/test2.py noartsync 192.168.0.50 0 1 0.1
-python tests/dynamic/test2.py artsync 192.168.0.50 0 1 0.1
+15. python tests/dynamic/test2.py noartsync 192.168.0.50 0 1 0.1
+16. python tests/dynamic/test2.py artsync 192.168.0.50 0 1 0.1
 
-python tests/dynamic/test3.py noartsync 192.168.0.50 192.168.0.51 0 0 0.1
-python tests/dynamic/test3.py artsync 192.168.0.50 192.168.0.51 0 0 0.1
+17. python tests/dynamic/test3.py noartsync 192.168.0.50 192.168.0.51 0 0 0.1
+18. python tests/dynamic/test3.py artsync 192.168.0.50 192.168.0.51 0 0 0.1
 
 ### dynamique continue:
 
-python tests/dynamic/test1_continuous.py noartsync 192.168.0.50 0 0.1 10
-python tests/dynamic/test1_continuous.py artsync 192.168.0.50 0 0.1 10
+19. python tests/dynamic/test1_continuous.py noartsync 192.168.0.50 0 0.1 10
+20. python tests/dynamic/test1_continuous.py artsync 192.168.0.50 0 0.1 10
 
-python tests/dynamic/test2_continuous.py noartsync 192.168.0.50 0 1 0.1 10
-python tests/dynamic/test2_continuous.py artsync 192.168.0.50 0 1 0.1 10
+21. python tests/dynamic/test2_continuous.py noartsync 192.168.0.50 0 1 0.1 10
+22. python tests/dynamic/test2_continuous.py artsync 192.168.0.50 0 1 0.1 10
 
-python tests/dynamic/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 0.1 10
-python tests/dynamic/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 0.1 10
+23. python tests/dynamic/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 0.1 10
+24. python tests/dynamic/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 0.1 10
 
 
 ### Blackout univers:
