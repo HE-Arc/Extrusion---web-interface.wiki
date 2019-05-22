@@ -1,6 +1,6 @@
-Cette page décrit le protocole de test Réseau pour comprendre le fonctionnement du cube.
+Cette page décrit le protocole de test led pour comprendre le fonctionnement du cube.
 
-# Protocole de test Réseau
+# Protocole de test led
 Le but de ces tests est de comprendre à quelle adresse appartient chaque led. Une led appartient à un univers qui est composé de 512 adresses de 1 octet. Chaque leds possède 3 adresse.
 
 Chaque ledstrip possède 27 leds soit 81 adresses. Comme 512 n'est pas divisible par 27 des ledstrip se retrouve sur plusieurs univers ce qui ajoute une difficulté aux tests.
@@ -19,6 +19,9 @@ Flasher tout le univers 1 après l'autre sur les deux parties du cube en même t
 - Noter si fonctionnel et quelle partie du cube (toit-vitre, case-cheminée)
 
 ## Phase 2
+La phase 2 consiste à connaitre les adresses de chaque ledstrip sur les univers fonctionnels.
 
+Flasher les universe de 27 en 27 adresses et regarder les ledstrips qui s'allument.
+- Noter la correspondance ledstrip adresse de fin e de début.
 
 
