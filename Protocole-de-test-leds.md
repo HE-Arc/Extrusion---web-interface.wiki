@@ -27,7 +27,7 @@ Flasher tout le univers 1 après l'autre sur les deux parties du cube en même t
 La phase 2 consiste à connaitre les adresses de chaque ledstrip sur les univers fonctionnels.
 
 Flasher les universe de 27 en 27 adresses et regarder les ledstrips qui s'allument.
-- Noter la correspondance ledstrip adresse de fin e de début.
+- Noter la correspondance ledstrip adresse de fin et de début.
 
 
 ## Fichier log et enregistrement des résultats
