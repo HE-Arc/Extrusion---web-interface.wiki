@@ -30,5 +30,11 @@ Flasher les universe de 27 en 27 adresses et regarder les ledstrips qui s'allume
 - Noter la correspondance ledstrip adresse de fin e de début.
 
 
-## Fichier de log
+## Fichier log et enregistrement des résultats
+Chaque test enregistrer des informations dans un fichier log.
+- Heure de lancement du test
+- Quel test a été lancé
+- Donnée et heure d'envoie des paquets ArtNet/DMX 
+ 
+Pour chaque phase il faut reporter sur un dessins du cube les résultats
 
