@@ -38,3 +38,11 @@ Chaque test enregistrer des informations dans un fichier log.
  
 Pour chaque phase il faut reporter sur un dessins du cube les résultats
 
+## Commandes
+### Univers
+
+
+### Partie d'univers
+
+python tests/led/leds.py noartsync 192.168.1.116 0 56 100
+python tests/led/leds.py artsync 192.168.1.116 0 56 100
