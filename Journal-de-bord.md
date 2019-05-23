@@ -2,7 +2,12 @@
 ## Lundi
 - Ecriture des animations et des tests dynamiques. Pour synchroniser le envoies de paquet avec artsync, 2 classes ont été créés (ArtNetGroup et ArtSyncGroup). Ces deux classes permettent de faire toute les opérations d'envoie et de synchronisation sur tout les objet StupipArtNet et StupidArtSync instancier pour l'envoie.
 - Vérification des tests avec ArtNetominator. A permis de corriger des bug sur la synchronisation des animations des tests 
+## Mardi
+- Tests est corrections des tests. Beaucoup de choses comprises avec l'écriture des premiers tests. Modification des tests pour fonctionner avec ArtNetominator et éviter les ArtSync conflit. Il ne faut pas de pause apres l'envoie du premier ArtSync sinon il y a un conflit.
 
+## Mercredi
+- Rendre les tests 100% fonctionnels et création du protocole de test pour les leds. Création d'un animation pour allumer une seule partie de l'univers. Création de toute les commandes à lancer pour les tests. Création des documents à remplir lors des tests.
+- Rédaction du planning 
 
 -----------------------------------------------------------------------------
 # Semaine 9, 22.04.2019 - 18.04.2019
