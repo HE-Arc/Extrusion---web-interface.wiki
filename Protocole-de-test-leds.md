@@ -44,5 +44,8 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 
 ### Partie d'univers
 
-python tests/led/leds.py noartsync 192.168.1.116 0 56 100
-python tests/led/leds.py artsync 192.168.1.116 0 56 100
+5. python tests/led/leds.py noartsync 192.168.1.116 0 56 100
+6. python tests/led/leds.py artsync 192.168.1.116 0 56 100
+
+7. python tests/led/leds_continuous.py noartsync 192.168.1.116 0 56 78 2
+8. python tests/led/leds_continuous.py artsync 192.168.1.116 0 56 78 2
