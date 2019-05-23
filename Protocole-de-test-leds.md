@@ -40,17 +40,17 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 
 ## Commandes
 ### Univers
-0. **mode, ip, univers, start_channel, end_channel** 
+#### **options: mode, ip, univers, start_channel, end_channel** 
 1. python tests/led/leds.py noartsync 192.168.1.116 0 1 512
 2. python tests/led/leds.py artsync 192.168.1.116 0 1 512
-
+#### **options: mode, ip, univers, start_channel, end_channel, duration** 
 4. python tests/led/leds_continuous.py noartsync 192.168.1.116 0 1 512 2
 5. python tests/led/leds_continuous.py artsync 192.168.1.116 0 1 512 2
 
 ### Partie d'univers
-
+#### **options: mode, ip, univers, start_channel, end_channel** 
 5. python tests/led/leds.py noartsync 192.168.1.116 0 56 100
 6. python tests/led/leds.py artsync 192.168.1.116 0 56 100
-
+#### **options: mode, ip, univers, start_channel, end_channel, duration** 
 7. python tests/led/leds_continuous.py noartsync 192.168.1.116 0 56 78 2
 8. python tests/led/leds_continuous.py artsync 192.168.1.116 0 56 78 2
