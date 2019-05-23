@@ -65,52 +65,60 @@ Si possible lancer les tests en local et faire des premières constatations
 
 ## Commandes
 ### statique non conitnue:
-
+#### **options: mode, ip, univers** 
 1.  python tests\static\test1.py noartsync 192.168.0.50 0
-2.  python tests\static\test1.py artsync 192.168.0.50 0 0
+2.  python tests\static\test1.py artsync 192.168.0.50 0 
 
+#### **options: mode, ip, univers, univers** 
 3. python tests\static\test2.py noartsync 192.168.0.50 0 1
-4. python tests\static\test2.py artsync 192.168.0.50 0 1 0
+4. python tests\static\test2.py artsync 192.168.0.50 0 1 
 
+#### **options: mode, ip, ip, univers univers** 
 5. python tests\static\test3.py noartsync 192.168.0.50 192.168.0.51 0 0
-6. python tests\static\test3.py artsync 192.168.0.50 192.168.0.51 0 0 0
+6. python tests\static\test3.py artsync 192.168.0.50 192.168.0.51 0 0 
 
 ### statique continue:
-
+#### **options: mode, ip, univers, duration(sec), (nb_packet)** 
 7. python tests/static/test1_continuous.py noartsync 192.168.0.50 0 5 
-8. python tests/static/test1_continuous.py artsync 192.168.0.50 0 5 1
+8. python tests/static/test1_continuous.py artsync 192.168.0.50 0 5 
 
+#### **options: mode, ip, univers, univers, duration(sec), (nb_packet)** 
 9. python tests/static/test2_continuous.py noartsync 192.168.0.50 0 1 5
-10. python tests/static/test2_continuous.py artsync 192.168.0.50 0 1 5 2
+10. python tests/static/test2_continuous.py artsync 192.168.0.50 0 1 5 
 
-11. python tests/static/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 5 1
-12. python tests/static/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 5 1
+#### **options: mode, ip, ip, univers, univers, duration(sec)** 
+11. python tests/static/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 5 
+12. python tests/static/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 5 
 
 ### dynamique non continue:
-
+#### **options: mode, ip, univers, animation_interval** 
 13. python tests/dynamic/test1.py noartsync 192.168.0.50 0 0.1
 14. python tests/dynamic/test1.py artsync 192.168.0.50 0 0.1
 
+#### **options: mode, ip, univers, universe, animation_interval** 
 15. python tests/dynamic/test2.py noartsync 192.168.0.50 0 1 0.1
 16. python tests/dynamic/test2.py artsync 192.168.0.50 0 1 0.1
 
+#### **options: mode, ip, ip, univers, univers, animation_interval** 
 17. python tests/dynamic/test3.py noartsync 192.168.0.50 192.168.0.51 0 0 0.1
 18. python tests/dynamic/test3.py artsync 192.168.0.50 192.168.0.51 0 0 0.1
 
 ### dynamique continue:
-
+#### **options: mode, ip, univers, animation_interval, pause_time** 
 19. python tests/dynamic/test1_continuous.py noartsync 192.168.0.50 0 0.1 10
 20. python tests/dynamic/test1_continuous.py artsync 192.168.0.50 0 0.1 10
 
+#### **options: mode, ip, univers, univers,animation_interval, pause_time** 
 21. python tests/dynamic/test2_continuous.py noartsync 192.168.0.50 0 1 0.1 10
 22. python tests/dynamic/test2_continuous.py artsync 192.168.0.50 0 1 0.1 10
 
+#### **options: mode, ip, ip, univers, univers, animation_interval, pause_time** 
 23. python tests/dynamic/test3_continuous.py noartsync 192.168.0.50 192.168.0.51 0 0 0.1 10
 24. python tests/dynamic/test3_continuous.py artsync 192.168.0.50 192.168.0.51 0 0 0.1 10
 
 
 ### Blackout univers:
-
+#### **options: ip, univers** 
 python lib\BlackoutUniverse.py 192.168.0.50 0
 
 
