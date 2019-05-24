@@ -13,7 +13,7 @@
 - Début conception système de coordonnées et stockage des données. Essaie de plusieurs système de stockage et de l'envoie de paquet en streaming en changeant les données à la volé. Ecriture de plusieurs fonction d'animation pour essayer le changement à la volée. Tout à l'aire de se passé correctement.
 
 ## Vendredi
-Ecriture du diagramme de classe pour la sauvegarde des données et test.
+Conception du système de stockage. Ecriture du diagramme de classe pour la sauvegarde des données et test.
 
 -----------------------------------------------------------------------------
 # Semaine 9, 22.04.2019 - 18.04.2019
