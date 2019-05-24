@@ -9,6 +9,12 @@
 - Rendre les tests 100% fonctionnels et création du protocole de test pour les leds. Création d'un animation pour allumer une seule partie de l'univers. Création de toute les commandes à lancer pour les tests. Création des documents à remplir lors des tests.
 - Rédaction du planning 
 
+## Jeudi
+- Début conception système de coordonnées et stockage des données. Essaie de plusieurs système de stockage et de l'envoie de paquet en streaming en changeant les données à la volé. Ecriture de plusieurs fonction d'animation pour essayer le changement à la volée. Tout à l'aire de se passé correctement.
+
+## Vendredi
+Ecriture du diagramme de classe pour la sauvegarde des données et test.
+
 -----------------------------------------------------------------------------
 # Semaine 9, 22.04.2019 - 18.04.2019
 - Implémentation des tests pour la partie réseau en suivant le protocole de test réseau. Beaucoup de difficultés pour envoyer en continu des paquets avec un artSync, Création de la classe SychronizerArtSync pour résoudre le problème.
