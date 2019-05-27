@@ -5,29 +5,39 @@
 
 ## Conception API
 
-#### led
-- brightness
-- face_index
-- square_index
-- ledstrip_index
-- led_index
+### led:
+paramètres:
+- brightness [0-255]
+- face_index [0-5]
+- square_index [0-23]
+- ledstrip_index [0-3]
+- led_index [0-26]
+- animation [animation_index]
 
-#### ledstrip
-- brightness
-- face_index
-- square_index
-- ledstrip_index
+### ledstrip:
+paramètres:
+- brightness [0-255]
+- face_index [0-5]
+- square_index [0-23]
+- ledstrip_index [0-3]
+- animation [animation_index]
 
-#### square
-- brightness
-- face_index
-- square_index
+### square:
+paramètres:
+- brightness [0-255]
+- face_index [0-5]
+- square_index [0-23]
+- animation [animation_index]
 
-#### face
-- brightness
-- face_index
+### face:
+paramètres:
+- brightness [0-255]
+- face_index [0-5]
+- animation [animation_index]
 
-#### ledstrip
-- brightness
+### cube:
+paramètres:
+- brightness [0-255]
+- animation [animation_index]
 
 Pas sûr que le cube supporte un allumage complet
