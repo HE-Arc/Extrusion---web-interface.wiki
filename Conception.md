@@ -29,4 +29,5 @@
 
 #### ledstrip
 - brightness
+
 Pas sûr que le cube supporte un allumage complet
