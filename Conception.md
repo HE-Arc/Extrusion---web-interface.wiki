@@ -46,3 +46,17 @@ paramètres:
 - speed [0-5]
 
 Pas sûr que le cube supporte un allumage complet
+
+## Multi-utilisateur
+### Mode:
+#### mode free:
+1. File de séquences envoyées par des utilisateurs ou instructions directes limitées à 10 secondes.
+2. File d'attente avec nombre d'utilisateur en attente
+3. Tout limiter à 10 secondes
+
+
+#### mode master (1 utilisateur)
+Une utilisateur à le contrôle et peut envoyer des séquences ou des instructions directes (seul un admin peut changer de mode)
+
+
+
