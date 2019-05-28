@@ -128,7 +128,7 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 
 |N° Test|Résultat prévue|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
 |----|----|----|----|
-|1|Allume un univers pendant 5 secondes|L'univers s'allume mais reste allumé indéfiniment|
+|1|Allume un univers pendant 5 secondes|<td colspan=2>L'univers s'allume mais reste allumé indéfiniment|
 |2|||
 |3|||
 |4|||
