@@ -136,10 +136,10 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 |6|Allume 1 univers sur chaque partie du cube pendant 5 secondes avec un artsync|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 5 secondes|
 |7|Allume 1 univers pendant 15 seconde, le paquet est envoyé 30 fois par secondes|L'univers 2 s'allume et reste allumé indéfiniment|L'univers 30 s'allume pendant 15 secondes|
 |8|Allume 1 univers pendant 15 seconde, le paquet est envoyé 30 fois par secondes avec un artsync|L'univers 2 s'allume et reste allumé indéfiniment|L'univers 30 s'allume pendant 15 secondes|
-|9|Allume 2 univers pendant 15 secondes sur la même partie du cube, le paquet est envoyé 30 fois par secondes|L'univers 2 et 4 s'allument et restent allumés indéfiniment|L'univers 30 et 35 s'allument pendant 15 secondes|
-|10|||
-|11|||
-|12|||
+|9|Allume 2 univers pendant 15 secondes sur la même partie du cube, les paquets sont envoyé 30 fois par secondes|L'univers 2 et 4 s'allument et restent allumés indéfiniment|L'univers 30 et 35 s'allument pendant 15 secondes|
+|10|Allume 2 univers pendant 15 secondes sur la même partie du cube, le paquet est envoyé 30 fois par secondes avec un artsync|L'univers 2 et 4 s'allument et restent allumés indéfiniment|L'univers 30 et 35 s'allument pendant 15 secondes|
+|11|Allume 1 univers sur chaque partie du cube pendant 15 secondes,les paquets sont envoyé 30 fois par secondes|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 15 secondes|
+|12|Allume 1 univers sur chaque partie du cube pendant 15 secondes,les paquets sont envoyé 30 fois par secondes avec un artsync|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 15 secondes|
 |13|||
 |14|||
 |15|||
