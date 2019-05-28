@@ -154,7 +154,7 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 |24|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur les 2 parties du cube||
 
 ## Test de stream
-Pour ces tests, on envoie tous les univers 30 fois par secondes. L'animation est composé de 3 flash et blackout de tous les univers, d'une monté et descente linéaire et d'une parabole.
+Pour ces tests, on envoie tous les univers 30 fois par secondes. L'animation est composé de 3 flash et blackout , d'une monté et descente linéaire et d'une parabole.
 [[conception/led.PNG]]
 
 
