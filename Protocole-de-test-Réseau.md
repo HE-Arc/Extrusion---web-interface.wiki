@@ -152,3 +152,35 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 |22|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 4|L'animation fonctionne et est synchronisé sur l'univers 30 et 35|
 |23|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 30||
 |24|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 30||
+
+## Test de stream
+Pour ces tests, on envoie tout les univers 30 fois par secondes. L'animation est composé de 3 flash et blackout de tous les univers d'une monté et descente linéaire et d'une parabole.
+[[conception/led.PNG]]
+
+
+1. On lance l'animation sur une seul univers
+2. On lance l'animation sur 2 univers
+3. on lance l'animation sur toute une partie du cube
+
+Tout les tests sont effectués avec un artsync.
+
+|N° Test|Résultat prévue|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
+|----|----|----|----|
+|1|L'univers suis l'animation|L'animation est exécuté correctement et est correctement synchronisée (toute les leds réagissent en même temps|L'animation est exécuté correctement et est correctement synchronisée (toute les leds réagissent en même temps|
+|2|Les univers suivent l'animation|L'animation est exécuté correctement et est correctement synchronisée (toute les leds réagissent en même temps|L'animation est exécuté correctement et est correctement synchronisée (toute les leds réagissent en même temps|
+|3|Tout univers suivent l'animation|L'animation est exécuté correctement et est correctement synchronisée (toute les leds réagissent en même temps|L'animation est exécuté correctement et est correctement synchronisée (toute les leds réagissent en même temps|
+
+## Test de la puissance d'éclairage des leds
+1. Augmenter de 0 à 255 la puissance d'éclairage d'un univers
+
+|N° Test|Résultat prévue|Résultat obtenu|
+|----|----|----|
+|1|Voir la luminosité changer|La luminosité change mais à partir de 15, 16 il semble que la puissance maximale soit atteinte|
+
+## Test ArtSync
+1. Envoyer le premier ArtSync flasher un univers, faire un pause de 2 secondes et envoyer le deuxième ArtSync
+
+|N° Test|Résultat prévue|Résultat obtenu|
+|----|----|----|
+|1|L'Univers est allumé qu'après les 2 secondes de pause|L'univers s'allume directement|
+ 
