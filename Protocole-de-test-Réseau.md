@@ -128,15 +128,15 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 
 |N° Test|Résultat prévue|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
 |----|----|----|----|
-|1|Allume un univers pendant 5 secondes|<td colspan=2>L'univers s'allume mais reste allumé indéfiniment|
-|2|||
-|3|||
-|4|||
-|5|||
-|6|||
-|7|||
-|8|||
-|9|||
+|1|Allume un univers pendant 5 secondes|L'univers 2 s'allume mais reste allumé indéfiniment|L'univers 30 s'allumer et s'éteint au bout de 5 seconde|
+|2|Allumer un univers pendant 5 secondes avec un artsync|L'univers 2 s'allume mais reste allumé indéfiniment|L'univers 30 s'allume et s'éteint au bout de 5 secondes|
+|3|Allume 2 univers pendant 5 secondes sur la même partie du cube|L'univers 2 et 4 s'allument en même temps mais restent allumés indéfiniment|L'univers 30 et 35 s'allument en même temps et s'éteignent au bout de 5 secondes|
+|4|Allume 2 univers pendant 5 secondes sur la même partie du cube avec un artsync|L'univers 2 et 4 s'allument en même temps mais restent allumés indéfiniment|L'univers 30 et 35 s'allument en même temps et s'éteignent au bout de 5 secondes|
+|5|Allume 1 univers sur chaque partie du cube pendant 5 secondes|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 5 secondes|
+|6|Allume 1 univers sur chaque partie du cube pendant 5 secondes avec un artsync|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 5 secondes|
+|7|Allume 1 univers pendant 15 seconde, le paquet est envoyé 30 fois par secondes|L'univers 2 s'allume et reste allumé indéfiniment|L'univers 30 s'allume pendant 15 secondes|
+|8|Allume 1 univers pendant 15 seconde, le paquet est envoyé 30 fois par secondes avec un artsync|L'univers 2 s'allume et reste allumé indéfiniment|L'univers 30 s'allume pendant 15 secondes|
+|9|Allume 2 univers pendant 15 secondes sur la même partie du cube, le paquet est envoyé 30 fois par secondes|L'univers 2 et 4 s'allument et restent allumés indéfiniment|L'univers 30 et 35 s'allument pendant 15 secondes|
 |10|||
 |11|||
 |12|||
