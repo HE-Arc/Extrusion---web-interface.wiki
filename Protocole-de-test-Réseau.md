@@ -139,11 +139,11 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 |9|Allume 2 univers pendant 15 secondes sur la même partie du cube, les paquets sont envoyé 30 fois par secondes|Les univers s'allument et restent allumés indéfiniment|Les univers s'allument pendant 15 secondes|
 |10|Allume 2 univers pendant 15 secondes sur la même partie du cube, le paquet est envoyé 30 fois par secondes avec un artsync|Les univers s'allument et restent allumés indéfiniment|Les univers s'allument pendant 15 secondes|
 |11|Allume 1 univers sur chaque partie du cube pendant 15 secondes,les paquets sont envoyé 30 fois par secondes|Les univers s'allument en même temps, sur case-cheminée il reste allumé indéfiniment et sur toit-vitre il s'éteint au bout de 15 secondes|
-|12|Allume 1 univers sur chaque partie du cube pendant 15 secondes,les paquets sont envoyé 30 fois par secondes avec un artsync|Les univers s'allument en même temps, sur case-cheminée il reste allumé indéfiniment et sur toit-vitre il s'éteint au bout de 15 secondes|
+|12|Allume 1 univers sur chaque partie du cube pendant 15 secondes, les paquets sont envoyé 30 fois par secondes avec un artsync|Les univers s'allument en même temps, sur case-cheminée il reste allumé indéfiniment et sur toit-vitre il s'éteint au bout de 15 secondes|
 |13|Allume les leds les unes après les autres sur 1 univers|L'animation fonctionne|l'animation fonctionne|
 |14|Allume les leds les unes après les autres sur 1 univers avec un artsync|L'animation fonctionne|l'animation fonctionne|
 |15|Allume les leds les unes après les autres sur 2 univers de la même partie du cube|L'animation fonctionne et est synchronisé sur les 2 univers|L'animation fonctionne et est synchronisé sur les 2 univers|
-|16|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync|L'animation fonctionne et est synchronisé sur ls 2 univers|L'animation fonctionne et est synchronisé sur les 2 univers|
+|16|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync|L'animation fonctionne et est synchronisé sur les 2 univers|L'animation fonctionne et est synchronisé sur les 2 univers|
 |17|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes|L'animation fonctionne et est synchronisé sur les 2 parties du cube||
 |18|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync|L'animation fonctionne et est synchronisé sur les 2 parties du cube||
 |19|Allume les leds les unes après les autres sur 1 univers et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne|l'animation fonctionne|
