@@ -201,4 +201,4 @@ La puissance des leds peut aller de 0 à 255 cependant on remarque qu'après 15,
 
 ## Conclusion
 
-Le cube réagit parfaitement au protocole artnet/dmx avec ou sans Artsync. Quand on envoie plus de paquet, un partie du cube garde les leds allumées et l'autre s'éteint au bout de 5 secondes. Le cube supporte très bien l'envoie de tout les univers 30 fois par secondes. L'affichage est synchronisé (il n'y a pas de décalage) entre les deux parties du cube ou entre les univers. La puissance maximale illumination est de environ 15 ou 16
+Le cube réagit parfaitement au protocole artnet/dmx avec ou sans Artsync. Lorsqu'on stop l'envoie de paquet, une partie du cube garde les leds allumées et l'autre s'éteint au bout de 5 secondes. Le cube supporte très bien l'envoie de paquets sur tous les univers 30 fois par secondes. L'affichage est synchronisé (il n'y a pas de décalage) entre les deux parties du cube ou entre les univers. La puissance maximale illumination est de environ 15 ou 16
