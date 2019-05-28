@@ -182,7 +182,7 @@ Tout les tests sont effectués avec un artsync.
 
 |N° Test|Résultat prévue|Résultat obtenu|
 |----|----|----|
-|1|L'Univers est allumé qu'après les 2 secondes de pause|L'univers s'allume directement|
+|1|L'Univers s'allume qu'après les 2 secondes de pause|L'univers s'allume directement|
  
 ## Résumé
 Tous les tests ont fonctionné. Le cube réagit à tous les envoies de paquet artnet/dmx. Les deux parties du cube réagissent de manière différentes.
