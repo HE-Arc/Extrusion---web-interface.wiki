@@ -186,7 +186,7 @@ Tout les tests sont effectués avec un artsync.
  
 ## Résumé
 Tous les tests ont fonctionné. Le cube réagit à tous les envoies de paquet artnet/dmx. Les deux parties du cube réagissent de manière différente.
-- Partie Case-cheminée: Les leds restent allumées même dans le dernier état envoyer, seul l'envoie d'un autre paquet peut faire changer l'allumage.
+- Partie Case-cheminée: Les leds restent allumées dans le dernier état envoyer, seul l'envoie d'un autre paquet peut faire changer l'allumage.
 - Partie Toit-Vitre: Cette partie a le comportement artnet/dmx normal. Si aucune paquet n'est envoyé les leds s'éteignent au bout de 5 secondes.
 
 La synchronisation des deux parties du cubes et des univers est satisfaisante, on ne voit pas de décalage d'affichage. Le artsync semble n'avoir aucune influence sur le comportement des leds. 
