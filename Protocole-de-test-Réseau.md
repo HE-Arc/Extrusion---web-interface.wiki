@@ -178,7 +178,7 @@ Tout les tests sont effectués avec un artsync.
 |1|Voir la luminosité changer|La luminosité change mais à partir de 15, 16 il semble que la puissance maximale soit atteinte|
 
 ## Test ArtSync
-1. Envoyer le premier ArtSync flasher un univers, faire un pause de 2 secondes et envoyer le deuxième ArtSync
+1. Envoyer le premier ArtSync, flasher un univers, faire un pause de 2 secondes et envoyer le deuxième ArtSync
 
 |N° Test|Résultat prévue|Résultat obtenu|
 |----|----|----|
