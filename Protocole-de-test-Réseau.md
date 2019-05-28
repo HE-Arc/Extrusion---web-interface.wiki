@@ -184,3 +184,17 @@ Tout les tests sont effectués avec un artsync.
 |----|----|----|
 |1|L'Univers est allumé qu'après les 2 secondes de pause|L'univers s'allume directement|
  
+## Résumé
+Tous les tests ont fonctionné. Le cube réagit à tous les envoies de paquet artnet/dmx. Les deux parties du cube réagissent de manière différentes.
+- Partie Case-cheminée: Les leds restent allumées même dans le dernier état envoyer, seul l'envoie d'un autre paquet peut faire changer l'allumage.
+- Partie Toit-Vitre: Cette partie a le comportement artnet/dmx normal. Si aucune paquet n'est envoyé les leds s'éteignent au bout de 5 secondes.
+
+La synchronisation des deux parties du cubes et des univers est satisfaisante, on ne voit pas de décalage d'affichage. Le artsync semble n'avoir aucune influence sur le comportement des leds. 
+
+L'allumage des leds des univers une à une fonctionne et est complètement synchronisé entre les deux parties du cube et les univers.
+
+### Envoie en continue
+L'envoie de tous les univers 30 fois par seconde fonctionne très bien. Le cube c'est animé correctement et les animations sont synchronisées.
+
+### Puissance des leds
+La puissance des leds peut aller de 0 à 255 cependant on remarque qu'après 15,16 il n'y plus d’augmentation de luminosité.
