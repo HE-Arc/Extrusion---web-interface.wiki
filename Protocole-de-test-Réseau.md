@@ -122,13 +122,13 @@ Si possible lancer les tests en local et faire des premières constatations
 python lib\BlackoutUniverse.py 192.168.0.50 0
 
 
-## Remarques
-- partie 1: Case-cheminée
-- partie 2: Toit-vitre
+## Résultats
+- partie 1: Case-cheminée ip = 192.168.0.51
+- partie 2: Toit-vitre ip = 192.168.0.50
 
-|N° Test|Résultat prévue|Résultat obtenu partie 1|Résultat obtenu partie 2|
+|N° Test|Résultat prévue|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
 |----|----|----|----|
-|1|Allume un univers pendant 5 secondes||
+|1|Allume un univers pendant 5 secondes|L'univers s'allume mais reste allumé indéfiniment|
 |2|||
 |3|||
 |4|||
