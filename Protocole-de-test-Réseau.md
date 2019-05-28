@@ -140,15 +140,15 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 |10|Allume 2 univers pendant 15 secondes sur la même partie du cube, le paquet est envoyé 30 fois par secondes avec un artsync|L'univers 2 et 4 s'allument et restent allumés indéfiniment|L'univers 30 et 35 s'allument pendant 15 secondes|
 |11|Allume 1 univers sur chaque partie du cube pendant 15 secondes,les paquets sont envoyé 30 fois par secondes|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 15 secondes|
 |12|Allume 1 univers sur chaque partie du cube pendant 15 secondes,les paquets sont envoyé 30 fois par secondes avec un artsync|L'univers 2 et 30 s'allument en même temps, le 2 reste allumé indéfiniment et le 30 s'éteint au bout de 15 secondes|
-|13|||
-|14|||
-|15|||
-|16|||
-|17|||
-|18|||
-|19|||
-|20|||
-|21|||
-|22|||
-|23|||
-|24|||
+|13|Allume les leds les unes après les autres sur 1 univers|L'animation fonction sur l'univers 2|l'animation fonctionne sur l'univers 30|
+|14|Allume les leds les unes après les autres sur 1 univers avec un artsync|L'animation fonction sur l'univers 2|l'animation fonctionne sur l'univers 30|
+|15|Allume les leds les unes après les autres sur 2 univers de la même partie du cube|L'animation fonctionne et est synchronisé sur l'univers 2 et 4|L'animation fonctionne et est synchronisé sur l'univers 30 et 35|
+|16|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync|L'animation fonctionne et est synchronisé sur l'univers 2 et 4|L'animation fonctionne et est synchronisé sur l'univers 30 et 35|
+|17|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes|L'animation fonctionne et est synchronisé sur l'univers 2 et 30||
+|18|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync|L'animation fonctionne et est synchronisé sur l'univers 2 et 30||
+|19|Allume les leds les unes après les autres sur 1 univers et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonction sur l'univers 2|l'animation fonctionne sur l'univers 30|
+|20|Allume les leds les unes après les autres sur 1 univers avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonction sur l'univers 2|l'animation fonctionne sur l'univers 30|
+|21|Allume les leds les unes après les autres sur 2 univers de la même partie du cube et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 4|L'animation fonctionne et est synchronisé sur l'univers 30 et 35|
+|22|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 4|L'animation fonctionne et est synchronisé sur l'univers 30 et 35|
+|23|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 30||
+|24|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur l'univers 2 et 30||
