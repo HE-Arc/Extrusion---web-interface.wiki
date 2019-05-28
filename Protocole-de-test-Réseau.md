@@ -128,7 +128,7 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 
 |N° Test|Résultat prévue|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
 |----|----|----|----|
-|1|Allume un univers pendant 5 secondes|L'univers s'allume mais reste allumé indéfiniment|L'univers s'allumer et s'éteint au bout de 5 seconde|
+|1|Allume un univers pendant 5 secondes|L'univers s'allume mais reste allumé indéfiniment|L'univers s'allumer et s'éteint au bout de 5 secondes|
 |2|Allumer un univers pendant 5 secondes avec un artsync|L'univers s'allume mais reste allumé indéfiniment|L'univers s'allume et s'éteint au bout de 5 secondes|
 |3|Allume 2 univers pendant 5 secondes sur la même partie du cube|Les univers s'allument en même temps mais restent allumés indéfiniment|L'univers 30 et 35 s'allument en même temps et s'éteignent au bout de 5 secondes|
 |4|Allume 2 univers pendant 5 secondes sur la même partie du cube avec un artsync|Les univers s'allument en même temps mais restent allumés indéfiniment|Les univers s'allument en même temps et s'éteignent au bout de 5 secondes|
