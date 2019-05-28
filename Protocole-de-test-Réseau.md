@@ -191,7 +191,7 @@ Tous les tests ont fonctionné. Le cube réagit à tous les envoies de paquet ar
 
 La synchronisation des deux parties du cubes et des univers est satisfaisante, on ne voit pas de décalage d'affichage. Le artsync semble n'avoir aucune influence sur le comportement des leds. 
 
-Les animations envoyées sont complètement synchronisé autant bien sur des univers du même cube que sur des univers sur chaque partie.
+Les animations envoyées sont complètement synchronisées, autant bien sur des univers de la même partie du cube que sur des univers sur chaque partie.
 
 ### Envoie en continue
 L'envoie de tous les univers 30 fois par seconde fonctionne très bien. Le cube c'est animé correctement et les animations sont synchronisées.
