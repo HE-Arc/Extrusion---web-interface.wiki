@@ -17,33 +17,33 @@ paramètres:
 
 ### ledstrip:
 paramètres:
-- brightness [0-255]
+- brightness [0-255], 16 par défaut
 - face_index [0-5]
 - square_index [0-23]
 - ledstrip_index [0-3]
 - animation [animation_index]
-- speed [0-5]
+- speed [0-5], 2 par défaut
 
 ### square:
 paramètres:
-- brightness [0-255]
+- brightness [0-255], 16 par défaut
 - face_index [0-5]
 - square_index [0-23]
 - animation [animation_index]
-- speed [0-5]
+- speed [0-5], 2 par défaut
 
 ### face:
 paramètres:
-- brightness [0-255]
+- brightness [0-255], 16 par défaut
 - face_index [0-5]
 - animation [animation_index]
-- speed [0-5]
+- speed [0-5], 2 par défaut
 
 ### cube:
 paramètres:
-- brightness [0-255]
+- brightness [0-255], 16 par défaut
 - animation [animation_index]
-- speed [0-5]
+- speed [0-5], 2 par défaut
 
 Pas sûr que le cube supporte un allumage complet
 
