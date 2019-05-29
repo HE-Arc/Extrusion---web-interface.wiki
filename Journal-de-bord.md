@@ -1,4 +1,12 @@
-# Semaine 11, 20.04.2019 - 27.04.2019
+# Semaine 11, 27.05.2019 - 02.06.2019
+
+## Mardi
+Rédaction du rapport des tests effectués le lundi soir. Le résultat des tests est disponible ici https://github.com/HE-Arc/Extrusion---web-interface/wiki/Protocole-de-test-R%C3%A9seau. Les tests sont très concluant et permette de faire un pas en avant dans le projet en sachant comment communiquer avec le cube. Début de la conception du mode multi-utilisateur.
+
+## Lundi
+Démarrage de la conception de l'Api. Test case à chocs résultats: 
+
+# Semaine 11, 20.05.2019 - 26.05.2019
 ## Lundi
 - Ecriture des animations et des tests dynamiques. Pour synchroniser le envoies de paquet avec artsync, 2 classes ont été créés (ArtNetGroup et ArtSyncGroup). Ces deux classes permettent de faire toute les opérations d'envoie et de synchronisation sur tout les objet StupipArtNet et StupidArtSync instancier pour l'envoie.
 - Vérification des tests avec ArtNetominator. A permis de corriger des bug sur la synchronisation des animations des tests 
