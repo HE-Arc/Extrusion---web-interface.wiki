@@ -129,6 +129,16 @@ Une interface web permet de gérer les tokens. Seul un administrateur peut avoir
 - Voir l'ensemble des tokens avec leurs jours restant
 - Révoquer un token
 
+### Page de gestion
+[[conception/page1.PNG]]
+
+Page qui réunit les informations sur les tokens émient.
+
+### Pop up de création
+[[conception/page2.PNG]]
+
+Pop up pour la création d'un token.
+
 
 ### Utilisation
 A chaque requêtes, on va vérifier qu'un token valide est présent dans le header de la requête. Si un token est présent on vérifie sa validité (signature, date d'expiration et statut). Si le token est valide on laisse passer la requête.
