@@ -4,6 +4,10 @@
 [[conception/led.PNG]]
 
 ## Conception API
+### séquence
+#### Fonction
+- start(), débute une séquence
+- end(seconde), 1 par défaut
 
 ### led:
 paramètres:
@@ -14,6 +18,11 @@ paramètres:
 - led_index [0-26]
 - animation [animation_index]
 - speed [0-5]
+- light_time [seconde], -1 par défaut
+
+#### fonction:
+Allume une led:
+- light_led(face_index, square_index, ledstrip_index, led_index, light_time)
 
 ### ledstrip:
 paramètres:
@@ -23,6 +32,14 @@ paramètres:
 - ledstrip_index [0-3]
 - animation [animation_index]
 - speed [0-5], 2 par défaut
+- light_time [seconde], -1 par défaut
+- loop_times [times], 1 par defaut
+
+#### fonction:
+Lance une animation:
+- animate_ledstrip(animation_index, speed, loop_times)
+Allume un ledstrip:
+- light_ledstrip(face_index, square_index, ledstrip_index, light_time)
 
 ### square:
 paramètres:
@@ -31,6 +48,13 @@ paramètres:
 - square_index [0-23]
 - animation [animation_index]
 - speed [0-5], 2 par défaut
+- light_time [seconde], -1 par défaut
+- loop_times [times], 1 par defaut
+
+Lance une animation:
+- animate_square(animation_index, speed, loop_times)
+Allume une square:
+- light_square(face_index, square_index, light_time)
 
 ### face:
 paramètres:
@@ -38,13 +62,38 @@ paramètres:
 - face_index [0-5]
 - animation [animation_index]
 - speed [0-5], 2 par défaut
+- light_time [seconde], -1 par défaut
+- loop_times [times], 1 par defaut
+
+Lance une animation:
+- animate_face(animation_index, speed, loop_times)
+Allume une face:
+- light_face(face_index, light_time)
 
 ### cube:
 paramètres:
 - brightness [0-255], 16 par défaut
 - animation [animation_index]
 - speed [0-5], 2 par défaut
+- light_time [seconde], -1 par défaut
+- loop_times [times], 1 par defaut
 
+Lance une animation:
+- animate_cube(animation_index, speed, loop_times)
+Allume une cube:
+- light_square(light_time)
+
+### pseudo code
+
+```c
+start();
+light_face(0, 3);
+light_ledstrip(2, 4, 2, 4);
+anime_face(3);
+light_square(1, 23, 10, 4);
+end(4);
+
+```
 Pas sûr que le cube supporte un allumage complet
 
 ## Multi-utilisateur
