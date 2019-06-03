@@ -6,7 +6,7 @@
 ## Conception API
 ### séquence
 #### Fonction
-- start(), débute une séquence
+- start(), active le mode séquence
 - end(nb_request, seconde), 1 seconde par défaut
 
 ### led:
@@ -94,7 +94,6 @@ light_square(1, 23, 10, 4);
 end(4, 4);
 
 ```
-Pas sûr que le cube supporte un allumage complet
 
 ## Multi-utilisateur
 ### Mode:
@@ -108,7 +107,7 @@ Pas sûr que le cube supporte un allumage complet
 Une Master à le contrôle total et peut envoyer des séquences ou des instructions directes (seul un admin peut changer de mode)
 
 ### Besoin d'authentification
-Seule les applications autorisées doivent avoir le droit d'accéder au commande du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal. 
+Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal. 
 
 
 
