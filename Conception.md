@@ -112,7 +112,7 @@ Seule les applications autorisées doivent avoir le droit d'accéder aux command
 ## Sécurité
 ### Base de données
 
-
+[[conception/de_secu.PNG]]
 
 
 
