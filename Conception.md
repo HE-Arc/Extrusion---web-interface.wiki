@@ -7,7 +7,7 @@
 ### séquence
 #### Fonction
 - start(), débute une séquence
-- end(seconde), 1 par défaut
+- end(nb_request, seconde), 1 seconde par défaut
 
 ### led:
 paramètres:
@@ -91,7 +91,7 @@ light_face(0, 3);
 light_ledstrip(2, 4, 2, 4);
 anime_face(3);
 light_square(1, 23, 10, 4);
-end(4);
+end(4, 4);
 
 ```
 Pas sûr que le cube supporte un allumage complet
