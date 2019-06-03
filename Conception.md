@@ -99,15 +99,19 @@ end(4, 4);
 ### Mode:
 #### Mode free:
 1. File de séquences envoyées par des utilisateurs ou instructions directes limitées à 10 secondes.
-2. File d'attente avec nombre d'utilisateur en attente
-3. Tout limiter à 10 secondes sauf si personne dans la file
+2. File d'attente avec nombre d'ordre en attente
+3. Tout limiter à 10 secondes sauf si pas d'ordre dans la file
 
 
 #### Mode master (1 utilisateur)
 Une Master à le contrôle total et peut envoyer des séquences ou des instructions directes (seul un admin peut changer de mode)
 
 ### Besoin d'authentification
-Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal. 
+Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal.
+
+## Sécurité
+### Base de données
+
 
 
 
