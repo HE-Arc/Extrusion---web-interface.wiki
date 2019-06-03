@@ -121,6 +121,8 @@ La base de données permet de sauvegarder les tokens autorisés.
 
 [[conception/db_secu.PNG]]
 
+Pour éviter un nombre énorme d'accès important à la base de données les données sont stockées dans un dictionnaire en ram et mis à jour tous les jours.
+
 ### Gestion 
 Une interface web permet de gérer les tokens
 - Créer un nouveau token avec un date d'expiration ou non
