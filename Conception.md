@@ -113,13 +113,13 @@ Seule les applications autorisées doivent avoir le droit d'accéder aux command
 La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque application qui désire accéder à l'API doit posséder un jwt valide. Chaque jwt possède des informations pour la sécurité de l'API.
 - son jti (identificateur unique)
 - son identity (master ou user)
-- sa date expiration
+- sa date d'expiration
 - son statut (révoquer ou non)
 
 ### Base de données
-La base de données permet de sauvegarder les tokens autorisés.
+La base de données permet de sauvegarder les tokens autorisés. Les données importantes sont sauvegardées
 
-[[conception/db_secu1.PNG]]
+[[conception/db_secu2.PNG]]
 
 Pour éviter un nombre énorme d'accès important à la base de données les données sont stockées dans un dictionnaire en ram et mis à jour tous les jours.
 
