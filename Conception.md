@@ -118,6 +118,7 @@ La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque applicatio
 
 ### Base de données
 La base de données permet de sauvegarder les tokens autorisés.
+
 [[conception/db_secu.PNG]]
 
 ### Gestion 
@@ -125,7 +126,6 @@ Une interface web permet de gérer les tokens
 - Créer un nouveau token avec un date d'expiration ou non
 - Voir l'ensemble des tokens avec leurs jours restant
 - Révoquer un token
-
 
 
 ### Utilisation
