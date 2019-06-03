@@ -124,7 +124,7 @@ La base de données permet de sauvegarder les tokens autorisés. Les données im
 Pour éviter un nombre énorme d'accès important à la base de données les données sont stockées dans un dictionnaire en ram et mis à jour tous les jours.
 
 ### Gestion 
-Une interface web permet de gérer les tokens
+Une interface web permet de gérer les tokens. Seul un administrateur peut avoir accès à cette interface
 - Créer un nouveau token avec un date d'expiration ou non
 - Voir l'ensemble des tokens avec leurs jours restant
 - Révoquer un token
