@@ -119,7 +119,7 @@ La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque applicatio
 ### Base de données
 La base de données permet de sauvegarder les tokens autorisés.
 
-[[conception/db_secu.PNG]]
+[[conception/db_secu1.PNG]]
 
 Pour éviter un nombre énorme d'accès important à la base de données les données sont stockées dans un dictionnaire en ram et mis à jour tous les jours.
 
