@@ -163,7 +163,15 @@ Pop up pour la création d'un token.
 A chaque requêtes, on va vérifier qu'un token valide est présent dans le header de la requête. Si un token est présent on vérifie sa validité (signature, date d'expiration et statut). Si le token est valide on laisse passer la requête.
 
 ## séquence
-Les séquence permettent de preparer 
+Les séquences permettent de préparer des instructions à l'avance.
+
+Envoie de requête http avec un Content-Type: application/json. Les commandes sont stockées dans un liste json.
+
+exemple:['commande 1', 'commande 2']
+
+Commande section: [type][section][indexes][brightness][temps]
+Commande animation: [type][animation_index][time_loop][speed]
+
 
 
 
