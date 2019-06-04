@@ -4,14 +4,13 @@
 [[conception/led.PNG]]
 
 ## Conception API
-### séquence
 #### Fonction
 - start(), active le mode séquence
 - end(nb_request, seconde), 1 seconde par défaut
 
 ### led:
 paramètres:
-- brightness [0-255]
+- brightness [0-255], 16 par défaut
 - face_index [0-5]
 - square_index [0-23]
 - ledstrip_index [0-3]
@@ -32,7 +31,7 @@ paramètres:
 - ledstrip_index [0-3]
 - animation [animation_index]
 - speed [0-5], 2 par défaut
-- loop_times [times], 1 par defaut
+- loop_times [times], 1 par défaut
 
 #### fonction:
 Lance une animation:
@@ -47,7 +46,7 @@ paramètres:
 - square_index [0-23]
 - animation [animation_index]
 - speed [0-5], 2 par défaut
-- loop_times [times], 1 par defaut
+- loop_times [times], 1 par défaut
 
 Lance une animation:
 - animate_square(animation_index, speed, loop_times)
@@ -60,7 +59,7 @@ paramètres:
 - face_index [0-5]
 - animation [animation_index]
 - speed [0-5], 2 par défaut
-- loop_times [times], 1 par defaut
+- loop_times [times], 1 par défaut
 
 Lance une animation:
 - animate_face(animation_index, speed, loop_times)
@@ -72,7 +71,7 @@ paramètres:
 - brightness [0-255], 16 par défaut
 - animation [animation_index]
 - speed [0-5], 2 par défaut
-- loop_times [times], 1 par defaut
+- loop_times [times], 1 par défaut
 
 Lance une animation:
 - animate_cube(animation_index, speed, loop_times)
@@ -85,6 +84,10 @@ Uniquement accessible par un master.
 Fonctions:
 - Clean la file de séquences en attentes
 - Lancer l'animation d'attente
+- Mettre le cube en mode master
+
+### séquence
+Page qui reçois les séquences 
 
 ### pseudo code
 
@@ -109,8 +112,8 @@ Un Master à le contrôle total et peut envoyer des séquences ou des instructio
 ### Besoin d'authentification
 Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal.
 
-### File de stockage des instructions.
-
+### File de stockage des séquences.
+Les séquences sont parsées puis stocker dans un file. Le cube redevient complètement noir avant le début de la séquence suivante. Si aucune séquence n'est envoyé on démarre l'animation d’attente. 
 
 ## Sécurité
 La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque application qui désire accéder à l'API doit posséder un jwt valide. Chaque jwt possède des informations pour la sécurité de l'API.
@@ -140,6 +143,7 @@ Une interface web permet de gérer les tokens. Seul un administrateur peut avoir
 - Créer un nouveau token avec un date d'expiration ou non
 - Voir l'ensemble des tokens avec leurs jours restant
 - Révoquer un token
+- Admettre un token (s'il n'est pas échue)
 
 ### organisation
 [[conception/gestion.PNG]]
@@ -158,8 +162,8 @@ Pop up pour la création d'un token.
 ### Utilisation
 A chaque requêtes, on va vérifier qu'un token valide est présent dans le header de la requête. Si un token est présent on vérifie sa validité (signature, date d'expiration et statut). Si le token est valide on laisse passer la requête.
 
-
-
+## séquence
+Les séquence permettent de preparer 
 
 
 
