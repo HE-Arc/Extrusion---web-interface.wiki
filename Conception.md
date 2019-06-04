@@ -116,6 +116,11 @@ La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque applicatio
 - sa date d'expiration
 - son statut (révoquer ou non)
 
+#### exemple de token
+[[conception/token.PNG]]
+#### decode de token
+[[conception/decode.PNG]]
+
 ### Base de données
 La base de données permet de sauvegarder les tokens autorisés. Les données importantes sont sauvegardées
 
