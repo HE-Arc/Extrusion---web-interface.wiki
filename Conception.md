@@ -169,7 +169,7 @@ Envoie de requête http avec un Content-Type: application/json. Les commandes so
 
 exemple:['commande 1', 'commande 2']
 
-Commande section: [type][section][indexes][brightness][temps]
+Commande section: [type][section][indexes][brightness][temps]<br/>
 Commande animation: [type][animation_index][time_loop][speed]
 
 
