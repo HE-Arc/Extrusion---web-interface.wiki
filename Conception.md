@@ -169,7 +169,7 @@ Envoie de requête http avec un Content-Type: application/json. Les commandes so
 
 exemple:['commande 1', 'commande 2']
 
-Commande section: [type][section][indexes][brightness][temps]<br/>
+Commande section: [type][section][indexes][brightness]<br/>
 Commande animation: [type][animation_index][time_loop][speed]<br/>
 Commande de séquence: [type][commande][time]
 
@@ -188,6 +188,10 @@ Commande de séquence: [type][commande][time]
 ### commande
 - start, indique le début d'une séquence
 - end, indique la fin de la séquence, avec le temps d'attente avant de lancer la suivante.
+
+
+### fonctionnement
+La liste json est paré. Toute le information sont stockées dans une liste de tuple (fonction, arguments). Les commandes entre start et et end sont lancées en même temps. Il faut fournir
 
 
 
