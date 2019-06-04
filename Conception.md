@@ -121,6 +121,10 @@ La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque applicatio
 #### decode de token
 [[conception/decode.PNG]]
 
+
+### Concept
+Le token est signé numériquement avec la clé secrète de l'application, le token contient des informations que l'on peut décoder. Lorsqu'une requête est faite à l'API on decode le token, on le signe numériquement avec la clé secrète et on vérifie que le signature numérique correspond avec celle fournit par le token.
+
 ### Base de données
 La base de données permet de sauvegarder les tokens autorisés. Les données importantes sont sauvegardées
 
