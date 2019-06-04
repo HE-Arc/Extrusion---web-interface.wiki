@@ -129,6 +129,9 @@ Une interface web permet de gérer les tokens. Seul un administrateur peut avoir
 - Voir l'ensemble des tokens avec leurs jours restant
 - Révoquer un token
 
+### organisation
+[[conception/gestion.PNG]]
+
 ### Page de gestion
 [[conception/page1.PNG]]
 
