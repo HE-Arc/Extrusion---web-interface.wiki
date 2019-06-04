@@ -170,7 +170,25 @@ Envoie de requête http avec un Content-Type: application/json. Les commandes so
 exemple:['commande 1', 'commande 2']
 
 Commande section: [type][section][indexes][brightness][temps]<br/>
-Commande animation: [type][animation_index][time_loop][speed]
+Commande animation: [type][animation_index][time_loop][speed]<br/>
+Commande de séquence: [type][commande][time]
+
+#### Type:
+- animation, pour lancer une animation
+- section, pour atteindre le cube
+- cmd, pour les commandes
+
+#### section
+- cube
+- face
+- square
+- ledstrip
+- led
+
+### commande
+- start, indique le début d'une séquence
+- end, indique la fin de la séquence, avec le temps d'attente avant de lancer la suivante.
+
 
 
 
