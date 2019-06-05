@@ -101,9 +101,9 @@ light_square(1, 23, 10, 4);
 ## Multi-utilisateur
 ### Mode:
 #### Mode free:
-1. File de séquences envoyées par des utilisateurs limitées à 10 secondes.
+1. File de séquences envoyées par des utilisateurs limitées à (10 secondes).
 2. File d'attente avec nombre d'ordre en attente
-3. Tout limiter à 10 secondes 
+3. Tout limiter à (10 secondes) 
 
 
 #### Mode master (1 utilisateur)
