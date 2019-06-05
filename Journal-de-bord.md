@@ -1,27 +1,38 @@
+# Semaine 12, 03.06.2019 - 09.06.2019
+## Mardi
+Début de la conception du système de séquence. Conception du système de stockage des séquences et tests. L'idée est de stocker les séquences dans des tuples (fonction, arguements). Les tests montrent qu'il est possible de stocker les instruction dans les tuples. Début de la conception de la file de séquence. Les séquences sont un liste de tuples. Les séquences sont stockées dans un buffer (file) de séquence.
+
+## Lundi
+Fin de la conception du système de sécurité et des tests sur la mini api. Les tests sont concluant le système JW token est validé. Début de la conception du système de gestion des tokens. Pour le système de gestion, l'idée est de proposer un interface web. Modification de l'api pour incorporer le système de sécurité. Ajout des pages de gestions.  
+
 # Semaine 11, 27.05.2019 - 02.06.2019
+## Mercredi
+Fin de la conception du mode multi-utilisateur. Séparation des fonctionnalités entre Master et user normal. Début de la conception de la sécurité. Recherche sur le JW token et test sur une petite api. Les tests sont concluant et le système ne ralentit que légèrement l'api test (2 ms). 
 
 ## Mardi
 Rédaction du rapport des tests effectués le lundi soir. Le résultat des tests est disponible ici https://github.com/HE-Arc/Extrusion---web-interface/wiki/Protocole-de-test-R%C3%A9seau. Les tests sont très concluant et permette de faire un pas en avant dans le projet en sachant comment communiquer avec le cube. Début de la conception du mode multi-utilisateur.
 
 ## Lundi
-Démarrage de la conception de l'Api. Test case à chocs résultats: 
+Démarrage de la conception de l'Api. Début du découpage en page et séparation des fonctionnalités. Tests des tests pour être à 100% fonctionnel lors des tests live. Les test à 100% en locale. Test case à chocs résultats: 
 
 # Semaine 11, 20.05.2019 - 26.05.2019
-## Lundi
-- Ecriture des animations et des tests dynamiques. Pour synchroniser le envoies de paquet avec artsync, 2 classes ont été créés (ArtNetGroup et ArtSyncGroup). Ces deux classes permettent de faire toute les opérations d'envoie et de synchronisation sur tout les objet StupipArtNet et StupidArtSync instancier pour l'envoie.
-- Vérification des tests avec ArtNetominator. A permis de corriger des bug sur la synchronisation des animations des tests 
-## Mardi
-- Tests est corrections des tests. Beaucoup de choses comprises avec l'écriture des premiers tests. Modification des tests pour fonctionner avec ArtNetominator et éviter les ArtSync conflit. Il ne faut pas de pause apres l'envoie du premier ArtSync sinon il y a un conflit.
+## Vendredi
+Conception du système de stockage. Ecriture du diagramme de classe pour la sauvegarde des données et test.
+
+## Jeudi
+- Début conception système de coordonnées et stockage des données. Essaie de plusieurs système de stockage et de l'envoie de paquet en streaming en changeant les données à la volé. Ecriture de plusieurs fonction d'animation pour essayer le changement à la volée. Tout à l'aire de se passé correctement.
 
 ## Mercredi
 - Rendre les tests 100% fonctionnels et création du protocole de test pour les leds. Création d'un animation pour allumer une seule partie de l'univers. Création de toute les commandes à lancer pour les tests. Création des documents à remplir lors des tests.
 - Rédaction du planning 
 
-## Jeudi
-- Début conception système de coordonnées et stockage des données. Essaie de plusieurs système de stockage et de l'envoie de paquet en streaming en changeant les données à la volé. Ecriture de plusieurs fonction d'animation pour essayer le changement à la volée. Tout à l'aire de se passé correctement.
+## Mardi
+- Tests est corrections des tests. Beaucoup de choses comprises avec l'écriture des premiers tests. Modification des tests pour fonctionner avec ArtNetominator et éviter les ArtSync conflit. Il ne faut pas de pause apres l'envoie du premier ArtSync sinon il y a un conflit.
 
-## Vendredi
-Conception du système de stockage. Ecriture du diagramme de classe pour la sauvegarde des données et test.
+## Lundi
+- Ecriture des animations et des tests dynamiques. Pour synchroniser le envoies de paquet avec artsync, 2 classes ont été créés (ArtNetGroup et ArtSyncGroup). Ces deux classes permettent de faire toute les opérations d'envoie et de synchronisation sur tout les objet StupipArtNet et StupidArtSync instancier pour l'envoie.
+- Vérification des tests avec ArtNetominator. A permis de corriger des bug sur la synchronisation des animations des tests 
+
 
 -----------------------------------------------------------------------------
 # Semaine 9, 22.04.2019 - 18.04.2019
