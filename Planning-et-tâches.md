@@ -3,6 +3,8 @@
 [[img/planning.PNG]]
 ## Planning révisé
 [[img/planning2.PNG]]
+## Planning complet
+[[img/planning3.PNG]]
 ## Liste de tâches
 **Définition**: 
  - En local:  avec le matériel prêté par la case à choc
