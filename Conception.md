@@ -167,11 +167,13 @@ Les séquences permettent de préparer des instructions à l'avance.
 
 Envoie de requête http avec un Content-Type: application/json. Les commandes sont stockées dans un liste json.
 
-exemple:['commande 1', 'commande 2']
+exemple:['commande 1', 'commande 2']<br/>
+[] : paramètre<br/>
+() : optionnel 
 
-Commande section: [type][section][indexes][brightness]<br/>
-Commande animation: [type][animation_index][time_loop][speed]<br/>
-Commande de séquence: [type][commande][time]
+Commande section: [type][section][indexes]([brightness])<br/>
+Commande animation: [type][section][animation_index]([time_loop][speed])<br/>
+Commande de séquence: [type][commande]([time])
 
 #### Type:
 - animation, pour lancer une animation
@@ -193,7 +195,12 @@ Commande de séquence: [type][commande][time]
 ### fonctionnement
 La liste json est paré. Toute le information sont stockées dans une liste de tuple (fonction, arguments). Les commandes entre start et et end sont lancées en même temps. Il faut fournir
 
-
+### pseudo code
+```c
+[animation face 2,
+ section square 2 12 14,
+ section face 1 16]
+```
 
 
 
