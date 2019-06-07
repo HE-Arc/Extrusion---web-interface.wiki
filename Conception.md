@@ -1,7 +1,6 @@
 # Conception 
 ## Conception stockage et coordonnées
 [[conception/diagram_data.PNG]]
-[[conception/led.PNG]]
 
 ## Conception API
 #### Fonction
