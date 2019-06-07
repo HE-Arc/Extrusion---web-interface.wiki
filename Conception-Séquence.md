@@ -18,7 +18,7 @@ Instructions possibles:
 |Allume un ledstrip|ledstrip|0-5|0-23|0-3||0-15|
 |Allume une led|led|0-5|0-23|0-3|0-26|0-15|
 
-## exemple de séquence
+## Exemple de séquence
 ### Fait tourner les ledstrips d'un carré. On allume une ledstrip puis on l'éteint et allume la ledstrip suivante sur un square.
 
 ```
