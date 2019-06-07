@@ -17,3 +17,27 @@ Instructions possibles:
 |Allume un square|square|0-5|0-23|||0-15|
 |Allume un ledstrip|ledstrip|0-5|0-23|0-3||0-15|
 |Allume une led|led|0-5|0-23|0-3|0-26|0-15|
+
+## exemple de séquence
+### Fait tourner les ledstrips d'un carré. On allume une ledstrip puis on l'éteint et allume la ledstrip suivante sur un square.
+
+```
+cube 0;
+
+ledstrip 1 10 0 15;
+delay 0.1;
+
+ledstrip 1 10 0 0;
+ledstrip 1 10 1 15;
+delay 0.1;
+
+ledstrip 1 10 1 0;
+ledstrip 1 10 2 15;
+delay 0.1;
+
+ledstrip 1 10 2 0;
+ledstrip 1 10 3 15;
+delay 0.1;
+
+ledstrip 1 10 3 0;
+```
