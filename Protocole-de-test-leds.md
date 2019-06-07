@@ -348,7 +348,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 |18|2|24||
 |18|3|32||
 |19|0|24||
-|19|133|||
+|19|1|33||
 |19|2|-||
 |19|3|32||
 |20|0|||
