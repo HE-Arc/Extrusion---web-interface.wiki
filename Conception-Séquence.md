@@ -43,7 +43,7 @@ delay 0.1;
 ledstrip 1 10 3 0;
 ```
 
-Arbre de la séquence: [[conception/around_square.PNG]]
+Arbre AST de la séquence: [[conception/around_square.PNG]]
 pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/around_square-ast.pdf]]
 
 ## Exemple 2
@@ -64,5 +64,5 @@ for(i = 0; i < 4 ; i = i + 1){
 }
 ```
 
-Arbre de la séquence: [[conception/chenillard.PNG]]
+Arbre AST de la séquence: [[conception/chenillard.PNG]]
 pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/chenillard.pdf]]
