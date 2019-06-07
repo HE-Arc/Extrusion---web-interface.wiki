@@ -5,6 +5,9 @@
 ## Conception API
 https://github.com/HE-Arc/Extrusion---web-interface/wiki/Conception-API
 
+## Conception séquence
+[[https://github.com/HE-Arc/Extrusion---web-interface/wiki/Conception-S%C3%A9quence]]
+
 ## Multi-utilisateur
 ### Mode:
 #### Mode free:
