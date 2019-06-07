@@ -8,19 +8,7 @@ https://github.com/HE-Arc/Extrusion---web-interface/wiki/Conception-API
 ## Conception séquence
 [[https://github.com/HE-Arc/Extrusion---web-interface/wiki/Conception-S%C3%A9quence]]
 
-## Multi-utilisateur
-### Mode:
-#### Mode free:
-1. File de séquences envoyées par des utilisateurs limitées à x secondes.
-2. Lorsqu'une séquence est en cours d’exécution le cube se met dans l'état busy (si le temps le permet prévoir une file d'attente pour les séqences)
-
-#### Mode master (1 utilisateur)
-Un Master à le contrôle total et peut envoyer des séquences ou des instructions directes (seul un admin peut changer de mode). Il peut clean la file de séquence ou la mettre en attente.
-
-### Besoin d'authentification
-Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal.
-
-## Sécurité
+## Conception Sécurité
 La sécurité repose sur le principe de JSON Web Tokens (jwt). Chaque application qui désire accéder à l'API doit posséder un jwt valide. Chaque jwt possède des informations pour la sécurité de l'API.
 - son jti (identificateur unique)
 - son identity (master ou user)
@@ -67,7 +55,16 @@ Pop up pour la création d'un token.
 ### Utilisation
 A chaque requêtes, on va vérifier qu'un token valide est présent dans le header de la requête. Si un token est présent on vérifie sa validité (signature, date d'expiration et statut). Si le token est valide on laisse passer la requête.
 
+## Conception multi-utilisateur
+### Mode:
+#### Mode free:
+1. File de séquences envoyées par des utilisateurs limitées à x secondes.
+2. Lorsqu'une séquence est en cours d’exécution le cube se met dans l'état busy (si le temps le permet prévoir une file d'attente pour les séquences)
 
+#### Mode master (1 utilisateur)
+Un Master à le contrôle total et peut envoyer des séquences ou des instructions directes (seul un admin peut changer de mode). Il peut clean la file de séquence ou la mettre en attente.
 
+### Besoin d'authentification
+Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal.
 
 
