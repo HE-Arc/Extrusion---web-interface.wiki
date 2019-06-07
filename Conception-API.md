@@ -74,8 +74,12 @@ mode: master, user<br/>
 state: free, busy
 
 ## Exemple d'utilisation de l'API
-### pseudo code
-Diriger un serpent de 2 ledstrips de long sur la face 0 du cube. Le serpent est dirigé avec le clavier (le serpent bouge avec la dernière touche appuyée), ne peut pas mourir et il bouge toute les 0.5 secondes. Il démarre en haut à gauche en regardant la face en face et part à droite. touche q pour terminer
+### Code exemple
+Diriger un serpent de 2 ledstrips de long sur la face 0 du cube. Le serpent est dirigé avec le clavier (le serpent bouge avec la dernière touche appuyée), ne peut pas mourir et il bouge toute les 2 secondes. Il démarre en haut à gauche en regardant la face en face et part à droite. touche q pour terminer.
+
+Le code si dessous est un exemple et nécessite des améliorations et optimisations.
+
+### Snake en python : https://github.com/HE-Arc/Extrusion---web-interface/blob/master/documentation/snake.py
 
 ```python
 import keyboard
