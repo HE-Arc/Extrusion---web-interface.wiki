@@ -7,7 +7,7 @@ Envoie de requête http avec un Content-Type: text/plain encodage utf8.
 Instructions possibles:
 - Boucle for: for(assignation; évaluation; assignation){}
 - L'utilisation de la variable de la boucle for: i+1
-- Pause: delay(s)
+- Pause: delay(seconde)
 - Instruction d'allumage:
 
 |Description|Section|face|square|ledstrip|led|brightness|
