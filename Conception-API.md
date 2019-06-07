@@ -75,7 +75,7 @@ state: free, busy
 
 ## Exemple d'utilisation de l'API
 ### pseudo code
-Diriger un serpent de 2 leddtrips de long sur la face 0 du cube. Le serpent est dirigé avec le clavier (le serpent bouge avec la dernière touche appuyée), ne peut pas mourir et il bouge toute les 0.5 secondes. Il démarre en haut à gauche en regardant la face en face et part à droite. touche q pour terminer
+Diriger un serpent de 2 ledstrips de long sur la face 0 du cube. Le serpent est dirigé avec le clavier (le serpent bouge avec la dernière touche appuyée), ne peut pas mourir et il bouge toute les 0.5 secondes. Il démarre en haut à gauche en regardant la face en face et part à droite. touche q pour terminer
 
 ```c
 next_step
