@@ -8,7 +8,7 @@ Instructions possibles:
 - Boucle for: for(assignation; évaluation; assignation){}
 - L'utilisation de la variable de la boucle for: i+1
 - Pause: delay(seconde)
-- Instruction d'allumage:
+- Instructions d'allumage:
 
 |Description|Section|face|square|ledstrip|led|brightness|
 |---|---|---|---|---|---|---|
