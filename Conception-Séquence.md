@@ -41,3 +41,6 @@ delay 0.1;
 
 ledstrip 1 10 3 0;
 ```
+
+Arbre de la séquence: [[conception/around_square.PNG]]
+pdf: [[conception/around_square.pdf]]
