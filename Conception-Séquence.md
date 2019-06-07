@@ -19,6 +19,7 @@ Instructions possibles:
 |Allume une led|led|0-5|0-23|0-3|0-26|0-15|
 
 ## Exemple de séquence
+## Exemple 1
 ### Fait tourner les ledstrips d'un carré. On allume une ledstrip puis on l'éteint et allume la ledstrip suivante sur un square.
 
 ```
@@ -44,3 +45,24 @@ ledstrip 1 10 3 0;
 
 Arbre de la séquence: [[conception/around_square.PNG]]
 pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/around_square-ast.pdf]]
+
+## Exemple 2
+### Chenillard de 3 leds autour d'un square
+```
+cube 0;
+
+for(i = 0; i < 4 ; i = i + 1){
+    for(j = 0; j < 26; j = j + 3){
+        led 0 10 i j 15;
+        led 0 10 i j+1 15;
+        led 0 10 i j+2 15;
+        delay 0.1;
+        led 0 10 i j 0;
+        led 0 10 i j+1 0;
+        led 0 10 i j+2 0;
+    }
+}
+```
+
+Arbre de la séquence: [[conception/chenillard.PNG]]
+pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/chenillard.pdf]]
