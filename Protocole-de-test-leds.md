@@ -54,3 +54,20 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 #### **options: mode, ip, univers, start_channel, end_channel, duration(sec)** 
 7. python tests/led/leds_continuous.py noartsync 192.168.1.116 0 56 78 2
 8. python tests/led/leds_continuous.py artsync 192.168.1.116 0 56 78 2
+
+
+## Résultat
+#### index face
+- Face Cheminée : 0
+- Face Case : 1
+- Face Toit : 2
+- Face Vitre : 3
+- Face Haut : 4
+- Face Bas : 5
+
+### Face Case
+
+|Face|square|ledstrip|adresse|
+|---|---|---|---|
+|0|0|0||
+
