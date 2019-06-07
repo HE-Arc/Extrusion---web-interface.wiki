@@ -1,4 +1,13 @@
 # Semaine 12, 03.06.2019 - 09.06.2019
+## Vendredi
+Mise au propres des informations sur l'adressage des leds à la case à chocs [résultats](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Protocole-de-test-leds). Création de l'exemple du serpent pour l'utilisation de l'envoie de commande en direct, code disponible [ici](https://github.com/HE-Arc/Extrusion---web-interface/blob/master/documentation/snake.py). On remarque que le système de coordonnées choisi n'est pas des plus évident à utiliser pour créer des applications telle qu'un seprent. Mise à jour de la conception avec le nouveau langage de séquences et les exemples d'utilisations (conception)[https://github.com/HE-Arc/Extrusion---web-interface/wiki/Conception].
+
+## Jeudi
+Création du lexique, du parser et de l’interpréteur pour le langage de séquence [[https://github.com/HE-Arc/Extrusion---web-interface/tree/master/sequence]]. L’interpréteur est fonctionnel, il peut nécessiter des améliorations comme permettre de faire des if ou l'utilisation de variable hors des boucles. Création des exemples d'utilisation du système de séquence. Test pour l'adressage des leds à la case à chocs, résultats [ici](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Protocole-de-test-leds).   
+
+## Mercredi
+Création de la grammaire pour le langage de séquence. Des envoies de commandes et une boucle for semble suffisant pour réaliser un grand nombre d'animation (inspiration [ici](https://openclassrooms.com/fr/courses/2778161-programmez-vos-premiers-montages-avec-arduino/3285193-tableaux-et-jeux-de-lumiere-avec-plusieurs-led)).
+
 ## Mardi
 Début de la conception du système de séquence. Conception du système de stockage des séquences et tests. L'idée est de stocker les séquences dans des tuples (fonction, arguements). Les tests montrent qu'il est possible de stocker les instruction dans les tuples. Début de la conception de la file de séquence. Les séquences sont un liste de tuples. Les séquences sont stockées dans un buffer (file) de séquence.
 
