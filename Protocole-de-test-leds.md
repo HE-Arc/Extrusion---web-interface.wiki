@@ -271,7 +271,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 
 |square|ledstrip|univers|adresse|
 |---|---|---|---|
-|0|0|||
+|0|0|30||
 |0|1|-||
 |0|2|26||
 |0|3|35||
@@ -287,7 +287,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 |3|1|-||
 |3|2|-||
 |3|3|35||
-|4|0|||
+|4|0|30||
 |4|1|35||
 |4|2|26||
 |4|3|35||
@@ -303,7 +303,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 |7|1|35||
 |7|2|-||
 |7|3|34||
-|8|0|||
+|8|0|30||
 |8|1|35||
 |8|2|26||
 |8|3|34||
@@ -319,7 +319,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 |11|1|34||
 |11|2|-||
 |11|3|34||
-|12|0|||
+|12|0|30||
 |12|1|34||
 |12|2|26||
 |12|3|33||
@@ -335,7 +335,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 |15|1|34||
 |15|2|-||
 |15|3|33||
-|16|0|||
+|16|0|30||
 |16|1|33||
 |16|2|26||
 |16|3|||
@@ -351,7 +351,7 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 |19|1|33||
 |19|2|-||
 |19|3|32||
-|20|0|||
+|20|0|30||
 |20|1|33||
 |20|2|26||
 |20|3|32||
