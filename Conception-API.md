@@ -83,6 +83,6 @@ Le code si dessous est un exemple et nécessite des améliorations et optimisati
 ### Snake en python sur cube : 
 https://github.com/HE-Arc/Extrusion---web-interface/blob/master/documentation/snake.py
 
-### Premier système de coordonnées:
+### Deuxième système de coordonnées:
 ### Snake en python sur cube : 
 https://github.com/HE-Arc/Extrusion---web-interface/blob/master/documentation/snake_coord_2.py
