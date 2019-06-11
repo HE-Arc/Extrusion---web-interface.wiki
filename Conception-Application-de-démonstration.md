@@ -7,7 +7,9 @@ L'application de démonstration est une application web avec 3 menus.
 - menu 2: démontre les fonctionnalités de l'envoie de séquence.
   - Permet d'envoyer une séquence à cube. La séquence est aussi jouée sur un cube déplié.
 - menu 3: démontre les fonctionnalités d'administration
-   - reset le cub
+   - reset le cube (blackout)
    - changer de mode
    - reset le file
    - lancer animation d'attente 
+
+[[conception/demo.PNG]]
