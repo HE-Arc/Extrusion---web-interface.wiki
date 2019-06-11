@@ -35,7 +35,7 @@ Avec ce dépliage on a une bonne représentation du cube en 2D. Le placement des
 ### Premier système
 [[img/depliage/coord.PNG]]
 
-Pour ce système de coordonnées on divise le cube par face numérotée. Chaque face possède son propre système de coordonnées (x,y) pour trouvé un carré de ledstrips. Pour chaque carré de lesdstrips on numérote les arrêtes de 1 à 4. Pour chaque ledstrip on numérote les leds de 0 à 26.
+Pour ce système de coordonnées on divise le cube par face numérotée. Les carrés de chaque face sont numérotés de 0 à 23. Pour chaque carré de lesdstrips on numérote les arrêtes de 1 à 4. Pour chaque ledstrip on numérote les leds de 0 à 26.
 
 Ce système est très pratique si on veut atteindre un partie du cube comme une face ou une rangée de ledstrips et a l'avantage d'avoir un système parallèle pour chaque face du cube.
 
