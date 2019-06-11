@@ -67,4 +67,5 @@ Un Master à le contrôle total et peut envoyer des séquences ou des instructio
 ### Besoin d'authentification
 Seule les applications autorisées doivent avoir le droit d'accéder aux commandes du cube. Il faut savoir si celui qui envoie la requête est un master ou un user normal.
 
-
+## Conception application de démonstration 
+[[https://github.com/HE-Arc/Extrusion---web-interface/wiki/Conception-Application-de-d%C3%A9monstration]]
