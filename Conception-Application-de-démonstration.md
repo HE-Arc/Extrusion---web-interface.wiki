@@ -12,4 +12,4 @@ L'application de démonstration est une application web avec 3 menus.
    - reset le file
    - lancer animation d'attente 
 
-[[conception/demo.PNG]]
+[[conception/demo2.PNG]]
