@@ -5,7 +5,7 @@ L'application de démonstration est une application web avec 3 pages.
   - Contient un jeu snake sur 4 faces (pas le haut et le bas)
   - Permet d'envoie en direct des commandes en cliquant sur un cube déplié
 - Page 2: démontre les fonctionnalités de l'envoie de séquence.
-  - Permet d'envoyer une séquence à cube. La séquence est aussi jouée sur un cube déplier.
+  - Permet d'envoyer une séquence à cube. La séquence est aussi jouée sur un cube déplié.
 - Page 3: démontre les fonctionnalités d'administration
    - Allumer le cube
    - Éteindre le cube
