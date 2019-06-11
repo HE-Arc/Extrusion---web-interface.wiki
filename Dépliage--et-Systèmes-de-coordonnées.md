@@ -53,6 +53,9 @@ Ce système est très pratique si on veut atteindre un partie du cube comme une 
 Ce deuxième système s'inspire du système de coordonnées d'un espace 3d. Chaque ledstrip possède une coordonnée (x,y,z).
 Il reprends le système fournit [ici](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Documentation-cube) en y ajoutant un 3 ème plan. Le (0,0,0) est situé en bas du cube autre les faces Case et Cheminée. Toute les coordonnées se situe dans la  partie positive de chaque plan. 
 
+#### système d'axe
+[[img/axe.PNG]]
+
 Ce système est pratique quand il y à de la logique. Il ne possède pas deux adresses pour certaines ledstrip ce qui aide dans beaucoup dans la logique.
 
 #### exemple coordonnées face Cheminée
