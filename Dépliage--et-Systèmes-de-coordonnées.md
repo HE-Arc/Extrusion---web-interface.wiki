@@ -32,6 +32,7 @@ Avec ce dépliage on a une bonne représentation du cube en 2D. Le placement des
 
 
 ## système de coordonnées
+### Premier système
 [[img/depliage/coord.PNG]]
 
 Pour ce système de coordonnées on divise le cube par face numérotée. Chaque face possède son propre système de coordonnées (x,y) pour trouvé un carré de ledstrips. Pour chaque carré de lesdstrips on numérote les arrêtes de 1 à 4. Pour chaque ledstrip on numérote les leds de 0 à 26.
@@ -46,3 +47,26 @@ Ce système est très pratique si on veut atteindre un partie du cube comme une 
 - Désavantages
     - Certaines ledStrips et donc leds on plusieurs adresses.
     - Beaucoup de coordonnées pour atteindre une led 
+
+### Deuxième système
+#### Description
+Ce deuxième système s'inspire du système de coordonnées d'un espace 3d. Chaque ledstrip possède une coordonnée (x,y,z).
+Il reprends le système fournit [ici](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Documentation-cube) en y ajoutant un 3 ème plan. Le (0,0,0) est situé en bas du cube autre les faces Case et Cheminée. Toute les coordonnées se situe dans la  partie positive de chaque plan. 
+
+Ce système est pratique quand il y à de la logique. Il ne possède pas deux adresses pour certaines ledstrip ce qui aide dans beaucoup dans la logique.
+
+#### exemple coordonnées face Cheminée
+[[img/cheminee.PNG]]
+
+#### exemple coordonnées face Haut
+[[img/haut.PNG]]
+
+- Avantages
+    - Permet facilement d’implémenter une logique d'accès
+    - Représentation mathématique 
+    - Plus facile se représenter la 3d du cube
+    - Les ledstrips ont une seule adresse
+
+- Désavantages
+    - Dur de se représenter le système lorsqu'on est en face du cube
+    - Le système prends un 3 ème dimension
