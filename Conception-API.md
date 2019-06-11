@@ -80,9 +80,9 @@ Diriger un serpent de 2 ledstrips de long sur la face 0 du cube. Le serpent est 
 Le code si dessous est un exemple et nécessite des améliorations et optimisations.
 
 ### Premier système de coordonnées:
-### Snake en python sur cube : 
+#### Snake en python sur cube : 
 https://github.com/HE-Arc/Extrusion---web-interface/blob/master/documentation/snake.py
 
 ### Deuxième système de coordonnées:
-### Snake en python sur cube : 
+#### Snake en python sur cube : 
 https://github.com/HE-Arc/Extrusion---web-interface/blob/master/documentation/snake_coord_2.py
