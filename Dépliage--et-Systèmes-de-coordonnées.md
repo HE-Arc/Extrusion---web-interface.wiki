@@ -33,7 +33,7 @@ Avec ce dépliage on a une bonne représentation du cube en 2D. Le placement des
 
 ## système de coordonnées
 ### Premier système
-[[img/depliage/coord.PNG]]
+[[img/coord1.PNG]]
 
 Pour ce système de coordonnées on divise le cube par face numérotée. Les carrés de chaque face sont numérotés de 0 à 23. Pour chaque carré de lesdstrips on numérote les arrêtes de 1 à 4. Pour chaque ledstrip on numérote les leds de 0 à 26.
 
