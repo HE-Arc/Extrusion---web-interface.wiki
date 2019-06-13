@@ -1,4 +1,5 @@
 # Système de coordonnées 1
+système expliqué [ici](https://github.com/HE-Arc/Extrusion---web-interface/wiki/D%C3%A9pliage--et-Syst%C3%A8mes-de-coordonn%C3%A9es)
 #### index face
 - Face Cheminée : 0
 - Face Case : 1
