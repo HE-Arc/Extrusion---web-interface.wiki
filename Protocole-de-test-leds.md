@@ -58,5 +58,8 @@ Pour chaque phase il faut reporter sur un dessins du cube les résultats
 
 ## Résultat
 
-### Système de coordonnées 1
+### Système de coordonnées 1 (face, square, ledstrip, led)
 https://github.com/HE-Arc/Extrusion---web-interface/wiki/Syst%C3%A8me-de-coordonn%C3%A9es-1
+
+### Système de coordonnées 2 (x,y,z)
+https://github.com/HE-Arc/Extrusion---web-interface/wiki/%23-Syst%C3%A8me-de-coordonn%C3%A9es-2
