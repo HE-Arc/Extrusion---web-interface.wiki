@@ -1,9 +1,9 @@
 # Semaine 14, 17.06.2019 - 23.06.2019
 ## Mardi
-Création d'un deuxième launcher et interpréteur. En effet il est plus simple de stocker le code de la séquence que de se limité à le transformée en list de tuple, évite d'avoir des débordement de type. Patch des route start, stop et reset pour prendre en compte le changement de l’interpréteur. Chaque thread possède maintenant sa variable d’arrêt, si on reset les séquences ou si on stop l'artnet, la séquence en cours n'est plus rallumée si on redémarre l'envoie d'artnet. Préparation de séquence et des commandes pour les tests à la case à chocs.   
+Création d'un deuxième launcher et interpréteur. En effet il est plus simple de stocker le code de la séquence que de se limité à le transformée en list de tuple, évite d'avoir des débordement de type. Patch des route start, stop et reset pour prendre en compte le changement de l’interpréteur. Chaque thread possède maintenant sa variable d’arrêt, si on reset les séquences ou si on stop l'artnet, la séquence en cours n'est plus rallumée si on redémarre l'envoie d'artnet.    
 
 ## Lundi
-préparation et remplissage du [système de coordonnées 2](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Syst%C3%A8me-de-coordonn%C3%A9es-2-(x,y,z)). 
+préparation et remplissage du [système de coordonnées 2](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Syst%C3%A8me-de-coordonn%C3%A9es-2-(x,y,z)). Préparation de séquence et des commandes pour les tests à la case à chocs.
 
 # Semaine 13, 10.06.2019 - 16.06.2019
 ## Vendredi
