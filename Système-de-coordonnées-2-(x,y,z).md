@@ -7,3 +7,7 @@ Se système reprend un système d'axe x,y,z mathématique. Le cube est entièrem
 
 |x|y|z|univers|adresse|
 |---|---|---|---|---|
+|||||
+|||||
+|||||
+|||||
