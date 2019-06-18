@@ -9,6 +9,7 @@ Instructions possibles:
 - L'utilisation de la variable de la boucle for: i+1
 - Pause: delay(seconde)
 - Instructions d'allumage:
+- Utilisation de fonction
 
 |Description|Section|face|square|ledstrip|led|brightness|
 |---|---|---|---|---|---|---|
@@ -65,4 +66,32 @@ for(i = 0; i < 4 ; i = i + 1){
 ```
 
 Arbre AST de la séquence: [[conception/chenillard.PNG]]
-pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/chenillard.pdf]]
+pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/chenillard-ast.pdf]]
+
+
+## Exemple 3
+### Reprend l'exemple 2 mais avec l'utilisation d'une fonction
+```
+cube 0;
+function chenillard(s,speed){
+	for(i = 0; i < 4 ; i = i + 1){
+		for(j = 0; j < 26; j = j + 3){
+			led 0 s i j 15;
+			led 0 s i j+1 15;
+			led 0 s i j+2 15;
+			delay speed;
+			led 0 s i j 0;
+			led 0 s i j+1 0;
+			led 0 s i j+2 0;
+		}
+	}
+
+}
+for(i = 0; i < 2; i = i + 1){
+chenillard(10,0.1);
+}
+cube 0;
+```
+
+Arbre AST de la séquence: [[conception/fonction.PNG]]
+pdf: [[https://github.com/HE-Arc/Extrusion---web-interface/blob/master/sequence/fonction-ast.pdf]]
