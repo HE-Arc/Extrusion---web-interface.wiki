@@ -35,7 +35,7 @@ Avec ce dépliage on a une bonne représentation du cube en 2D. Le placement des
 ### Premier système
 [[img/coord1.PNG]]
 
-Pour ce système de coordonnées on divise le cube par face numérotée. Les carrés de chaque face sont numérotés de 0 à 23. Pour chaque carré de lesdstrips on numérote les arrêtes de 1 à 4. Pour chaque ledstrip on numérote les leds de 0 à 26.
+Pour ce système de coordonnées on divise le cube par face numérotée. Les carrés de chaque face sont numérotés de 0 à 23. Pour chaque carré de lesdstrips on numérote les arrêtes de 1 à 4. Pour chaque ledstrip on numérote les leds de 0 à 26. Le sens des leds suit celui des squares gauche à droite haut en bas pour les grande face.
 
 Ce système est très pratique si on veut atteindre un partie du cube comme une face ou une rangée de ledstrips et a l'avantage d'avoir un système parallèle pour chaque face du cube.
 
@@ -51,7 +51,7 @@ Ce système est très pratique si on veut atteindre un partie du cube comme une 
 ### Deuxième système
 #### Description
 Ce deuxième système s'inspire du système de coordonnées d'un espace 3d. Chaque ledstrip possède une coordonnée (x,y,z).
-Il reprends le système fournit [ici](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Documentation-cube) en y ajoutant un 3 ème plan. Le (0,0,0) est situé en bas du cube autre les faces Case et Cheminée. Toute les coordonnées se situe dans la  partie positive de chaque plan. On rajoute ensuite une coordonnée pour atteindre une led d'un ledstrip (0 à 26) 
+Il reprends le système fournit [ici](https://github.com/HE-Arc/Extrusion---web-interface/wiki/Documentation-cube) en y ajoutant un 3 ème plan. Le (0,0,0) est situé en bas du cube autre les faces Case et Cheminée. Toute les coordonnées se situe dans la  partie positive de chaque plan. On rajoute ensuite une coordonnée pour atteindre une led d'un ledstrip (0 à 26). Le sens des leds dans une ledstrip suit celui du système de coordonnées.
 
 #### système d'axe
 [[img/axe.PNG]]
