@@ -115,8 +115,8 @@ Sens:
 
 ### Face Case
 
-|square|ledstrip|univers|adresse|
-|---|---|---|---|
+|square|ledstrip|univers|adresse|sens|
+|---|---|---|---|---|
 |0|0|10/11|486-509/0-56|1|
 |0|1|19|219-299|0|
 |0|2|10|405-485|0|
