@@ -8,9 +8,13 @@ système expliqué [ici](https://github.com/HE-Arc/Extrusion---web-interface/wik
 - Face Haut : 4
 - Face Bas : 5
 
+Sens:
+1: ok
+2: inverse
+
 ### Face Cheminée
 
-|square|ledstrip|univers|adresse|
+|square|ledstrip|univers|adresse|sens|
 |---|---|---|---|
 |0|0|18|405-485|
 |0|1|17|219-299|
