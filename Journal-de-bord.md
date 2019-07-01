@@ -1,4 +1,5 @@
-Semaine 15 01.07.2019 - 07.07.2019
+# Semaine 15 01.07.2019 - 07.07.2019
+## Lundi
 Amélioration de la gestion de la file. On peut maintenant bouger les séquences dans la queue et delete une séquence. Pour éviter de mélanger les deux mode d'envoie au cube, le cube est maintenant soit dans le mode direct, où seul des ordres en direct peuvent être envoyer, soit dans le mode séquence ou on peut manager les séquences. Les séquence on un système on/off. Si on on reviens au mode direct la séquence en cours est terminée et le séquence sont stoppées. Si on stop le cube la file est vidé et le cube revient en mode direct et l'envoi de séquence est stoppé. Création des routes et des parsers pour la gestion des séquences. Création des routes et des parsers pour le changement de mode. Création d'un queue manager pour centralisé les fonctionnalités de gestion de le queue. L'implémentation d'un mutex de gestion des séquence à été tenter mais n'as rien donné de concluant. Pour l'instant c'est un sleep dans le deamon qui empêche l'application de rester dans la boucle infinie du deamon. Correction orthographe du pv du 26.06.2019.
 
 
