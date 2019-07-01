@@ -11,41 +11,41 @@ Personnes présentes:
 - Mandants
     - M. Antoine Induni
     - M. Jean-Marie Lehmann 
-- Étudiants
+- Étudiant
     - M. Charles-Lewis Jaggi (Cube)
 
-Le séance commence par une présentation des travaux réaliser par l'étudiant.
+Le séance commence par une présentation des travaux réalisés par l'étudiant.
 
-La présentation commence par les tests réseaux effectués. Il est expliqué que l'api reprends le fonctionnement de map mapper, c'est à dire que tous le univers sont envoyés avec un fps. Il est aussi dit que le cube est à état, si on allume une led, elle reste allumé tant qu'on dit pas explicitement de l'éteindre.
+La présentation commence par les tests réseaux effectués. Il est expliqué que l'api reprend le fonctionnement de map mapper, c'est-à-dire que tous le univers sont envoyés avec un fps. Il est aussi dit que le cube est "à état", si on allume une led, elle reste allumée tant qu'on ne dit pas explicitement de l'éteindre.
 
-Ensuite, l'adressage est évoqué, certaines ledstrip ne fonctionnent pas. Pour l'instant les ledstrips qui ne fonctionne pas seront pas remplacé.
+Ensuite, l'adressage est évoqué, certaines ledstrips ne fonctionnent pas. Pour l'instant les ledstrips qui ne fonctionnent pas ne seront pas remplacés.
 
-La présentation se poursuit par l'explication des différents systèmes de coordonnées. Le système de coordonnées (face, square, ledstrip, led) est plus destiné au séquence car plus facile de se le représenté mentalement et le deuxièmes système est plus destiné à la logique, [systèmes de coordonnées](https://github.com/HE-Arc/Extrusion---web-interface/wiki/D%C3%A9pliage--et-Syst%C3%A8mes-de-coordonn%C3%A9es).  
+La présentation se poursuit par l'explication des différents systèmes de coordonnées. Le système de coordonnées (face, square, ledstrip, led) est destiné aux séquences car plus facile de se le représenter mentalement et le deuxième système est destiné à la logique, [systèmes de coordonnées](https://github.com/HE-Arc/Extrusion---web-interface/wiki/D%C3%A9pliage--et-Syst%C3%A8mes-de-coordonn%C3%A9es).  
 
-Monsieur Jaggi présente ensuite les deux façon d’accéder au cube. La méthode directe qui permet d'envoyer des ordres directement su au cube et la méthode des séquences pour envoyer des animations pré programmées. Un Exemple de code pouvant être envoyer est présenté. Monsieur Induni demande si on peut envoyer plusieurs séquence peuvent être lancer en même temps. La réponse est que ce n'est pas possible actuellement. La question des délais lors des animations est soulevée. Monsieur Lehmann rappelle que on ne connait les capacités du protocole entre les nodes et les leds et que si c'est fluide visuellement c'est ok, une amélioration est de suivre [cette issue](https://github.com/HE-Arc/Extrusion---web-interface/issues/3). Ensuite est abordé le sujet de la file de séquences. A l'heure actuel on peut enfiler les séquences dans un buffer, reset le buffer et arrêter un séquence en cours. Il est proposé de d'offrir plus de possibilité de gestions de la file comme ajouter une séquence ou on veut ou supprimer celle que l'on veut.
+Monsieur Jaggi présente ensuite les deux façons d’accéder au cube. La méthode directe qui permet d'envoyer des ordres directement au cube et la méthode des séquences pour envoyer des animations pré-programmées. Un Exemple de code pouvant être envoyé est présenté. Monsieur Induni demande si on peut envoyer plusieurs séquences pouvant être lancées en même temps. Ce n'est pas possible actuellement. La question des délais lors des animations est soulevée. Monsieur Lehmann rappelle qu'on ne connait les capacités du protocole entre les nodes et les leds et que si c'est fluide visuellement c'est ok, une amélioration possible est de suivre [cette issue](https://github.com/HE-Arc/Extrusion---web-interface/issues/3). Ensuite est abordé le sujet de la file de séquences. A l'heure actuelle, on peut enfiler les séquences dans un buffer, reset le buffer et arrêter un séquence en cours. Il est proposé de d'offrir plus de possibilités de gestion de la file comme ajouter une séquence où on veut et la supprimer .
 
-Monsieur Jaggi précise qu'il y a deux modes. Le mode master pour envoyé des séquences en directe et des séquences et le mode user pour envoyer des séquences. Si un séquence est en cours le cube est en mode busy et on ne peut pas envoyer de commande en directe.
+Monsieur Jaggi précise qu'il y a deux types d'utilisateur, le type "master" pour envoyer des ordres en direct et des séquences et le type "user" pour envoyer uniquement des séquences. Si une séquence est en cours, le cube est en mode busy et on ne peut pas envoyer de commande en direct.
 
-La sécurité de l'api avec les jw token est expliqué. Les tokens ont une date de validité et on peut les revoker. Il contiennent le mode de l'utilisateur ou master ou user.
+La sécurité de l'api avec les jw token est expliqué. Les tokens ont une date de validité et on peut les revoker. Ils contiennent le type de l'utilisateur master ou user.
 
-Monsieur Jaggi donne rend compte des tests effectuer sur le cube le 26.06.2019. Toute les fonctionnalité décrite ci-dessus sont fonctionnelles. Pour un chenillard on arrive à être fluide avec un delay de 0.02 secondes avec un fps de 90 pour l'envoie artnet.
+Monsieur Jaggi rend compte des tests effectués sur le cube le 26.06.2019. Toutes les fonctionnalités décrites ci-dessus sont fonctionnelles. Pour un chenillard, on arrive à être fluide avec un "delay" de 0.02 secondes avec un fps de 90 pour l'envoi artnet.
 
-Un discussion s'engage sur comment déployer l'api. Monsieur Induni propose de déployer sur un Raspberry pi. Monsieur Lehmann propose aussi de mettre l'api sur le mac à disposition à la case à chocs. Il va aussi regardé comment organiser le réseau pour offrir un accès vers internet.
+Un discussion s'engage sur comment déployer l'api. Monsieur Induni propose de déployer l'api sur un Raspberry pi. Monsieur Lehmann propose aussi de mettre l'api sur le mac à disposition à la case à chocs. Il va aussi regarder comment organiser le réseau pour offrir un accès vers internet.
 
-Monsieur Jaggi expose ensuite ces idées pour l'application de démonstration. Pour la partie en directe un jeu de movement d'un serpent est proposé. Monsieur Induni propose un jeu ou on peut faire bouger verticalement et horizontalement des rangés de ledstrip. Un jeu de mémoire comme simon est également proposé. L'application de démonstration devra aussi proposé un moyen de gérer des séquences (en enregistrer en base de données par exemple) et un système d'administration du cube, des tokens, et des séquences.
+Monsieur Jaggi expose ensuite ces idées pour l'application de démonstration. Pour la partie en direct, un jeu de mouvements d'un serpent est proposé. Monsieur Induni propose un jeu où on peut faire bouger verticalement et horizontalement des rangées de ledstrip. Un jeu de mémoire comme "simon" est également proposé. L'application de démonstration devra aussi proposer un moyen de gérer des séquences, comme par exemple les enregistrer en base de données et un système d'administration du cube, des tokens, et des séquences.
 
-Monsieur Induni propose aussi pour un rendu plus visuel de mettre à jour le simulateur.
+Monsieur Induni suggère aussi, pour un rendu plus visuel, de mettre à jour le simulateur.
 
-La séance continue avec un mise au claire des taches pour le suites et fin du projet.
+La séance continue avec une mise au clair des tâches pour la suite et fin du projet.
 
-Un liste de taches et un ordre est établit:
-1. Sécurité 
+Une liste de tâches ordonnées est établie:
+1. Sécurité (jw token)
 2. Gestion de la file en backend
-3. Mettre à jour le simulateur
+3. Mise à jour du simulateur
 4. Application de démonstration
-5 Déploiement
+5. Déploiement
 
-Le séance est levée
+La séance est levée.
 
  
 
