@@ -1,9 +1,13 @@
+Semaine 15 01.07.2019 - 07.07.2019
+Amélioration de la gestion de la file. On peut maintenant bouger les séquences dans la queue et delete une séquence. Pour éviter de mélanger les deux mode d'envoie au cube, le cube est maintenant soit dans le mode direct, où seul des ordres en direct peuvent être envoyer, soit dans le mode séquence ou on peut manager les séquences. Les séquence on un système on/off. Si on on reviens au mode direct la séquence en cours est terminée et le séquence sont stoppées. Si on stop le cube la file est vidé et le cube revient en mode direct et l'envoi de séquence est stoppé. Création des routes et des parsers pour la gestion des séquences. Création des routes et des parsers pour le changement de mode. Création d'un queue manager pour centralisé les fonctionnalités de gestion de le queue. L'implémentation d'un mutex de gestion des séquence à été tenter mais n'as rien donné de concluant. Pour l'instant c'est un sleep dans le deamon qui empêche l'application de rester dans la boucle infinie du deamon. Correction orthographe du pv du 26.06.2019.
+
+
 # Semaine 14, 24.06.2019 - 30.06.2019
 ## Vendredi
-Création de l'ui pour gérer les tokens. On peut désactiver un token, en créer de nouveau et les supprimer depuis l'ui. Il faut encore faire des tests pour vérifier le fonctionnement. Il faut encore faire un login pour accéder à l'ui de gestion de la sécurité. Tout les requêtes sont asynchrones, l'ui peut donc être stocké sur une autre app que l'api elle même. 
+Création de l'ui pour gérer les tokens. On peut désactiver un token, en créer de nouveau et les supprimer depuis l'ui. Il faut encore faire des tests pour vérifier le fonctionnement. Il faut encore faire un login pour accéder à l'ui de gestion de la sécurité. Tout les requêtes sont asynchrones, l'ui peut donc être stocké sur une autre app que l'api elle même. L'utilisation des tokens poses problème si le token est employé en javascript et directement présent dans le code, on perd la notion de sécurité.
 
 ## Jeudi
-Fin de l’implémentation de la sécurité. On peut maintenant révoquer un token. Les tokens sont stockés en mémoire pour plus de rapidité lors de la vérification de la révocation d'un token. Création des décorateurs pour les routes accessible en superuser et en master. Création d'un mode superuser. Certaine route d'administration des tokens doivent être seulement accessible par un super user. 
+Fin de l’implémentation de la sécurité. On peut maintenant révoquer un token. Les tokens sont stockés en mémoire et en  pour plus de rapidité lors de la vérification de la révocation d'un token. Création des décorateurs pour les routes accessible en superuser et en master. Création d'un mode superuser. Certaine route d'administration des tokens doivent être seulement accessible par un super user. 
 
 ## Mercredi
 Préparation de le séance avec les mandants. Séance et Rédaction du pv.
