@@ -8,7 +8,7 @@ Amélioration de la gestion de la file. On peut maintenant bouger les séquences
 Création de l'ui pour gérer les tokens. On peut désactiver un token, en créer de nouveau et les supprimer depuis l'ui. Il faut encore faire des tests pour vérifier le fonctionnement. Il faut encore faire un login pour accéder à l'ui de gestion de la sécurité. Tout les requêtes sont asynchrones, l'ui peut donc être stocké sur une autre app que l'api elle même. L'utilisation des tokens poses problème si le token est employé en javascript et directement présent dans le code, on perd la notion de sécurité.
 
 ## Jeudi
-Fin de l’implémentation de la sécurité. On peut maintenant révoquer un token. Les tokens sont stockés en mémoire et en  pour plus de rapidité lors de la vérification de la révocation d'un token. Création des décorateurs pour les routes accessible en superuser et en master. Création d'un mode superuser. Certaine route d'administration des tokens doivent être seulement accessible par un super user. 
+Fin de l’implémentation de la sécurité. On peut maintenant révoquer un token. Les tokens sont stockés en mémoire pour plus de rapidité lors de la vérification de la révocation d'un token. Création des décorateurs pour les routes accessible en superuser et en master. Création d'un mode superuser. Certaine route d'administration des tokens doivent être seulement accessible par un super user. 
 
 ## Mercredi
 Préparation de le séance avec les mandants. Séance et Rédaction du pv.
