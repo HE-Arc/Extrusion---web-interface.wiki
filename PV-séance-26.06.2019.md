@@ -12,7 +12,7 @@ Personnes présentes:
     - M. Antoine Induni
     - M. Jean-Marie Lehmann 
 - Étudiant
-    - M. Charles-Lewis Jaggi (Cube)
+    - M. Charles-Lewis Jaggi
 
 Le séance commence par une présentation des travaux réalisés par l'étudiant.
 
