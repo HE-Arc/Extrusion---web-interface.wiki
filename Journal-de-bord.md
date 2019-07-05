@@ -1,6 +1,14 @@
 # Semaine 15 01.07.2019 - 07.07.2019
+## Vendredi
+Continuation du développement du simulateur. Résolu. Rédaction rapport
+
+## Jeudi
+Continuation du développement du simulateur. Rédaction rapport
+
 ## Mercredi
 Mise à jour du simulateur.Mise à jour du système d'acquisition des paquet ArtNet dans le simulateur. Le système vérifie maintenant l'op code et la version du protocole .Mise à jour du nom des ledstrips dans unity. Les système de coordonnées du simulateur se base sur le nom des ledstrips, il a donc fallu renommé les ledstrip de unity en fonction du système xyz en ajoutant un boolean pour savoir si le sens dans unity suis celui du système xyz. Implémentation des scripts pour récupérer les données du système xyz. On reprends le fichier xyz.csv de l'api. Dans l'ancien système on ne prenait pas en compte beaucoup de paramètres comme le sens des leds ou le fait qu'un ledstrip peut être sur plusieurs univers. Il a aussi du trouver une technique pour accorder le sens des ledstrip. En effet, dans unity les ledstrip sont dans un sens arbitraire et ne corresponde pas au système xyz .Il a donc fallu refaire entièrement le système d'acquisition des données et de création des ledstrips. Le simulateur est maintenant identique au cube. Le système d'acquisition des données est trop lent par rapport à l'envoie permanent de données par l'api, trop de paquet à traiter s'accumule et le simulateur ne suit plus. Il faut essayer de trouve un moyen pour au moins atteindre 30fps .Rédaction du rapport.
+
+## Mardi
 
 ## Lundi
 Amélioration de la gestion de la file. On peut maintenant bouger les séquences dans la queue et delete une séquence. Pour éviter de mélanger les deux mode d'envoie au cube, le cube est maintenant soit dans le mode direct, où seul des ordres en direct peuvent être envoyer, soit dans le mode séquence ou on peut manager les séquences. Les séquence on un système on/off. Si on on reviens au mode direct la séquence en cours est terminée et le séquence sont stoppées. Si on stop le cube la file est vidé et le cube revient en mode direct et l'envoi de séquence est stoppé. Création des routes et des parsers pour la gestion des séquences. Création des routes et des parsers pour le changement de mode. Création d'un queue manager pour centralisé les fonctionnalités de gestion de le queue. L'implémentation d'un mutex de gestion des séquence à été tenter mais n'as rien donné de concluant. Pour l'instant c'est un sleep dans le deamon qui empêche l'application de rester dans la boucle infinie du deamon. Correction orthographe du pv du 26.06.2019.
