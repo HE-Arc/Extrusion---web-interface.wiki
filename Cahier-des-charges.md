@@ -52,10 +52,6 @@ Il faut fournir une application web qui met en valeur les fonctionnalités de l'
 - créer une séquence d'animation
 - envoyer une animation en direct (sans séquence)
 
-### Fonctionnalités avancées
-- Passer sur le cube avec le doigt ou la souris et allumer les leds.
-
-
 # Tâches
 
 Tâches principales
