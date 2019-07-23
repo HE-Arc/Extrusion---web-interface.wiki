@@ -49,30 +49,30 @@
 
 4. Etude des différentes technologies utiles pour le projet
  
-5. Les premiers tests ont montré que la partie réseau est complexe et mal comprise. Il faut donc mettre en place un protocole de test pour comprendre en profondeur le fonctionnement des protocoles et du cube.
+5. Les premiers tests ont montré que la partie réseau est complexe et mal comprise. Il faut donc mettre en place un protocole de tests pour comprendre en profondeur le fonctionnement des protocoles et du cube.
     - Prise en main du matériel de test en local 
-    - Test de commande
-    - Test de la synchronisation
-    - Test des limites de la librairie StupidArtnet
-    - Test de la fréquence
+    - Tests de commande
+    - Tests de la synchronisation
+    - Tests des limites de la librairie StupidArtnet
+    - Tests de la fréquence
 
 
 6. Cette partie sert à comprendre comment atteindre les leds. Il faut comprendre le câblage, voir si tout fonctionne et ensuite essayer de trouver l'adresse de chaque led
-    - Test du câblage du cube
-    - Test de l'adressage des leds
+    - Tests du câblage du cube
+    - Tests de l'adressage des leds
     - Vérification du fonctionnement des leds
 
 7. Les tests peuvent se faire en deux étapes. Première étape en local et, dans un deuxième temps, sur le cube lui-même.
-    - Test en local 
-    - Test sur le cube
+    - Tests en local 
+    - Tests sur le cube
 
-8. Il faut exécuter le protocole de test pour comprendre l'adressage des leds
-    - Test sur le cube
+8. Il faut exécuter le protocole de tests pour comprendre l'adressage des leds
+    - Tests sur le cube
 
 9. Après avoir fait les tests il faut en tirer des conclusion et comprendre jusqu’où on peut fixer les limites de l'API. Il faut essayer de faire correspondre le système d'adressage choisi avec les résultats et déterminer si celui-ci est toujours approprié
     - Faire correspondre le système de coordonnées choisi avec l'adressage physique
 
-10. Il faut établir une conception de base de l'API, comment on atteint une led, les requêtes que l'on peut envoyer, les réponses que peut fournir l'api et obtenir l'état du cube.
+10. Il faut établir une conception de base de l'API, la manière d'atteindre une led, les requêtes que l'on peut envoyer, les réponses que peut fournir l'api et obtenir l'état du cube.
     - Base de l'API- Définir niveau de profondeur
 
 
