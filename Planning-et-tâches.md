@@ -45,7 +45,7 @@
 
 2. Analyse des solutions pour créer une application de démonstration qui emploie l'API
 
-3. Décrire le projet et toute ses spécifications afin de connaitre les objectifs à atteindre
+3. Décrire le projet et toutes ses spécifications afin de connaitre les objectifs à atteindre
 
 4. Etude des différentes technologies utiles pour le projet
  
