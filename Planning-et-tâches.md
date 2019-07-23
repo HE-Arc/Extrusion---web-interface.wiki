@@ -73,22 +73,23 @@
     - Faire correspondre le système de coordonnées choisi avec l'adressage physique
 
 10. Il faut établir une conception de base de l'API, la manière d'atteindre une led, les requêtes que l'on peut envoyer, les réponses que peut fournir l'api et obtenir l'état du cube.
-    - Base de l'API- Définir niveau de profondeur
+    - Base de l'API
+    - Définir niveau de profondeur
 
 
-11. Mettre en place un système d'authentification pour permettre seulement aux personnes autorisées d'avoir accès au cube.
+11. Mettre en place un système d'authentification pour permettre uniquement aux personnes autorisées d'avoir accès au cube.
 
 12. L'api doit fournir un système de buffer pour gérer plusieurs utilisateurs en même temps
 13. Mise en place d'un système de séquences pour permettre d'envoyer des ordres successifs au cube
-14. Création de maquettes et de diagrammes de conceptions pour l'application web de démonstration
+14. Création de maquettes et de diagrammes de conception pour l'application web de démonstration
 15. Une fois les adresses des leds connues, il faut modifier le simulateur pour correspondre à la réalité
 
 16. Mise en mémoire ou en DB des informations d'adressage du cube
 17. Implémentation des fonctions de base pour atteindre le cube depuis l'API
 18. Implémentation des fonctions de file pour permettre à plusieurs utilisateurs de se connecter et d'envoyer des ordres au cube
 19. Implémentation d'un système d'authentification pour les utilisateurs qui ont le droit d'accéder au cube
-20. Durant toute l'implémentation, il faut  mettre en place des processus de test
-    - Test de toutes les fonctionnalités
+20. Durant toute l'implémentation, il faut  mettre en place des processus de tests
+    - Tests de toutes les fonctionnalités
 21. Implémentation du système qui permet d'envoyer plusieurs ordres à la suite au cube
 22. Implémentation de l'application de démonstration (coder l'application)
-23. Configuration du serveur pour recevoir l'api
+23. Configuration du serveur pour recevoir l'API
