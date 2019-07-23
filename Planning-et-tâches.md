@@ -25,7 +25,7 @@
 |12 |Conception du mode multi-utilisateur                  |4               |10                   |15                   |11         |
 |13 |Conception système de séquence                        |2               |10                   |15                   |10         |
 |14 |Conception de l'application de démonstration          |3               |10                   |12                   |13         |
-|15 |Mise à jour du simulateur le simulateur             |1               |2                    |5                    |           |
+|15 |Mise à jour du simulateur              |1               |2                    |5                    |           |
 |16 |Implémentation de l'adressage dans l'API              |5               |                     |                     |10         |
 |17 |Implémentation des primitives de base                 |5               |                     |                     |10,16      |
 |18 |Implémentation du multi-utilisateur                   |2               |                     |                     |12         |
