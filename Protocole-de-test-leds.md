@@ -34,7 +34,7 @@ Flasher les univers de 27 en 27 adresses et regarder les ledstrips qui s'allumen
 Chaque test enregistre des informations dans un fichier log.
 - Heure de lancement du test
 - Quel test a été lancé
-- Donnée et heure d'envoi des paquets ArtNet/DMX 
+- Données et heure d'envoi des paquets ArtNet/DMX 
  
 Pour chaque phase, il faut reporter sur un dessins du cube les résultats
 
