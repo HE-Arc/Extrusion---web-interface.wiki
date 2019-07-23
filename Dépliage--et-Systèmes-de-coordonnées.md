@@ -24,10 +24,10 @@ L'idée de ce dépliage est de voir le cube comme si les parois étaient tombée
 [[img/depliage/depliageOKPLus.PNG]]
 
 Avec ce dépliage, on a une bonne représentation du cube en 2D. Le placement des parties hautes est cependant subjectif.
-- Avantage
+- Avantages
   - On peut s'imaginer le pliage du cube
   - On peut bien suivre un parcours sur le cube
-- Désavantage
+- Désavantages
   - Il peut y avoir une confusion entre le haut et le bas
 
 
