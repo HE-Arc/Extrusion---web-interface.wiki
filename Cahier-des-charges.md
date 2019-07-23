@@ -34,9 +34,6 @@ L'API doit gérer plusieurs autres fonctions qui n'ont pas de rapport avec le po
 
 1. Gérer l'intensité lumineuse des leds
 2. Gérer le temps d'illumination
-3. Fournir des animations préconfigurées
-    - par ledStrip
-    - par arête
 
 ### Multi session
 L'API doit fournir la possibilité de gérer plusieurs utilisateurs connectés en même temps sur l'API. Elle doit aussi permettre de redonner le contrôle à un master à tout moment.
@@ -51,7 +48,6 @@ Il faut fournir une application web qui met en valeur les fonctionnalités de l'
 
 ### Fonctionnalité:
 - créer un animation
-- se connecter
 - envoyer l'animation au cube,
 - créer une séquence d'animation
 - envoyer un animation en directe (sans séquence)
