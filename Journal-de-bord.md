@@ -1,4 +1,30 @@
+# Semaine 17 15.07.2019 - 21.07.201
+## Lundi
+Correction du rapport orthographe et français. Ajout de la gestion du fps avec un slider dans l'interface d'administration.
+
+
+## Vendredi
+Implémentation de l'envoie des séquences dans l'application de démonstration. Aucun problème particulier rencontrer. Emploie de [Vue Primse Editor](https://vuejsexamples.com/a-dead-simple-code-editor-with-syntax-highlighting-and-line-numbers/) Pour avoir un éditeur de code. Ce package ne prends pas en compte le langage python. Utilisation de [ce scripte](http://www.multipetros.gr/posts/1486-python-syntax-add-on-for-prismjs-highlighter/) pour avoir un highlight de la syntaxe python. Rédaction du rapport
+
+## Jeudi
+Rédaction du rapport 
+
+## Mercredi
+Implémentation des autres faces dans l'application de démonstration. Cela n'a posé aucune problème grâce à la flexibilité de Vue.js. Une fois le premier algorithme pour envoyer les bon ordres à un face les autres créer, le modifier pour les autres faces n'est pas complexe. Rédaction du rapport
+
+## Mardi
+Rédaction du rapport
+
+## Lundi
+Rédaction du rapport
+
 # Semaine 16 08.07.2019 - 14.07.2019
+## Vendredi
+Rédaction du rapport
+
+## Mercredi
+Rédaction du rapport
+
 ## Mardi
 Début de la création de l'application de démonstration. Développement d'un composant vuejs pour gérer les faces du jeu de l'application de démonstration. Le composant nécessite beaucoup d'algorithmie pour faire fonctionner le canvas html avec le coordonnées du cube. On peut maintenant faire fonctionner une face avec les requêtes ajax correspondante. Rédaction du rapport
 
