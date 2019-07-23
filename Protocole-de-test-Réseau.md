@@ -147,48 +147,48 @@ python lib\BlackoutUniverse.py 192.168.0.50 0
 |17|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes|L'animation fonctionne et est synchronisée sur les 2 parties du cube||
 |18|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync|L'animation fonctionne et est synchronisée sur les 2 parties du cube||
 |19|Allume les leds les unes après les autres sur 1 univers et fait une pause de 5 secondes au milieu de l’univers avec un envoi continu de 30 fois par seconde|L'animation fonctionne|l'animation fonctionne|
-|20|Allume les leds les unes après les autres sur 1 univers avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne|l'animation fonctionne|
-|21|Allume les leds les unes après les autres sur 2 univers de la même partie du cube et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur les 2 univers|L'animation fonctionne et est synchronisé sur les 2 univers|
-|22|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur les 2 univers|L'animation fonctionne et est synchronisé sur les 2 univers|
-|23|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur les 2 parties du cube||
-|24|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync et fait un pause de 5 secondes au milieu de l’univers avec un envoie continue de 30 fois par secondes|L'animation fonctionne et est synchronisé sur les 2 parties du cube||
+|20|Allume les leds les unes après les autres sur 1 univers avec un artsync et fait une pause de 5 secondes au milieu de l’univers avec un envoi continu de 30 fois par secondes|L'animation fonctionne|l'animation fonctionne|
+|21|Allume les leds les unes après les autres sur 2 univers de la même partie du cube et fait un pause de 5 secondes au milieu de l’univers avec un envoi continu de 30 fois par secondes|L'animation fonctionne et est synchronisée sur les 2 univers|L'animation fonctionne et est synchronisée sur les 2 univers|
+|22|Allume les leds les unes après les autres sur 2 univers de la même partie du cube avec un artsync et fait une pause de 5 secondes au milieu de l’univers avec un envoi continu de 30 fois par seconde|L'animation fonctionne et est synchronisée sur les 2 univers|L'animation fonctionne et est synchronisée sur les 2 univers|
+|23|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cube et fait une pause de 5 secondes au milieu de l’univers avec un envoi continu de 30 fois par seconde|L'animation fonctionne et est synchronisée sur les 2 parties du cube||
+|24|Allume les leds les unes après les autres sur 1 univers sur les 2 parties du cubes avec un artsync et fait une pause de 5 secondes au milieu de l’univers avec un envoi continu de 30 fois par seconde|L'animation fonctionne et est synchronisée sur les 2 parties du cube||
 
 ## Test de stream
-Pour ces tests, on envoie tous les univers 30 fois par secondes. L'animation est composé de 3 flash et blackout , d'une monté et descente linéaire et d'une parabole.
+Pour ces tests, on envoie tous les univers 30 fois par seconde. L'animation est composée de 3 flash et blackout , d'une montée et descente linéaire et d'une parabole.
 [[conception/led.PNG]]
 
 
-1. On lance l'animation sur une seul univers
+1. On lance l'animation sur un seul univers
 2. On lance l'animation sur 2 univers
 3. on lance l'animation sur toute une partie du cube
 
 Tout les tests sont effectués avec un artsync.
 
-|N° Test|Résultat prévue|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
+|N° Test|Résultat prévu|Résultat obtenu Case-Chemine|Résultat obtenu Toit-vitre|
 |----|----|----|----|
-|1|L'univers suit l'animation|L'animation est exécuté correctement et est synchronisée (toute les leds réagissent en même temps|L'animation est exécuté correctement et est synchronisée (toute les leds réagissent en même temps|
-|2|Les univers suivent l'animation|L'animation est exécuté correctement et est synchronisée (toute les leds réagissent en même temps|L'animation est exécuté correctement et est synchronisée (toute les leds réagissent en même temps|
-|3|Tout univers suivent l'animation|L'animation est exécuté correctement et est synchronisée (toute les leds réagissent en même temps|L'animation est exécuté correctement et est synchronisée (toute les leds réagissent en même temps|
+|1|L'univers suit l'animation|L'animation est exécutée correctement et est synchronisée (toutes les leds réagissent en même temps|L'animation est exécutée correctement et est synchronisée (toutes les leds réagissent en même temps|
+|2|Les univers suivent l'animation|L'animation est exécutée correctement et est synchronisée (toutes les leds réagissent en même temps|L'animation est exécutée correctement et est synchronisée (toutes les leds réagissent en même temps|
+|3|Tous les univers suivent l'animation|L'animation est exécutée correctement et est synchronisée (toutes les leds réagissent en même temps|L'animation est exécutée correctement et est synchronisée (toutes les leds réagissent en même temps|
 
 ## Test de la puissance d'éclairage des leds
 1. Augmenter de 0 à 255 la puissance d'éclairage d'un univers
 
-|N° Test|Résultat prévue|Résultat obtenu|
+|N° Test|Résultat prévu|Résultat obtenu|
 |----|----|----|
 |1|Voir la luminosité changer|La luminosité change mais à partir de 15, 16 il semble que la puissance maximale soit atteinte|
 
 ## Test ArtSync
-1. Envoyer le premier ArtSync, flasher un univers, faire un pause de 2 secondes et envoyer le deuxième ArtSync
+1. Envoyer le premier ArtSync, flasher un univers, faire une pause de 2 secondes et envoyer le deuxième ArtSync
 
-|N° Test|Résultat prévue|Résultat obtenu|
+|N° Test|Résultat prévu|Résultat obtenu|
 |----|----|----|
-|1|L'Univers s'allume qu'après les 2 secondes de pause|L'univers s'allume directement|
+|1|L'Univers ne s'allume qu'après les 2 secondes de pause|L'univers s'allume directement|
  
 ## Résumé
 ### Artnet/Dmx
-Tous les tests ont fonctionné. Le cube réagit à tous les envoies de paquet Artnet/Dmx avec ou sans Artsync. Les deux parties du cube réagissent de manière différente.
-- Partie Case-cheminée: Les leds restent allumées dans le dernier état envoyé, seul l'envoie d'un autre paquet peut faire changer l'allumage.
-- Partie Toit-Vitre: Cette partie a le comportement artnet/dmx normal. Si aucune paquet n'est envoyé les leds s'éteignent au bout de 5 secondes.
+Tous les tests ont fonctionné. Le cube réagit à tous les envois de paquets Artnet/Dmx avec ou sans Artsync. Les deux parties du cube réagissent de manière différente.
+- Partie Case-cheminée: Les leds restent allumés dans le dernier état envoyé, seul l'envoi d'un autre paquet peut faire changer l'allumage.
+- Partie Toit-Vitre: Cette partie a le comportement artnet/dmx normal. Si aucun paquet n'est envoyé les leds s'éteignent au bout de 5 secondes.
 
 La synchronisation des deux parties du cubes et des univers est satisfaisante, on ne voit pas de décalage d'affichage. 
 
@@ -196,12 +196,12 @@ Le artsync semble n'avoir aucune influence sur le comportement des leds.
 
 Les animations envoyées sont complètement synchronisées, autant bien sur des univers de la même partie du cube que sur des univers sur chaque partie.
 
-### Envoie en continue
-L'envoie de tous les univers 30 fois par seconde fonctionne très bien. Le cube c'est animé correctement et les animations sont synchronisées.
+### Envoi en continu
+L'envoi de tous les univers 30 fois par seconde fonctionne très bien. Le cube s'est animé correctement et les animations sont synchronisées.
 
 ### Puissance des leds
-La puissance des leds peut aller de 0 à 255 cependant on remarque qu'après 15,16 il n'y plus d’augmentation de luminosité.
+La puissance des leds peut aller de 0 à 255, cependant on remarque qu'après 15,16 il n'y plus d’augmentation de luminosité.
 
 ## Conclusion
 
-Le cube réagit parfaitement au protocole artnet/dmx avec ou sans Artsync. Lorsqu'on stop l'envoie de paquet, une partie du cube garde les leds allumées et l'autre s'éteint au bout de 5 secondes. Le cube supporte très bien l'envoie de paquets sur tous les univers 30 fois par secondes. L'affichage est synchronisé (il n'y a pas de décalage) entre les deux parties du cube ou entre les univers. La puissance maximale illumination est d'environ 15 ou 16.
+Le cube réagit parfaitement au protocole artnet/dmx avec ou sans Artsync. Lorsqu'on stoppe l'envoi de paquets, une partie du cube garde les leds allumées et l'autre s'éteint au bout de 5 secondes. Le cube supporte très bien l'envoi de paquets sur tous les univers 30 fois par secondes. L'affichage est synchronisé (il n'y a pas de décalage) entre les deux parties du cube ou entre les univers. La puissance maximale d'illumination est d'environ 15 ou 16.
