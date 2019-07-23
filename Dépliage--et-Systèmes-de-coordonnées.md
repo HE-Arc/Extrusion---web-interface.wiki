@@ -72,4 +72,3 @@ Ce système est pratique quand il y a de la logique. Il ne possède pas deux adr
 
 - Désavantages
     - Difficile de se représenter le système lorsqu'on est en face du cube
-    - Le système prend une 3ème dimension
