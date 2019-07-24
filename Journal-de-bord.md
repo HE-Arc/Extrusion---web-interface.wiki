@@ -1,6 +1,11 @@
 # Semaine 17 15.07.2019 - 21.07.201
+## Mercredi
+
+## Mardi
+Ajout des fonctionnalités de changement d'adresse ip et de port à l'API, Création du formulaire dans l'interface de gestion pour configuré les paramétrées réseau de l'API. Il a fallut repartir de la classe ArtNetGroup et créer plusieurs fonctions pour rendre cette opération possible. En effet, elle n'étai pas prévu à la base. Application des règles de sécurités. Comme la partie développement est terminé les routes ne sont désormais accessible qu'avec un token valide. Changement de la base de données pour mysql et postgresql. Impossible de faire fonctionner l'API avec mysql. Aucun problème par contre avec postgresql. Test de la procédure de déploiement. Test de l'api en local, tout fonctionne correctement.
+
 ## Lundi
-Correction du rapport orthographe et français. Ajout de la gestion du fps avec un slider dans l'interface d'administration.
+Correction du rapport orthographe et français.Ajout à l'api la route /fps qui permet de gérer le fps de l'api .Ajout de la gestion du fps avec un slider dans l'interface d'administration.
 
 
 ## Vendredi
