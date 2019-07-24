@@ -13,7 +13,7 @@ L'API REST sert de liaison entre un utilisateur et le cube. Elle permet une abst
 
 - Un administrateur doit pouvoir reprendre le contrôle à tout moment. Un superUser peut, s'il le veut, prendre le contrôle total du cube et mettre en attente ou vider la file d'envoi.
 
-- Prévoir une animation si rien n'est envoyé à l'API (reprendre celle de MadMapper.
+- Prévoir une animation si rien n'est envoyé à l'API (reprendre celle de MadMapper).
 
 - Prévoir une fonction de réinitialisation (Tout remettre à 0)
 
