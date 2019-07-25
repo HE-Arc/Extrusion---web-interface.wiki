@@ -1,5 +1,12 @@
-# Semaine 17 15.07.2019 - 21.07.201
+# Semaine 17 15.07.2019 - 21.07.2019
+## Vendredi
+Finalisation projet et dépôt dans le répertoire de l'école.
+
+## Jeudi
+Finalisation Manuel utilisateur, Manuel d'installation. Création pdf pour la documentation technique. Correction du rapport et ajouts annexes.
+
 ## Mercredi
+Finalisation de la documentation. Création documentation technique. Ajouts de commentaires au code. Correction rapport.
 
 ## Mardi
 Ajout des fonctionnalités de changement d'adresse ip et de port à l'API, Création du formulaire dans l'interface de gestion pour configuré les paramétrées réseau de l'API. Il a fallut repartir de la classe ArtNetGroup et créer plusieurs fonctions pour rendre cette opération possible. En effet, elle n'étai pas prévu à la base. Application des règles de sécurités. Comme la partie développement est terminé les routes ne sont désormais accessible qu'avec un token valide. Changement de la base de données pour mysql et postgresql. Impossible de faire fonctionner l'API avec mysql. Aucun problème par contre avec postgresql. Test de la procédure de déploiement. Test de l'api en local, tout fonctionne correctement.
